@@ -1,0 +1,1302 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Gabriella Vari Turquoise</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&display=swap">
+<style>
+/* Layout: gabyvari.com as a magazine. Home is a cover plus the opening pages of a book; Her story is the long feature;
+   The book is a fuchsia teaser; Speaking is the plain, fast page for organisers. EN first, HU via the switch (/hu on the live site). */
+:root{
+  --bg:#F1EDEF; --ink:#12172A; --rose:#D61F69; --mist:#5E5B6E; --line:rgba(18,23,42,.16);
+  --band-bg:#12172A; --band-fg:#F1EDEF; --band-dim:rgba(241,237,239,.4); --band-rose:var(--accent-2); --band-mist:#A9A6BC; --band-line:rgba(241,237,239,.18); --band-card:#1B2138;
+  --book-bg:#D61F69; --book-fg:#FFF4F8; --book-soft:rgba(255,244,248,.84);
+  --cover-bg:#12172A; --cover-fg:#F1EDEF;
+  --field:#FFFFFF; --field-fg:#12172A; --card:#FBF9FA;
+  --f-display:"Archivo","Arial Narrow","Helvetica Neue",Arial,sans-serif;
+  --f-serif:"Bodoni Moda","Didot","Bodoni 72","Times New Roman",serif;
+  --f-body:"Archivo","Helvetica Neue",Arial,sans-serif;
+  --step--1:clamp(.8rem,.76rem + .2vw,.9rem);
+  --step-0:clamp(1rem,.95rem + .25vw,1.125rem);
+  --step-1:clamp(1.25rem,1.1rem + .7vw,1.6rem);
+  --step-2:clamp(1.6rem,1.3rem + 1.4vw,2.4rem);
+  --step-3:clamp(2.2rem,1.6rem + 3vw,4rem);
+  --gut:max(16px, env(safe-area-inset-left, 0px));
+  --gut-r:max(16px, env(safe-area-inset-right, 0px));
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0D1120; --ink:#EEE8EC; --rose:#FF4F93; --mist:#A6A2B6; --line:rgba(238,232,236,.16);
+    --band-bg:#F1EDEF; --band-fg:#12172A; --band-dim:rgba(18,23,42,.36); --band-rose:#C8165E; --band-mist:#5E5B6E; --band-line:rgba(18,23,42,.16); --band-card:#FBF9FA;
+    --book-bg:#FF4F93; --book-fg:#12172A; --book-soft:rgba(18,23,42,.82); --card:#141A2C;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0D1120; --ink:#EEE8EC; --rose:#FF4F93; --mist:#A6A2B6; --line:rgba(238,232,236,.16);
+  --band-bg:#F1EDEF; --band-fg:#12172A; --band-dim:rgba(18,23,42,.36); --band-rose:#C8165E; --band-mist:#5E5B6E; --band-line:rgba(18,23,42,.16); --band-card:#FBF9FA;
+  --book-bg:#FF4F93; --book-fg:#12172A; --book-soft:rgba(18,23,42,.82); --card:#141A2C;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:var(--step-0);line-height:1.55;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
+.wrap{padding-left:var(--gut);padding-right:var(--gut-r)}
+.inner{max-width:1360px;margin-inline:auto}
+.label{font-family:var(--f-display);font-stretch:85%;font-weight:600;font-size:var(--step--1);letter-spacing:.14em;text-transform:uppercase}
+.k-rose{color:var(--rose)}
+em.s,.serif-i{font-family:var(--f-serif);font-style:italic;font-weight:500;text-transform:none;letter-spacing:-.02em;font-stretch:100%}
+[data-view]{display:none}
+[data-view].on{display:block}
+
+/* signature */
+.sig{display:inline-flex;text-decoration:none}
+.sigmark{display:block;aspect-ratio:2236/1163;height:auto;color:var(--ink);overflow:visible}
+.top .sigmark{width:132px;animation:ink 1.4s .2s cubic-bezier(.6,0,.2,1) both}
+@keyframes ink{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:.6em;padding:.8em 1.3em;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font-family:var(--f-display);font-weight:650;font-stretch:90%;letter-spacing:.06em;text-transform:uppercase;font-size:var(--step--1);border:0;cursor:pointer;transition:background .25s,color .25s;white-space:nowrap}
+.btn:hover{background:var(--rose);color:var(--on-accent)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--bg)}
+.btn .arr{transition:transform .3s}
+.btn:hover .arr{transform:translateX(4px)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.more{font-family:var(--f-display);font-stretch:85%;font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:var(--step--1);text-decoration:none;border-bottom:2px solid var(--rose);padding-bottom:2px}
+.more:hover{color:var(--rose)}
+
+/* top bar */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:saturate(1.2) blur(6px)}
+.top .inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:6px}
+.nav{display:flex;gap:22px;align-items:center}
+.nav a{text-decoration:none;position:relative}
+.nav a:not(.btn)::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:1.5px;background:var(--rose);transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.nav a:hover::after,.nav a[aria-current="page"]::after{transform:scaleX(1)}
+.lang{display:inline-flex;border-radius:999px;box-shadow:inset 0 0 0 1.5px var(--line);padding:3px}
+.lang button{border:0;background:none;color:var(--mist);font:inherit;padding:.35em .7em;border-radius:999px;cursor:pointer;letter-spacing:.1em}
+.lang button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.menu-btn{display:none}
+@media (max-width:980px){
+  .nav .pl{display:none}
+  .menu-btn{display:inline-flex}
+}
+@media (max-width:480px){ .nav .btn.cta{display:none} .top .sigmark{width:112px} }
+@media (max-width:360px){ .top .sigmark{width:92px} .nav{gap:6px} }
+.top .drawer{display:none;border-top:1px solid var(--line)}
+.top .drawer.open{display:block}
+.drawer ul{list-style:none;margin:0;padding:8px 0 18px;display:grid}
+.drawer a{display:block;padding:12px 0;text-decoration:none;font-family:var(--f-display);font-stretch:72%;font-weight:800;text-transform:uppercase;font-size:var(--step-2);line-height:1}
+.drawer a[aria-current="page"]{color:var(--rose)}
+
+/* ---------- HOME: hero ---------- */
+.hero{position:relative;padding-top:clamp(8px,2vw,28px);overflow:hidden}
+.stage{display:grid;grid-template-columns:1.05fr .95fr;column-gap:3vw;position:relative}
+.masthead{grid-column:1/-1;grid-row:1;margin:0;position:relative;z-index:1;font-family:var(--f-display);font-stretch:62%;font-weight:850;text-transform:uppercase;line-height:.78;letter-spacing:-.005em;font-size:22.5vw;white-space:nowrap;color:var(--ink);will-change:transform}
+.masthead .ln{display:block;width:max-content;overflow:hidden;padding-top:.04em}
+.masthead .ch{display:inline-block;animation:rise .9s cubic-bezier(.2,.75,.15,1) both;animation-delay:calc(var(--i) * 45ms)}
+@keyframes rise{from{transform:translateY(38%);opacity:0}to{transform:none;opacity:1}}
+.portrait-wrap{grid-column:2;grid-row:1/span 3;align-self:end;justify-self:center;position:relative;z-index:2;width:min(100%,640px);margin-top:7.5vw}
+.portrait{display:block;width:100%;height:auto;animation:lift 1.3s .25s cubic-bezier(.2,.75,.15,1) both;filter:drop-shadow(0 30px 40px rgba(18,23,42,.12))}
+@keyframes lift{from{transform:translateY(6%);opacity:0}to{transform:none;opacity:1}}
+.seal{position:absolute;left:-4%;top:30%;width:clamp(108px,11vw,156px);aspect-ratio:1;z-index:4;display:grid;place-items:center;text-decoration:none;border-radius:50%;background:var(--rose);color:var(--on-accent);box-shadow:0 14px 30px rgba(214,31,105,.28);transition:transform .4s cubic-bezier(.2,.75,.15,1)}
+.seal:hover{transform:scale(1.06) rotate(-4deg)}
+.seal svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 22s linear infinite}
+.seal text{fill:var(--on-accent);font-family:var(--f-display);font-stretch:80%;font-weight:700;font-size:11.5px;letter-spacing:2px;text-transform:uppercase}
+.seal .core{font-family:var(--f-serif);font-style:italic;font-weight:500;font-size:clamp(1.3rem,1rem + 1vw,1.9rem);line-height:1;position:relative}
+@keyframes spin{to{transform:rotate(360deg)}}
+.surname{grid-column:1;grid-row:2;position:relative;z-index:3;margin:-6.6vw 0 0 .6vw;font-family:var(--f-serif);font-style:italic;font-weight:500;color:var(--rose);font-size:15vw;line-height:.8;letter-spacing:-.02em;animation:slide 1.1s .45s cubic-bezier(.2,.75,.15,1) both}
+@keyframes slide{from{transform:translateX(-4%);opacity:0}to{transform:none;opacity:1}}
+.copy{grid-column:1;grid-row:3;align-self:start;min-width:0;display:grid;gap:clamp(18px,2.2vw,30px);padding-block:clamp(18px,2.4vw,36px) clamp(40px,5vw,72px);max-width:40rem;position:relative;z-index:3}
+.role{color:var(--mist);margin:0}
+.role b{color:var(--ink);font-weight:inherit}
+.lede{margin:0;font-family:var(--f-display);font-stretch:75%;font-weight:700;font-size:var(--step-3);line-height:1.02;letter-spacing:-.01em;text-wrap:balance}
+.lede .strike{position:relative;white-space:nowrap;color:var(--mist)}
+@keyframes draw{to{transform:rotate(-2deg) scaleX(1)}}
+.lede em{font-family:var(--f-serif);font-style:italic;font-weight:500;font-stretch:100%;color:var(--rose);letter-spacing:-.02em}
+.sub{margin:0;max-width:34rem;color:var(--mist)}
+@media (max-width:760px){
+  .stage{grid-template-columns:1fr}
+  .masthead{font-size:24vw}
+  .portrait-wrap{grid-column:1;grid-row:2;width:86%;justify-self:end;margin-top:-9vw}
+  .seal{left:auto;right:-2%;top:42%;width:96px}
+  .surname{grid-column:1;grid-row:2;align-self:end;margin:0 0 6vw 0;font-size:26vw}
+  .copy{grid-column:1;grid-row:3;padding-top:22px}
+}
+
+/* marquee */
+.marquee{border-block:1.5px solid var(--ink);overflow:hidden;padding-block:clamp(14px,1.6vw,22px)}
+.marquee .track{display:flex;width:max-content;animation:roll 48s linear infinite}
+.marquee:hover .track{animation-play-state:paused}
+.marquee span{font-family:var(--f-display);font-stretch:66%;font-weight:850;text-transform:uppercase;font-size:clamp(2rem,1rem + 3.6vw,4.4rem);line-height:1;padding-right:.5em;white-space:nowrap}
+.marquee span i{font-family:var(--f-serif);font-style:italic;font-weight:500;color:var(--rose);text-transform:none;padding-right:.5em}
+@keyframes roll{to{transform:translateX(-50%)}}
+.payoff{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,10fr);gap:clamp(16px,3vw,40px);padding-block:clamp(36px,5vw,64px);align-items:baseline}
+.payoff .label{font-family:var(--f-display);font-style:normal;font-size:var(--step--1);letter-spacing:.14em;line-height:1.4;padding-top:.6em}
+.payoff p:not(.label){margin:0;font-family:var(--f-serif);font-style:italic;font-size:clamp(1.6rem,1rem + 2.4vw,3.2rem);line-height:1.1;letter-spacing:-.02em;text-wrap:balance}
+.payoff p b{font-weight:500;color:var(--rose)}
+@media (max-width:760px){.payoff{grid-template-columns:1fr}}
+
+/* proof */
+.proof ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line)}
+.proof li{padding:clamp(20px,3vw,32px) 20px clamp(28px,4vw,48px) 0;display:grid;gap:6px;align-content:start;min-width:0}
+.proof li+li{padding-left:20px;border-left:1px solid var(--line)}
+.proof b{font-family:var(--f-serif);font-style:italic;font-weight:500;font-size:clamp(2rem,1.3rem + 2.4vw,3.4rem);line-height:1;color:var(--rose);letter-spacing:-.02em}
+.proof span{color:var(--mist);font-size:var(--step--1);line-height:1.45;max-width:20rem}
+@media (max-width:860px){.proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}.proof li:nth-child(3){padding-left:0;border-left:0}.proof li:nth-child(n+3){border-top:1px solid var(--line)}}
+
+/* motto band */
+.band{background:var(--band-bg);color:var(--band-fg)}
+.band .inner{padding-block:clamp(72px,11vw,160px);display:grid;gap:28px}
+.band .label{color:var(--band-rose);margin:0}
+.motto{margin:0;font-family:var(--f-display);font-stretch:70%;font-weight:750;text-transform:uppercase;font-size:clamp(2.4rem,1rem + 6.2vw,7.4rem);line-height:.92;letter-spacing:-.005em;text-wrap:balance}
+.motto .w{color:var(--band-dim);transition:color .35s}
+.motto .w.on{color:var(--band-fg)}
+.motto .w.hot.on{color:var(--band-rose)}
+.band .by{display:flex;gap:14px;align-items:center;margin:0}
+.band .by::before{content:"";width:48px;height:1.5px;background:var(--band-rose)}
+.band .by .sigmark{width:170px;color:var(--band-fg);--sig-ul:var(--band-rose)}
+
+/* section heads */
+.sec{padding-block:clamp(72px,10vw,140px)}
+.sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;margin-bottom:clamp(32px,5vw,64px)}
+.sec-head h2{margin:0;font-family:var(--f-display);font-stretch:68%;font-weight:800;text-transform:uppercase;font-size:clamp(2.6rem,1.4rem + 5vw,6rem);line-height:.88;text-wrap:balance}
+.sec-head h2 em,.big em,.ph h1 em{font-family:var(--f-serif);font-style:italic;font-weight:500;text-transform:none;color:var(--rose);font-stretch:100%;letter-spacing:-.02em}
+.sec-head .aside{display:grid;gap:16px;justify-items:start;justify-self:end;max-width:30rem}
+.sec-head .aside p{margin:0;color:var(--mist)}
+@media (max-width:760px){.sec-head{grid-template-columns:1fr}.sec-head .aside{justify-self:start}}
+
+/* spreads (home chapters) */
+.spreads{list-style:none;margin:0;padding:0 0 18px;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(280px,380px);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin}
+.spread{scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:4px;padding:24px 24px 28px;display:grid;grid-template-rows:auto auto 1fr;gap:12px;min-height:340px;transition:transform .4s cubic-bezier(.2,.75,.15,1)}
+.spread:hover{transform:translateY(-4px)}
+.spread .top-row{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.spread .n{font-family:var(--f-serif);font-style:italic;color:var(--rose);font-size:var(--step-2);line-height:1}
+.spread .when{color:var(--mist)}
+.spread h3{margin:0;font-family:var(--f-display);font-stretch:70%;font-weight:800;text-transform:uppercase;font-size:var(--step-2);line-height:.95}
+.spread blockquote{margin:0;align-self:end;font-family:var(--f-serif);font-style:italic;font-size:var(--step-1);line-height:1.25;text-wrap:pretty}
+.spread.mirror{background:var(--rose);border-color:var(--rose);color:var(--on-accent)}
+.spread.mirror .n,.spread.mirror .when{color:var(--on-accent)}
+.scroll-hint{color:var(--mist);margin-top:10px}
+
+/* lens */
+.belief-list{display:grid;gap:clamp(18px,2.5vw,28px)}
+.belief{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(16px,4vw,56px);align-items:center;padding-block:clamp(14px,2vw,24px)}
+.lens{position:relative;cursor:none;user-select:none;--x:50%;--y:50%;--r:0px;touch-action:pan-y}
+.lens .surface,.lens .under{margin:0;font-family:var(--f-display);font-stretch:66%;font-weight:850;text-transform:uppercase;font-size:clamp(2.4rem,1rem + 5.4vw,6.4rem);line-height:.9;text-wrap:balance}
+.lens .surface{position:relative}
+.lens .under{position:absolute;inset:0;background:var(--rose);color:var(--on-accent);font-family:var(--f-serif);font-style:italic;font-weight:500;text-transform:none;font-stretch:100%;letter-spacing:-.02em;display:flex;align-items:center;padding:0 .2em;clip-path:circle(var(--r) at var(--x) var(--y));transition:clip-path .45s cubic-bezier(.2,.75,.15,1);pointer-events:none}
+.lens.open .under{clip-path:circle(150% at var(--x) var(--y))}
+.belief .q{display:grid;gap:14px}
+.belief .q p{margin:0;font-family:var(--f-serif);font-style:italic;font-size:var(--step-1);line-height:1.3;text-wrap:pretty}
+@media (hover:none),(pointer:coarse){.lens{cursor:pointer}}
+@media (max-width:760px){.belief{grid-template-columns:1fr}}
+
+/* book teaser + book page */
+.book{background:var(--book-bg);color:var(--book-fg);overflow:hidden}
+.book .inner{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,100px);align-items:center;padding-block:clamp(72px,10vw,140px)}
+.cover-stage{perspective:1400px;display:grid;place-items:center}
+.cover{width:min(100%,360px);aspect-ratio:2/3;background:var(--cover-bg);color:var(--cover-fg);position:relative;display:grid;grid-template-rows:auto 1fr auto;padding:9% 9% 8%;transform:rotateY(-22deg) rotateX(4deg);transition:transform .9s cubic-bezier(.2,.75,.15,1);box-shadow:-2px 0 0 rgba(255,255,255,.08) inset,24px 34px 60px rgba(18,23,42,.38);border-radius:2px 6px 6px 2px}
+.cover::before{content:"";position:absolute;left:0;top:0;bottom:0;width:14px;background:linear-gradient(90deg,rgba(0,0,0,.35),rgba(255,255,255,.06) 60%,transparent);border-radius:2px 0 0 2px}
+.cover-stage:hover .cover{transform:rotateY(-6deg) rotateX(2deg)}
+.cover .tag{justify-self:start;padding:.35em .7em;border-radius:999px;box-shadow:inset 0 0 0 1px rgba(241,237,239,.4);font-size:.68rem}
+.cover .ttl{align-self:center;display:grid;gap:.1em}
+.cover .ttl b{font-family:var(--f-display);font-stretch:66%;font-weight:850;text-transform:uppercase;font-size:clamp(2rem,1.2rem + 2.4vw,3.2rem);line-height:.86}
+.cover .ttl i{font-family:var(--f-serif);font-style:italic;font-weight:500;font-size:clamp(2.4rem,1.4rem + 3vw,3.9rem);line-height:.9;color:var(--accent-2);letter-spacing:-.02em}
+.cover .au{display:flex;justify-content:space-between;align-items:end;gap:8px}
+.cover .au .label{font-size:.7rem}
+.cover .au .s{width:96px;color:var(--cover-fg);--sig-ul:var(--accent-2)}
+.book-copy{display:grid;gap:22px;min-width:0}
+.book-copy .label{margin:0}
+.big{margin:0;font-family:var(--f-display);font-stretch:66%;font-weight:850;text-transform:uppercase;font-size:clamp(2.6rem,1.2rem + 5.6vw,6.6rem);line-height:.86;text-wrap:balance}
+.book .big em{color:var(--book-fg)}
+.book-copy p{margin:0;max-width:36rem;color:var(--book-soft)}
+.book-copy blockquote{margin:0;max-width:36rem;font-family:var(--f-serif);font-style:italic;font-size:var(--step-1);line-height:1.3}
+.signup{display:flex;flex-wrap:wrap;gap:10px;max-width:34rem}
+.signup label{flex-basis:100%}
+.signup input{flex:1 1 220px;min-width:0;padding:.9em 1.1em;border-radius:999px;border:0;background:var(--field);color:var(--field-fg);font:inherit;box-shadow:inset 0 0 0 1.5px var(--line)}
+.signup input::placeholder{color:#6B6878}
+.book .btn{background:var(--cover-bg);color:var(--cover-fg)}
+.book .btn:hover{background:var(--field);color:var(--field-fg)}
+.note{min-height:1.5em;font-size:var(--step--1);margin:0}
+@media (max-width:860px){.book .inner{grid-template-columns:1fr}.cover{width:min(78%,300px)}}
+
+/* blur lens on the book title */
+.blurlens{position:relative;display:inline-block;cursor:none;--x:50%;--y:50%;--r:0px;user-select:none}
+.blurlens .surface{filter:blur(4px);opacity:.92;transition:filter .6s}
+.blurlens .under{position:absolute;inset:0;clip-path:circle(var(--r) at var(--x) var(--y));transition:clip-path .45s cubic-bezier(.2,.75,.15,1);pointer-events:none}
+.blurlens.open .under{clip-path:circle(150% at var(--x) var(--y))}
+@media (hover:none),(pointer:coarse){.blurlens{cursor:pointer}}
+
+/* how she works */
+.how .opener{margin:0 0 clamp(36px,5vw,64px);font-family:var(--f-serif);font-style:italic;font-weight:500;font-size:clamp(2rem,1rem + 4vw,5rem);line-height:1.02;letter-spacing:-.02em;max-width:18ch;text-wrap:balance}
+.how .opener::after{content:"";display:block;width:80px;height:3px;background:var(--rose);margin-top:28px}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1.5px solid var(--ink)}
+.steps li{padding:18px 16px 0 0;display:grid;gap:8px;align-content:start;min-width:0}
+.steps li+li{padding-left:16px;border-left:1px solid var(--line)}
+.steps .n{color:var(--rose);font-variant-numeric:tabular-nums}
+.steps b{font-family:var(--f-display);font-stretch:66%;font-weight:850;text-transform:uppercase;font-size:clamp(1.6rem,.8rem + 2vw,2.8rem);line-height:.95;overflow-wrap:anywhere}
+.steps p{margin:0;color:var(--mist);font-size:var(--step--1)}
+.dims-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:clamp(28px,4vw,48px)}
+.chip{padding:.45em .95em;border-radius:999px;box-shadow:inset 0 0 0 1.5px var(--ink)}
+.outcome{margin:clamp(36px,5vw,64px) 0 0;padding-left:20px;border-left:3px solid var(--rose);font-family:var(--f-serif);font-style:italic;font-size:var(--step-2);line-height:1.2;max-width:40rem}
+@media (max-width:900px){.steps{grid-template-columns:1fr}.steps li,.steps li+li{padding:14px 0;border-left:0;border-top:1px solid var(--line);grid-template-columns:3rem minmax(0,1fr)}.steps li p{grid-column:2}.steps li:first-child{border-top:0}}
+
+
+/* ---------- inner page hero ---------- */
+.ph{padding-block:clamp(40px,7vw,110px) clamp(32px,5vw,72px)}
+.ph .inner{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:clamp(24px,4vw,64px);align-items:end}
+.ph h1{margin:0;font-family:var(--f-display);font-stretch:62%;font-weight:850;text-transform:uppercase;font-size:clamp(3.4rem,1.4rem + 9vw,11rem);line-height:.82;letter-spacing:-.005em;text-wrap:balance}
+.ph .intro{display:grid;gap:16px;align-content:end}
+.ph .intro p{margin:0;color:var(--mist)}
+.ph .intro .lead{font-family:var(--f-serif);font-style:italic;font-size:var(--step-1);line-height:1.3;color:var(--ink)}
+@media (max-width:860px){.ph .inner{grid-template-columns:1fr}}
+
+/* ---------- story page ---------- */
+.prologue .inner{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,80px);align-items:start;padding-bottom:clamp(56px,8vw,110px)}
+.prologue figure{margin:0;display:grid;gap:12px}
+.prologue img{width:100%;height:auto;display:block;border-radius:2px}
+.prologue figcaption{color:var(--mist);font-size:var(--step--1)}
+.prose{display:grid;gap:1em;max-width:38rem}
+.prose p{margin:0}
+.prose .dc::first-letter{float:left;font-family:var(--f-serif);font-style:italic;font-weight:500;font-size:4.6em;line-height:.8;padding:.06em .1em 0 0;color:var(--rose)}
+@media (max-width:860px){.prologue .inner{grid-template-columns:1fr}.prologue figure{max-width:420px}}
+.toc{border-block:1.5px solid var(--ink)}
+.toc ol{list-style:none;margin:0;padding:14px 0;display:flex;flex-wrap:wrap;gap:8px 22px}
+.toc a{text-decoration:none}
+.toc a:hover{color:var(--rose)}
+.toc .n{font-family:var(--f-serif);font-style:italic;color:var(--rose);margin-right:6px;text-transform:none;letter-spacing:0}
+.chap{border-bottom:1px solid var(--line)}
+.chap .inner{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,80px);padding-block:clamp(56px,8vw,120px);align-items:start}
+.chap .head{position:sticky;top:calc(env(safe-area-inset-top,0px) + 90px);display:grid;gap:14px}
+.chap .n{font-family:var(--f-serif);font-style:italic;color:var(--rose);font-size:clamp(3rem,2rem + 3vw,5.4rem);line-height:.8}
+.chap h2{margin:0;font-family:var(--f-display);font-stretch:66%;font-weight:850;text-transform:uppercase;font-size:clamp(2.4rem,1.2rem + 4.4vw,5.4rem);line-height:.86;text-wrap:balance}
+.chap .when{color:var(--mist)}
+.chap .body{display:grid;gap:28px}
+.pull{margin:0;padding:clamp(20px,3vw,36px) 0;border-block:1.5px solid var(--ink);font-family:var(--f-serif);font-style:italic;font-weight:500;font-size:clamp(1.7rem,1rem + 2.6vw,3.2rem);line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
+.pull::before{content:"“";color:var(--rose)}
+.pull::after{content:"”";color:var(--rose)}
+.chap .pic{margin:0;max-width:440px}
+.chap .pic img{width:100%;height:auto;display:block}
+.chap.dark{background:var(--band-bg);color:var(--band-fg)}
+.chap.dark .when{color:var(--band-fg);opacity:.7}
+.chap.dark .n{color:var(--band-rose)}
+.chap.dark .pull{border-color:var(--band-fg)}
+.chap.dark .pull::before,.chap.dark .pull::after{color:var(--band-rose)}
+.raceline{width:100%;height:auto;display:block;color:var(--rose)}
+.raceline path{fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-dasharray:1400;stroke-dashoffset:1400;transition:stroke-dashoffset 2.2s cubic-bezier(.6,0,.2,1)}
+.chap.in .raceline path{stroke-dashoffset:0}
+.raceline .flag{fill:currentColor;opacity:0;transition:opacity .4s 2s}
+.chap.in .raceline .flag{opacity:1}
+@media (max-width:860px){.chap .inner{grid-template-columns:1fr}.chap .head{position:relative;top:0}}
+.younger{background:var(--rose);color:var(--on-accent)}
+.younger .inner{padding-block:clamp(72px,10vw,140px);display:grid;gap:clamp(28px,4vw,48px)}
+.younger .label{margin:0}
+.younger ol{list-style:none;margin:0;padding:0;display:grid;gap:clamp(24px,3vw,40px)}
+.younger li{font-family:var(--f-serif);font-style:italic;font-weight:500;font-size:clamp(1.8rem,1rem + 3vw,4rem);line-height:1.05;letter-spacing:-.02em;text-wrap:balance;max-width:24ch}
+.younger li+li{padding-top:clamp(24px,3vw,40px);border-top:1px solid rgba(255,255,255,.4)}
+
+/* ---------- book page ---------- */
+.bk-hero{background:var(--book-bg);color:var(--book-fg)}
+.bk-hero .inner{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:clamp(32px,6vw,90px);align-items:center;padding-block:clamp(48px,7vw,110px)}
+.bk-title{margin:0;font-family:var(--f-display);font-stretch:62%;font-weight:850;text-transform:uppercase;font-size:clamp(3.6rem,1.4rem + 9vw,10rem);line-height:.82}
+.bk-title .blurlens .under{color:var(--book-fg)}
+.bk-title .il{display:block;font-family:var(--f-serif);font-style:italic;font-weight:500;text-transform:none;letter-spacing:-.03em;font-size:1.12em;line-height:.9}
+.bk-hero .sigmark{width:200px;color:var(--book-fg);--sig-ul:var(--cover-bg)}
+.bk-hero .hint{color:var(--book-soft);font-size:var(--step--1);margin:0}
+.notebook ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.notebook li{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:clamp(22px,3vw,36px);display:grid;gap:18px;align-content:space-between;min-height:220px;
+  border-left:3px solid var(--rose)}
+.notebook blockquote{margin:0;font-family:var(--f-serif);font-style:italic;font-size:var(--step-1);line-height:1.3}
+.notebook .label{color:var(--rose)}
+@media (max-width:760px){.notebook ul{grid-template-columns:1fr}.bk-hero .inner{grid-template-columns:1fr}}
+.faq{display:grid;gap:0;border-top:1.5px solid var(--ink);max-width:56rem}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;padding:22px 0;display:flex;justify-content:space-between;gap:16px;font-family:var(--f-display);font-stretch:75%;font-weight:750;text-transform:uppercase;font-size:var(--step-1);line-height:1.1}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--rose);font-family:var(--f-serif);font-style:italic;font-size:1.5em;line-height:.6;transition:transform .3s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{margin:0 0 22px;max-width:42rem;color:var(--mist)}
+
+/* ---------- speaking page ---------- */
+.topics{list-style:none;margin:0;padding:0;counter-reset:t}
+.topics li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:8px clamp(16px,4vw,56px);padding:clamp(20px,3vw,32px) 0;border-top:1px solid var(--line);align-items:baseline}
+.topics li:last-child{border-bottom:1px solid var(--line)}
+.topics h3{margin:0;font-family:var(--f-display);font-stretch:70%;font-weight:800;text-transform:uppercase;font-size:var(--step-2);line-height:.95}
+.topics p{margin:0;color:var(--mist);max-width:38rem}
+@media (max-width:760px){.topics li{grid-template-columns:1fr}}
+.formats{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.formats li{padding:24px;border-radius:4px;background:var(--card);border:1px solid var(--line);display:grid;gap:10px;align-content:start}
+.formats b{font-family:var(--f-serif);font-style:italic;font-weight:500;font-size:var(--step-2);line-height:1;color:var(--rose)}
+.formats p{margin:0;color:var(--mist);font-size:var(--step--1)}
+@media (max-width:960px){.formats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.formats{grid-template-columns:1fr}}
+.contact .inner{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,80px);align-items:start}
+.contact .left{display:grid;gap:20px}
+.contact .left h2{margin:0;font-family:var(--f-display);font-stretch:68%;font-weight:800;text-transform:uppercase;font-size:clamp(2.4rem,1.2rem + 4.4vw,5.2rem);line-height:.9}
+.contact .left h2 em{font-family:var(--f-serif);font-style:italic;font-weight:500;text-transform:none;color:var(--rose)}
+.contact .left p{margin:0;color:var(--mist)}
+.cform{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.cform .full{grid-column:1/-1}
+.cform label{display:grid;gap:8px}
+.cform input,.cform select,.cform textarea{width:100%;padding:.85em 1em;border-radius:6px;border:0;box-shadow:inset 0 0 0 1.5px var(--line);background:var(--field);color:var(--field-fg);font:inherit}
+.cform textarea{min-height:140px;resize:vertical}
+@media (max-width:860px){.contact .inner{grid-template-columns:1fr}}
+@media (max-width:520px){.cform{grid-template-columns:1fr}}
+.socials{display:flex;flex-wrap:wrap;gap:10px}
+
+/* footer */
+footer .inner{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px 40px;align-items:end;padding-block:36px 44px;border-top:1px solid var(--line);color:var(--mist);font-size:var(--step--1)}
+footer p{margin:0;max-width:44rem}
+footer .sigmark{width:200px}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 18px}
+footer nav a{text-decoration:none}
+footer nav a:hover{color:var(--rose)}
+@media (max-width:760px){footer .inner{grid-template-columns:1fr}}
+
+
+/* paper grain over the whole page */
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.07;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .9 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) body::after{mix-blend-mode:screen;opacity:.05}}
+:root[data-theme="dark"] body::after{mix-blend-mode:screen;opacity:.05}
+
+/* ---------- v5: colour bands, grain on bands, her presence ---------- */
+.navy{--bg:var(--band-bg);--ink:var(--band-fg);--mist:var(--band-mist);--line:var(--band-line);--card:var(--band-card);--rose:var(--band-rose);background:var(--bg);color:var(--ink)}
+.grain{position:relative;isolation:isolate}
+.grain::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;opacity:.11;mix-blend-mode:screen;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .9 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.book.grain::after,.closer.grain::after{opacity:.16;mix-blend-mode:overlay}
+/* hero halo */
+.portrait-wrap{isolation:isolate}
+.portrait-wrap::before{content:"";position:absolute;left:50%;top:40%;width:92%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;z-index:-1;background:radial-gradient(closest-side,rgba(18,190,196,.34),rgba(18,190,196,.14) 55%,transparent 72%);pointer-events:none}
+/* payoff with study photo */
+.payoff{grid-template-columns:minmax(0,2fr) minmax(0,6fr) minmax(0,4fr);align-items:center}
+.payoff figure{margin:0;justify-self:end;width:min(100%,360px);position:relative;rotate:2deg}
+.payoff figure img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;filter:grayscale(.15) contrast(1.04);box-shadow:16px 16px 0 var(--rose)}
+.payoff figure figcaption{position:absolute;left:-14px;bottom:28px;background:var(--ink);color:var(--bg);padding:.4em .8em;rotate:-4deg}
+@media (max-width:860px){.payoff{grid-template-columns:1fr}.payoff figure{justify-self:start;width:min(78%,320px);margin-top:12px}}
+/* steps drawn as rings */
+.how.navy .opener::after{background:var(--rose)}
+.how .chip{box-shadow:inset 0 0 0 1.5px var(--band-line)}
+.steps{border-top:0;gap:0}
+.steps li{padding-top:0}
+.steps li+li{border-left:0}
+.steps .ring{position:relative;width:min(100%,170px);aspect-ratio:1;display:grid;place-items:center;margin-bottom:10px}
+.steps .ring .n{position:relative;font-family:var(--f-serif);font-style:italic;font-weight:500;font-size:clamp(1.6rem,1rem + 1.6vw,2.6rem);letter-spacing:-.02em;color:var(--ink)}
+@keyframes spin{to{rotate:360deg}}
+.steps li:not(:last-child) .ring::after{content:"";position:absolute;left:100%;top:50%;width:clamp(10px,2vw,30px);height:1.5px;background:var(--line)}
+@media (max-width:900px){.steps li,.steps li+li{border-top:0;align-items:center;grid-template-columns:76px minmax(0,1fr);column-gap:16px}.steps .ring{grid-row:span 2;width:76px;margin:0}.steps li:not(:last-child) .ring::after{display:none}}
+/* full-bleed closing band */
+.closer{background:var(--book-bg);color:var(--book-fg);overflow:hidden}
+.closer .letter{display:grid;gap:clamp(18px,2.4vw,28px);justify-items:start;padding-bottom:clamp(56px,8vw,120px)}
+.closer .label{margin:0}
+.closer .closing{margin:0;font-family:var(--f-serif);font-style:italic;font-weight:500;font-size:clamp(2rem,1rem + 3.4vw,4.4rem);line-height:1.04;letter-spacing:-.02em;text-wrap:balance}
+.closer .sigmark{width:min(340px,70vw);color:var(--book-fg)}
+.closer .sigmark.draw{clip-path:inset(0 100% 0 0);transition:clip-path 1.6s cubic-bezier(.6,0,.2,1)}
+.closer.in .sigmark.draw{clip-path:inset(0 0 0 0)}
+.closer .aside-q{margin:0;color:var(--book-soft)}
+.closer .btn{background:var(--cover-bg);color:var(--cover-fg)}
+.closer .btn:hover{background:var(--field);color:var(--field-fg)}
+.closer .small{margin:0;font-size:var(--step--1);color:var(--book-soft)}
+.closer .small a{color:var(--book-fg)}
+/* footer on navy with the big signature */
+footer.navy .inner{border-top:0;padding-block:clamp(48px,7vw,96px) 40px}
+footer .bigsig{max-width:1360px;margin-inline:auto;padding-top:clamp(48px,7vw,96px);border-bottom:1px solid var(--line)}
+footer .bigsig .sigmark{width:min(100%,780px);color:var(--ink);margin-bottom:-2%}
+footer.navy .inner > .sig{display:none}
+footer.navy .inner{grid-template-columns:minmax(0,1fr) auto}
+@media (max-width:700px){footer.navy .inner{grid-template-columns:1fr}}
+
+/* v6: about a quarter of Home in fuchsia */
+.band.rose{background:var(--book-bg);color:var(--book-fg)}
+.band.rose .label{color:var(--book-fg)}
+.band.rose .motto .w{color:rgba(255,244,248,.38)}
+.band.rose .motto .w.on{color:var(--book-fg)}
+.band.rose .motto .w.hot.on{color:var(--cover-bg)}
+.band.rose .by::before{background:var(--book-fg)}
+.band.rose .by .sigmark{color:var(--book-fg)}
+.band.rose.grain::after{opacity:.16;mix-blend-mode:overlay}
+.marquee.rose{background:var(--book-bg);color:var(--book-fg);border-color:var(--book-bg)}
+.marquee.rose span i{color:var(--cover-bg)}
+.blush{background:var(--blush)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .blush{background:var(--blush)}:root:not([data-theme="light"]) .band.rose .motto .w{color:rgba(18,23,42,.34)}:root:not([data-theme="light"]) .band.rose .motto .w.hot.on{color:var(--on-accent)}}
+:root[data-theme="dark"] .blush{background:var(--blush)}
+:root[data-theme="dark"] .band.rose .motto .w{color:rgba(18,23,42,.34)}
+:root[data-theme="dark"] .band.rose .motto .w.hot.on{color:var(--on-accent)}
+
+/* v7: hand-drawn layer (brush marks from the brand thread) */
+.mk{position:relative;display:inline-block;white-space:nowrap}
+.mk>svg.mk-draw{position:absolute;pointer-events:none;overflow:visible}
+.mk-draw{fill:currentColor;color:var(--mk,var(--rose))}
+.mk.circle>svg{left:-.2em;top:-.15em;width:calc(100% + .48em);height:calc(100% + .38em)}
+.lede em.mk{margin-left:.12em}
+.mk.under>svg{left:-.03em;top:100%;width:calc(100% + .06em);height:.22em;margin-top:-.02em}
+.mk.strike>svg{left:-.08em;top:56%;width:calc(100% + .16em);height:.3em;transform:translateY(-50%)}
+.lede em.mk{--mk:var(--ink)}
+.mk-draw mask path{stroke-dasharray:1 2;stroke-dashoffset:1.02;transition:stroke-dashoffset var(--mk-t,.9s) cubic-bezier(.55,0,.2,1) var(--mk-delay,.15s)}
+.mk-draw.in mask path{stroke-dashoffset:0}
+.hero .mk-draw{--mk-delay:1.1s}
+.hero .mk.circle .mk-draw{--mk-delay:1.8s;--mk-t:1.1s}
+.belief .lens .surface>svg.bstrike{position:absolute;left:-.06em;top:.47em;width:var(--sw,100%);height:.24em;transform:translateY(-50%);pointer-events:none;overflow:visible;--mk-t:1s}
+.belief:nth-child(2) .bstrike{transform:translateY(-50%) scaleX(-1)}
+.signup{position:relative}
+.signup>svg.arrow{position:absolute;right:calc(100% + 6px);top:-.4em;width:clamp(64px,7vw,104px);aspect-ratio:2.14;height:auto;--mk:var(--book-fg);--mk-t:.8s;rotate:8deg}
+.signup button{position:relative;overflow:visible}
+.signup button>svg.rays{position:absolute;right:-20px;top:-24px;width:24px;aspect-ratio:.93;height:auto;--mk:var(--book-fg);--mk-delay:.9s}
+.book .signup>svg.arrow,.book .signup button>svg.rays{--mk:var(--cover-bg)}
+@media (max-width:1100px){.signup>svg.arrow{display:none}}
+.steps .ring>svg.mk-draw{position:absolute;inset:0;width:100%;height:100%;overflow:visible;--mk-t:1.2s}
+@media (prefers-reduced-motion:reduce){.mk-draw mask path{stroke-dashoffset:0;transition:none}}
+
+/* v8: glass, plates, chapter drawings */
+.spread{position:relative}
+.spread .cdraw{position:absolute;right:18px;bottom:20px;width:44px;height:auto;fill:var(--rose);opacity:.9}
+.spread.mirror .cdraw{fill:var(--on-accent)}
+.spread blockquote{padding-right:48px}
+@media (min-width:1000px){.how.navy{background:var(--band-bg)}}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .how.navy{background-image:none}}
+:root[data-theme="dark"] .how.navy{background-image:none}
+.glass{--x:50%;--y:40%;--r:0px;cursor:none;outline-offset:-4px}
+.glass>img.reeded{position:absolute;pointer-events:none;-webkit-mask-image:radial-gradient(circle at var(--x) var(--y),transparent calc(var(--r) - 40px),#000 var(--r));mask-image:radial-gradient(circle at var(--x) var(--y),transparent calc(var(--r) - 40px),#000 var(--r));transition:opacity .5s}
+.glass.open>img.reeded{opacity:0}
+@media (hover:none),(pointer:coarse){.glass{cursor:pointer}}
+.glassband{position:relative;display:block;overflow:hidden;background:#061E26;color:#EAF7F6;min-height:clamp(440px,52vw,760px)}
+.glassband>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:74% 50%}
+.glassband .gb-copy{position:relative;z-index:1;pointer-events:none;height:100%;display:flex;align-items:center;min-height:inherit}
+.glassband .inner{width:100%;display:grid;gap:22px;justify-items:start}
+.glassband .label{margin:0;color:var(--accent-2)}
+.glassband .gb-h{margin:0;max-width:15ch;font-family:var(--f-display);font-stretch:66%;font-weight:850;text-transform:uppercase;font-size:clamp(2.2rem,1rem + 3.4vw,4.6rem);line-height:.9;text-wrap:balance}
+.glassband .gb-h em{white-space:nowrap;font-family:var(--f-serif);font-style:italic;font-weight:500;text-transform:none;color:var(--accent-2);letter-spacing:-.02em;font-stretch:100%}
+.glassband .gb-hint{color:rgba(234,247,246,.72)}
+@media (max-width:760px){.glassband{min-height:auto}.glassband>img{position:relative;height:auto;aspect-ratio:4/3;object-position:78% 50%}.glassband>img.reeded{position:absolute;top:0;left:0;width:100%;height:auto;aspect-ratio:4/3}.glassband .gb-copy{min-height:0;padding-block:28px 40px}}
+
+/* v9: brand-thread notes on v8 */
+.closer{position:relative;overflow:hidden;background:var(--book-bg);color:var(--book-fg);min-height:clamp(560px,56vw,820px)}
+.closer .shot{position:absolute;inset:0}
+.closer .shot>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:74% 50%}
+.closer .copywrap{position:relative;z-index:1;pointer-events:none;display:flex;align-items:center;min-height:inherit}
+.closer .copywrap .inner{width:100%}
+.closer .letter{max-width:min(46%,640px);padding-block:clamp(56px,7vw,110px);pointer-events:none}
+.closer .letter a,.closer .letter .btn{pointer-events:auto}
+.closer .closing{font-size:clamp(1.9rem,1rem + 2.6vw,3.8rem)}
+@media (max-width:760px){.closer{min-height:0}.closer .shot{position:relative;aspect-ratio:4/3}.closer .shot>img{object-position:80% 50%}.closer .copywrap{min-height:0}.closer .letter{max-width:none;padding-block:28px 56px}}
+@media (max-width:600px){.signup button>svg.rays{display:none}}
+.lede{line-height:1.08}
+.contact.rose{background:var(--book-bg);color:var(--book-fg);--mist:var(--book-soft);--line:rgba(255,244,248,.4)}
+.contact.rose .left h2 em{color:var(--book-fg)}
+.contact.rose .left h2 em.mk{--mk:var(--cover-bg)}
+.contact.rose .btn{background:var(--cover-bg);color:var(--cover-fg)}
+.contact.rose .btn:hover{background:var(--field);color:var(--field-fg)}
+.contact.rose .btn.ghost{background:transparent;color:var(--book-fg);box-shadow:inset 0 0 0 1.5px var(--book-fg)}
+.contact.rose .label{color:var(--book-fg)}
+.contact.rose.grain::after{opacity:.16;mix-blend-mode:overlay}
+.topics h3{position:relative;padding-left:1.15em}
+.topics h3>svg.tick{position:absolute;left:0;top:.02em;width:.85em;height:auto;aspect-ratio:1.22}
+.pearl-plate{background:var(--bg) none}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .pearl-plate{background-image:none}}
+:root[data-theme="dark"] .pearl-plate{background-image:none}
+
+/* v10: short version + stats as one fuchsia band, marquee navy */
+.marquee.navy{border-color:var(--band-bg)}
+.fuch{background:var(--book-bg);color:var(--book-fg);--ink:var(--book-fg);--bg:var(--book-bg);--mist:var(--book-soft);--line:rgba(255,244,248,.38);--rose:var(--cover-bg)}
+.fuch.grain::after{opacity:.16;mix-blend-mode:overlay}
+.fuch .payoff{padding-block:clamp(56px,7vw,96px) clamp(36px,5vw,64px)}
+.fuch .payoff .label{color:var(--book-fg)}
+.fuch .payoff p b{color:var(--cover-bg)}
+.fuch .payoff figure img{box-shadow:16px 16px 0 var(--cover-bg)}
+.fuch .payoff figure figcaption{background:var(--cover-bg);color:var(--cover-fg)}
+.proof.fuch{padding-bottom:clamp(24px,4vw,48px)}
+.proof.fuch b{color:var(--cover-bg)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .fuch .payoff p b,:root:not([data-theme="light"]) .proof.fuch b{color:var(--on-accent)}}
+:root[data-theme="dark"] .fuch .payoff p b,:root[data-theme="dark"] .proof.fuch b{color:var(--on-accent)}
+@media (max-width:700px){.pearl-plate{background-image:none}.ph .intro p{color:var(--ink)}}
+/* story: outlined numeral behind each chapter, tailor's cut line between chapters */
+.chap{position:relative;overflow:hidden}
+.chap::before{content:attr(data-n);position:absolute;right:-.04em;top:-.12em;font-family:var(--f-serif);font-style:italic;font-weight:500;font-size:clamp(12rem,8rem + 18vw,30rem);line-height:1;color:transparent;-webkit-text-stroke:1.5px var(--line);pointer-events:none}
+.chap.dark::before{-webkit-text-stroke-color:color-mix(in srgb,var(--band-fg) 14%,transparent)}
+.chap .inner{position:relative}
+.chap + .chap{border-top:0}
+.chap{border-bottom:1.5px dashed var(--line)}
+/* speaking hero portrait */
+.ph.with-pic .inner{grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:end}
+.ph .pic{position:relative;isolation:isolate;margin:0;align-self:end;display:grid;justify-items:end}
+.ph .pic img{width:min(100%,460px);height:auto;display:block;filter:drop-shadow(0 24px 34px rgba(18,23,42,.14))}
+.ph .pic::before{content:"";position:absolute;right:6%;bottom:0;width:72%;aspect-ratio:1;border-radius:50%;background:var(--rose);opacity:.9;z-index:-1}
+.ph.with-pic{overflow:hidden;padding-bottom:0}
+.ph.with-pic .stack{display:grid;gap:clamp(20px,3vw,36px);padding-bottom:clamp(32px,5vw,72px)}
+@media (max-width:860px){.ph.with-pic .inner{grid-template-columns:1fr}.ph .pic{justify-items:center}}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition-duration:0s!important;transition-delay:0s!important}
+  html{scroll-behavior:auto}
+  .marquee .track{flex-wrap:wrap;width:auto}
+}
+
+/* ===== Turquoise variant: deep teal ground, turquoise bands, yellow accent ===== */
+:root:not(#gv){
+  --bg:#061E26; --ink:#EAF7F6; --rose:#FFD84A; --mist:#93B7B9; --line:rgba(234,247,246,.16); --card:#0B2C35;
+  --band-bg:#021319; --band-fg:#EAF7F6; --band-dim:rgba(234,247,246,.32); --band-rose:#FFD84A; --band-mist:#8DB0B2; --band-line:rgba(234,247,246,.16); --band-card:#0B2C35;
+  --book-bg:#13BFC5; --book-fg:#03161C; --book-soft:rgba(3,22,28,.8);
+  --cover-bg:#061E26; --cover-fg:#EAF7F6; --field:#FFFFFF; --field-fg:#061E26;
+  --on-accent:#061E26; --accent-2:#FFD84A; --blush:#0A2731;
+  color-scheme:dark;
+}
+body::after{mix-blend-mode:screen!important;opacity:.05!important}
+.btn{background:var(--rose);color:#061E26}
+.btn:hover{background:#13BFC5;color:#03161C}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--bg)}
+.book .btn,.closer .btn,.contact.rose .btn{background:#061E26;color:#FFD84A}
+.book .btn:hover,.closer .btn:hover,.contact.rose .btn:hover{background:#FFD84A;color:#061E26}
+.top{background:rgba(6,30,38,.82)}
+.portrait{filter:drop-shadow(0 30px 40px rgba(0,0,0,.35))}
+.marquee.navy span i{color:#13BFC5}
+.motto .w.hot.on{color:#FFD84A}
+.how .steps .ring .n{color:var(--ink)}
+.steps .r5 .n{color:#061E26}
+.glassband .label,.glassband .gb-h em{color:#FFD84A}
+.spread .n{color:#13BFC5}
+.spread.mirror .n,.spread.mirror .when{color:#061E26}
+.lede .strike{color:var(--mist)}
+.closer .letter{max-width:min(44%,600px)}
+/* pass 1 from the brand thread */
+
+/* 1. Turquoise-to-blue bands instead of flat turquoise, with visible grain.
+      background-image (not background) so the solid colour stays underneath as a fallback. */
+.fuch,.book,.contact.rose{background-image:linear-gradient(118deg,#22DACB 0%,#13BFC5 34%,#12A4E2 100%)}
+.fuch.grain::after,.book.grain::after,.closer.grain::after,.contact.rose.grain::after{opacity:.34;mix-blend-mode:multiply}
+
+/* 2. Hero: a stage light behind her and a thin yellow ring, in place of the faint disc. */
+.hero{background-image:
+  radial-gradient(46% 62% at 74% 44%, rgba(34,218,203,.34), transparent 70%),
+  radial-gradient(70% 90% at 96% 30%, rgba(18,164,226,.30), transparent 66%)}
+.portrait-wrap::before{width:108%;top:42%;background:radial-gradient(closest-side,rgba(34,218,203,.78),rgba(18,164,226,.42) 50%,rgba(18,164,226,.12) 66%,transparent 76%)}
+.portrait-wrap::after{content:"";position:absolute;left:50%;top:42%;width:84%;aspect-ratio:1;translate:-42% -54%;border-radius:50%;z-index:-1;border:3px solid #FFD84A;pointer-events:none}
+
+/* 3. Legibility. The photo label was dark on dark (1.08 to 1); the small lines on the closing band were at 80% ink. */
+.fuch .payoff figure figcaption.label{color:var(--cover-fg)}
+.closer .aside-q,.closer .small{color:var(--book-fg)}
+
+/* 4. The strip under the hero in the action colour. */
+.marquee.navy{background:#FFD84A;color:#061E26}
+.marquee.navy span i{color:#0B7F8C}
+
+/* chosen book cover (Michal 2026-11-28: cover 1 = board G) */
+.cover{background:#061E26 url(book-cover.webp) center/cover no-repeat;padding:0}
+.cover>*{display:none!important}
+.bk-cover{justify-self:start;perspective:1200px}
+.bk-cover .cover{width:min(220px,46vw)}
+/* pass 2 from the brand thread */
+
+/* 1. "How I work": a corner of light at the top right. The picture carries its own transparency, so it needs no scrim and shows no edge. Desktop only. */
+@media (min-width:1000px){
+  .how.navy{background:url(plate-deep-corner.webp) right top/64% auto no-repeat,var(--band-bg) !important}
+}
+
+/* 2. Speaking hero: a curtain of turquoise-into-blue light behind her, held off the text by a scrim. Off on phones. */
+@media (min-width:701px){
+  .pearl-plate{background:linear-gradient(90deg,rgba(6,30,38,.94) 0%,rgba(6,30,38,.80) 36%,rgba(6,30,38,.10) 64%,rgba(6,30,38,0) 100%),url(plate-deep-blue-reeded.webp) 70% 40%/cover,var(--bg) !important}
+}
+
+/* 3. Step 05 sits on a filled yellow disc: its numeral must be ink, not white (it was 1.3 to 1). */
+.how .steps .r5 .n{color:#061E26}
+
+/* 4. Book page hero: the same turquoise-into-blue run as the other bands, so it is not the one flat slab. */
+.bk-hero{background-image:linear-gradient(118deg,#22DACB 0%,#13BFC5 34%,#12A4E2 100%)}
+
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><mask id="gv-ink" maskUnits="userSpaceOnUse" x="0" y="0" width="2688" height="1536"><rect width="2688" height="1536" fill="#000"/><path fill="#fff" d="M 1969.73 216.2 C 1983.59 215.038 1994.38 222.036 1993.55 237.755 C 1993.07 246.868 1984.35 253.306 1977.89 259.076 C 1867.03 358.112 1780.26 483.165 1705.29 610.665 C 1680.25 654.133 1656.18 698.149 1633.08 742.68 C 1599.07 807.493 1567.7 873.246 1529.55 935.75 C 1510.61 966.78 1471.77 967.911 1464.24 930.341 C 1461.77 918.064 1465.56 897.841 1465.67 885.044 C 1469.43 832.504 1479.47 780.72 1488.25 728.846 C 1469.69 744.631 1453.26 758.156 1432.91 772.273 C 1403.38 792.757 1361.37 814.27 1337.11 840.309 C 1325.21 853.076 1310.55 887.631 1302.71 904.205 C 1294.8 920.532 1286.7 936.766 1278.42 952.903 C 1219.34 1068.31 1149.17 1184.74 1049.71 1270.13 C 1024.17 1291.11 977.521 1327.2 942.127 1321.96 C 884.191 1313.39 901.258 1249.04 918.091 1213.16 C 930.494 1183.39 947.354 1154.85 964.799 1127.92 C 1033.68 1021.61 1122.56 936.25 1224.95 862.478 C 1241.49 850.559 1291.66 822.668 1293.54 803.066 C 1288.03 799.308 1269.26 816.41 1255.1 812.565 C 1232.33 806.383 1224.6 787.106 1227.81 764.895 L 1227.27 765.465 C 1217.4 776.099 1212.74 785.603 1204.14 796.82 C 1188.25 817.556 1164.75 844.43 1139.96 853.603 C 1121.46 860.448 1101.77 854.078 1085.08 845.628 C 1083.83 848.962 1082.53 852.591 1079.83 855.053 C 1068.32 865.541 1053.15 841.787 1040.73 841.804 C 1031.48 841.817 1007.84 864.507 981.421 862.968 C 965.583 862.045 956.042 849.161 946.463 838.142 C 935.919 847.328 926.678 855.304 915.485 863.791 C 895.252 877.898 865.58 898.36 841.755 888.541 C 786.356 865.208 839.246 794.009 868.458 770.219 C 898.279 745.934 926.864 720.355 967.946 735.541 C 971.926 728.498 976.337 719.108 984.125 715.929 C 996.142 711.024 1005.45 726.517 1008.82 735.906 C 1017.34 759.661 997.175 794.537 986.86 815.542 C 1003.69 807.943 1032.31 790.896 1044.11 776.948 C 1055.88 763.032 1067.26 732.467 1076.78 714.963 C 1094.18 682.98 1182.34 533.063 1203.01 519.929 C 1206.06 517.99 1209.77 516.985 1213.34 517.897 C 1217.37 518.929 1221.49 523.295 1223.39 526.864 C 1227.77 535.076 1224.99 545.36 1222.18 553.629 C 1216.84 569.425 1208.04 584.411 1199.67 598.751 L 1164.56 657.721 C 1152.63 677.719 1142.25 693.492 1134.73 715.603 C 1158.94 703.733 1189.24 681.713 1212.69 713.324 C 1215.9 717.655 1218.43 726.231 1223.08 728.852 C 1236.73 729.81 1244.58 708.078 1255.15 702.106 C 1266.13 695.895 1282.34 716.896 1286.47 724.899 C 1290.26 732.247 1278.81 752.067 1275.91 760.552 L 1275.49 761.818 C 1300 747.413 1340.74 691.088 1359.36 686.698 C 1364.71 687.449 1378.47 699.279 1381.36 704.032 C 1388.29 715.417 1358 764.945 1366.55 770.801 C 1372.24 770.476 1408.52 753.133 1417.38 749.445 L 1489.56 720.074 C 1498.04 669.145 1509.83 616.348 1519.14 565.217 C 1526.87 520.706 1533.6 476.026 1539.31 431.211 C 1543.52 400.003 1549.87 356.43 1550.53 325.29 C 1618.83 401.939 1561.36 619.1 1546.82 711.212 C 1541.43 745.393 1529.8 783.421 1528.66 818.608 C 1540.96 801.089 1555.13 774.786 1565.93 755.771 L 1624.47 652.856 C 1697.59 525.94 1779.53 399.891 1878.25 291.129 C 1900.01 267.158 1939.63 225.924 1969.73 216.2 z"/><path fill="#000" d="M 1247.16 904.889 L 1247.97 905.159 C 1248.62 907.49 1241.13 921.393 1239.41 924.597 C 1180.94 1033.64 1118.01 1150.71 1023.37 1232.64 C 1001.87 1251.26 978.025 1268.28 951.128 1276.97 L 949.594 1276.01 C 947.448 1270.3 951.327 1258.19 953.437 1252.14 C 974.493 1191.81 1013.31 1137.82 1051.91 1087.46 C 1057.87 1079.69 1065.01 1072.89 1071.11 1065.42 C 1108.43 1019.72 1150.75 978.142 1196.65 941.102 C 1211.09 929.48 1231.14 913.293 1247.16 904.889 z"/><path fill="#000" d="M 1172.67 740.733 L 1175.98 742.115 C 1187.43 757.081 1137.96 783.293 1128.77 791.375 C 1117.7 801.116 1107.33 809.929 1096.73 820.327 L 1095.03 821.95 C 1094.03 817.94 1106.64 791.566 1109.32 789.598 C 1125.23 777.916 1156.58 747.845 1172.67 740.733 z"/><path fill="#000" d="M 921.763 782.785 L 922.519 782.756 C 923.149 782.733 927.703 782.926 926.419 784.565 C 911.796 803.235 890.29 823.282 870.574 836.287 L 869.444 836.765 C 857.725 841.813 898.93 800.72 900.295 799.333 C 907.667 791.839 911.745 788.023 921.763 782.785 z"/><path fill="#fff" d="M 838.564 320.45 C 881.27 319.278 933.285 337.311 944.999 383.155 C 952.77 413.567 940.207 445.116 924.689 471.16 C 888.555 531.802 830.418 584.872 761.92 605.457 C 755.732 607.282 744.606 609.621 738.866 606.264 C 738.537 605.538 737.949 604.881 737.878 604.087 C 737.604 600.996 755.736 587.215 758.665 584.789 C 808.245 543.698 885.286 476.359 903.946 413.606 C 906.908 403.648 908.743 392.071 903.19 382.624 C 897.153 372.353 884.792 366.808 873.663 364.147 C 818.392 350.931 748.184 390.205 702.792 418.123 C 653.856 448.22 608.718 485.457 567.167 525.067 C 483.149 605.16 327.798 790.349 301.978 901.538 C 298.24 917.634 296.193 935.761 305.47 950.422 C 312.847 962.079 325.489 968.216 338.611 971.034 C 356.53 974.882 375.923 973.379 393.769 969.594 C 435.776 960.683 475.048 941.649 513.404 922.915 C 562.763 899.277 610.568 872.523 656.531 842.817 C 670.651 833.543 735.264 788.745 737.95 775.839 C 735.22 773.341 727.917 772.72 724.191 772.474 C 688.219 770.102 670.456 762.3 661.339 725.462 C 708.947 734.489 737.483 728.841 782.255 710.677 C 795.127 705.506 807.719 699.663 819.978 693.172 C 829.395 688.12 840.057 681.561 849.613 677.329 L 850.317 677.822 L 849.103 679.831 C 859.262 689.619 863.714 686.057 868.262 702.661 C 863.316 730.597 842.924 747.511 825.502 768.202 C 816.475 779.06 807.93 790.309 799.89 801.917 C 781.323 828.537 764.288 856.953 746.632 884.252 C 715.99 931.714 684.545 978.653 652.311 1025.05 C 634.807 1050 616.384 1075.17 596.998 1098.56 C 585.105 1111.97 567.297 1132.56 547.222 1124.05 C 528.018 1115.91 536.738 1084.8 544.97 1071.5 C 555.795 1054.01 571.916 1037.45 585.439 1021.47 C 608.984 993.531 631.656 964.872 653.422 935.53 C 667.378 916.632 680.084 900.784 690.054 879.467 C 671.065 886.18 644.518 905.115 625.367 915.36 C 555.96 952.492 445.331 1007.51 367.191 1011.38 C 335.911 1012.92 302.458 1007.01 278.666 985.187 C 261.599 969.534 253.295 948.035 252.524 925.122 C 249.045 821.826 404.186 633.263 475.456 556.232 C 497.415 532.771 520.139 510.037 543.59 488.067 C 619.08 416.426 729.647 324.648 838.564 320.45 z"/><path fill="#fff" d="M 1956.48 689.24 C 1975.17 687.675 1983.18 694.857 1995.21 708.409 C 1991.76 710.333 1987.78 712.132 1984.16 713.697 C 1940.83 732.446 1899.84 755.355 1870.73 793.576 C 1863.24 803.403 1856.57 814.144 1849.09 823.964 C 1844.97 829.383 1839.96 836.102 1832.57 836.295 C 1818.26 836.876 1820.59 822.856 1814.08 816.844 C 1806.44 814.44 1785.22 823.072 1773.48 823.637 C 1755.32 826.402 1748.39 817.528 1736.08 806.062 C 1728.79 799.274 1714.95 811.871 1708.85 816.591 C 1694.02 828.064 1675.06 843.244 1655.94 845.489 C 1646.69 846.579 1637.39 843.895 1630.15 838.045 C 1620.04 829.979 1617.1 819.946 1615.89 807.732 C 1617.21 772.759 1642.98 745.069 1669.89 725.534 C 1692.64 708.76 1715.57 704.708 1742.07 700.593 C 1770.36 695.514 1784.59 693.581 1783.24 728.029 C 1782.74 741.024 1769.19 779.104 1773.39 786.351 C 1778.51 787.542 1785.7 783.557 1790.05 780.862 C 1813.8 766.131 1831.5 743.846 1848.01 721.747 C 1852.74 715.415 1858.33 707.423 1865.34 703.578 C 1875.44 702.104 1878.81 713.981 1881.69 721.628 C 1887.03 719.561 1896.21 714.274 1901.57 711.314 C 1920.18 701.026 1935.35 693.282 1956.48 689.24 z"/><path fill="#000" d="M 1712 749.849 C 1733.63 749.148 1664.45 795.209 1661.56 797.103 C 1652.51 802.316 1666.23 786.611 1666.89 785.926 C 1680.7 771.621 1693.03 757.177 1712 749.849 z"/><path fill="#fff" d="M 2415.99 809.615 C 2341.76 801.154 2246.52 807.564 2172.98 816.253 C 2154.35 818.438 2135.77 820.95 2117.23 823.788 C 2092.52 827.497 2055.2 835.043 2033.03 830.889 C 1990.63 821.4 1968.02 774.045 1990.59 735.912 C 1996.29 726.286 2000.74 704.702 2008.68 699.049 C 2009.57 699.03 2010.3 699.024 2011.17 699.254 C 2018.69 701.255 2027.26 709.424 2030.71 716.211 C 2039.09 732.689 2026.89 747.411 2022.08 762.775 C 2020.14 768.96 2017.96 777.721 2021.4 783.702 C 2022.98 786.451 2025.66 788.291 2028.56 789.43 C 2044.34 795.623 2129.62 784.349 2151.63 782.828 C 2175.01 781.247 2198.43 780.46 2221.86 780.468 C 2283.43 781.006 2361.14 789.375 2419.92 807.38 L 2415.99 809.615 z"/><path fill="#fff" d="M 2056.64 621.803 C 2066.5 621.845 2067.07 623.21 2075.21 629.44 C 2096.09 645.413 2073.07 673.5 2059.65 687.539 C 2056.14 690.316 2049.37 694.478 2046.2 690.684 C 2036.32 678.356 2033.32 666.042 2041.45 651.728 C 2046.72 642.463 2049.52 630.366 2056.64 621.803 z"/><path fill="#fff" d="M 2419.92 807.38 C 2424.01 808.066 2428.59 809.886 2432.51 811.339 C 2427.91 811.011 2420.42 810.503 2415.99 809.615 L 2419.92 807.38 z"/></mask></defs><symbol id="gv-sig" viewBox="224 188 2236 1163"><rect width="2688" height="1536" fill="currentColor" mask="url(#gv-ink)"/></symbol></svg>
+
+<header class="top wrap">
+  <div class="inner">
+    <a class="sig" href="#home" aria-label="Gaby Vari, home"><svg class="sigmark" aria-hidden="true"><use href="#gv-sig"/></svg></a>
+    <nav class="nav label" aria-label="Main">
+      <a class="pl" href="#story" data-i18n="nav.story">Her story</a>
+      <a class="pl" href="#book" data-i18n="nav.book">The book</a>
+      <a class="pl" href="#speaking" data-i18n="nav.speaking">Speaking &amp; contact</a>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="hu" aria-pressed="false">HU</button>
+      </div>
+      <a class="btn cta" href="#book"><span data-i18n="nav.cta">Be first to read it</span></a>
+      <button class="btn ghost menu-btn" type="button" aria-expanded="false" aria-controls="drawer" data-i18n="nav.menu">Menu</button>
+    </nav>
+  </div>
+  <div class="drawer inner" id="drawer">
+    <ul>
+      <li><a href="#home" data-i18n="nav.home">Home</a></li>
+      <li><a href="#story" data-i18n="nav.story">Her story</a></li>
+      <li><a href="#book" data-i18n="nav.book">The book</a></li>
+      <li><a href="#speaking" data-i18n="nav.speaking">Speaking &amp; contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+<!-- ===================================================== HOME -->
+<div data-view="home" class="on">
+  <section class="hero wrap" aria-label="Introduction">
+    <div class="inner">
+      <div class="stage">
+        <h1 class="masthead" aria-label="Gabriella Vari"><span class="ln" aria-hidden="true" id="mh">Gabriella</span></h1>
+        <div class="portrait-wrap">
+          <img class="portrait" src="gabriella-hero.webp" width="1050" height="1400" alt="Gabriella Vari in a navy blazer, arms crossed, smiling">
+          <a class="seal" href="#book" aria-label="The book is coming">
+            <svg viewBox="0 0 160 160" aria-hidden="true"><defs><path id="ring" d="M80,80 m-62,0 a62,62 0 1,1 124,0 a62,62 0 1,1 -124,0"/></defs><text><textPath href="#ring" id="seal-text" textLength="386" lengthAdjust="spacing">The book is coming · Beyond the Illusion · </textPath></text></svg>
+            <span class="core" data-i18n="seal.core">Book</span>
+          </a>
+        </div>
+        <div class="surname" aria-hidden="true">Vari</div>
+        <div class="copy">
+          <p class="label role" data-i18n="hero.role"><b>Free-spirited. Unfiltered. Unapologetic.</b></p>
+          <p class="lede" data-i18n="hero.lede">I'm not here to <span class="strike">fit into</span> the world. I'm here to <em>experience&nbsp;it.</em></p>
+          <p class="sub" data-i18n="hero.sub">Racer, fashion designer, finance leader, community builder, founder of Beyond the Illusion. My first book tells how I learned that knowing a lot about life and truly seeing yourself are two very different things.</p>
+          <div class="ctas">
+            <a class="btn" href="#story"><span data-i18n="hero.cta1">Read my story</span> <span class="arr" aria-hidden="true">→</span></a>
+            <a class="btn ghost" href="#book" data-i18n="hero.cta2">Be first to read the book</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="marquee navy" aria-label="Chapters of her life">
+    <div class="track" aria-hidden="true">
+      <span data-i18n="mq.words">Motorsports. Fashion. Finance. Entrepreneurship. Wellness. Blockchain. International leadership. Travel. Spirituality. Consciousness. <i>Curiosity.</i></span>
+      <span data-i18n="mq.words">Motorsports. Fashion. Finance. Entrepreneurship. Wellness. Blockchain. International leadership. Travel. Spirituality. Consciousness. <i>Curiosity.</i></span>
+    </div>
+  </section>
+  <section class="wrap fuch grain">
+    <div class="inner payoff">
+      <p class="label k-rose" data-i18n="po.k">The short version</p>
+      <p data-i18n="po.t">“My life may appear to be a collection of very different chapters. But to me, they have always been connected by one thing. <b>Curiosity.</b>”</p>
+      <figure><img src="gabriella-study.webp" width="1050" height="1400" alt="Gabriella Vari, portrait" loading="lazy"><figcaption class="label" data-i18n="po.cap">Still curious</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="proof wrap fuch grain" aria-label="Highlights">
+    <div class="inner">
+      <ul>
+        <li><b>8,000</b><span data-i18n="pf.1">people in an international community I helped lead, across very different cultures</span></li>
+        <li><b>2,000</b><span data-i18n="pf.2">participants at the largest events I have organized</span></li>
+        <li><b data-i18n="pf.3b">Champion</b><span data-i18n="pf.3">kart racer as a teenager, and the only girl on the grid</span></li>
+        <li><b data-i18n="pf.4b">Own label</b><span data-i18n="pf.4">fashion designer of stage outfits for singers, actors and performers</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band grain wrap" aria-label="Motto">
+    <div class="inner">
+      <p class="label" data-i18n="motto.k">The motto</p>
+      <p class="motto" data-motto data-i18n="motto.t">The knowledge you have <span data-hot>right now</span> is only enough to get you where you are <span data-hot>right now.</span></p>
+      <p class="by"><svg class="sigmark" role="img" aria-label="Gaby Vari"><use href="#gv-sig"/></svg></p>
+    </div>
+  </section>
+
+  <section class="sec wrap blush" aria-labelledby="ch-h">
+    <div class="inner">
+      <div class="sec-head">
+        <h2 id="ch-h" data-i18n="ch.h">A life in <em>chapters</em></h2>
+        <div class="aside">
+          <p data-i18n="ch.p">I've changed direction more than once, usually just when I'd got good at something. Seven chapters, each with the line I'd keep from it.</p>
+          <a class="more" href="#story" data-i18n="ch.more">Read the full story</a>
+        </div>
+      </div>
+      <ol class="spreads" aria-label="Chapters">
+        <li class="spread"><div class="top-row"><span class="n">I</span><span class="label when" data-i18n="s1.w">Teens</span></div><svg class="cdraw" viewBox="0 0 103.7 127.4" aria-hidden="true"><path d="M57.8 14q.4-1.3-.1-1.9-.5-.5-7.7 1.3-7.1 1.8-9.4 2.2-2.2 .3-4.1 .5-1.9 .1-2 1 0 1-.3 2.2-.3 1.2 .5 2.6 .7 1.3 .3 2.2-.4 .9-.4 3.5 0 2.6-.2 2.8-.2 .1-1.5 .2-1.3 .1-2.4-.2-1-.3-2.2-.3-1.3 .1-2.3-.1-1-.2-2.3 0-1.3 .2-2.9-.7-1.6-1-2.5-1.1-.9-.1-2.1-.5-1.3-.5-1.3-1.3-.1-.8 .1-2.3 .1-1.6-.1-2.5-.2-.8 .1-2.3 .3-1.4-.1-2.4-.4-.9-.3-2.1 .1-1.1 .6-1.3l.5-.1-1.1-.5q-1.2-.5-1.4-.8l-.2-.2-.2 12q-.1 11.9-.5 20.1-.3 8.2-1.1 16.2-.8 7.9-.9 15-.2 7.2-.9 12.7-.6 5.5-.9 10.5-.3 5.1-.7 8.7-.4 3.7-1.4 7.6-.9 4-1.7 7-.8 3-1.1 3.3-.3 .3-.7 .3-.4-.1-.6-.5-.3-.4-.3-7.6 0-7.1 .9-22.2 .8-15.1 1-23.7 .1-8.6 1.2-17.1 1.1-8.5 1.4-21.1 .4-12.5 .2-18.6-.2-6.1 .2-8.1 .3-1.9 .6-2.6 .3-.6 .7-1 .4-.5 1-.6 .6-.2 1-.1 .4 0 1.1 .6 .6 .5 1.2 2.3 .5 1.9 .5 3.9l0 2.1 .3-.2q.3-.3 1.1-.3 .7-.1 7.9 .9 7.3 1 10.6 1 3.4 0 6.7-.6 3.4-.5 9.3-2 5.9-1.5 6.3-1.6 .5-.1 1.3-.3 .9-.2 2.2-.4 1.3-.3 3.6-.5 2.3-.3 4.7-.3 2.3 .1 3.7 .2 1.4 .2 2.3 .4 .9 .2 1.3 .4 .5 .1 .9 .2 .4 .2 .9 .3 .4 .1 1.3 .5 .8 .3 1.3 .5 .4 .1 1.2 .5 .9 .3 1.7 .7 .8 .4 1.6 .8 .8 .4 1.2 .6 .4 .2 .8 .4 .4 .2 5 2.6 4.6 2.5 7.6 3.8 3 1.3 3.4 2.2 .4 .9 .5 1.4 0 .6 0 15 0 14.5 0 23.2-.1 8.8-.2 9.2-.1 .4-.7 .8-.6 .4-1.7 .2-1.2-.2-4.2-1.4-2.9-1.1-9.3-3.9-6.3-2.8-8.7-3.6-2.4-.8-4.8-1.2-2.5-.4-4.9-.4-2.5 .1-4.5 .4-2.1 .3-4.2 .8-2 .5-9.2 2.6-7.2 2.1-8.1 2.3-.9 .2-1.8 .3-.8 .2-1.3 .3-.4 0-2.2 .2-1.8 .2-2.8 .2-.9 0-1.3 0-.5-.1-1.4-.1-.9 0-3.1-.3-2.2-.3-7.9-1.7-5.7-1.4-5.7-1.6 0-.2 .1-.3 .2 0 5 .4l4.8 .5-.8-.1q-.8-.2-2-.6-1.2-.5-1.9-.4-.6 .1-2.1-.1-1.6-.2-1.7-.3-.2-.1-.1-1.3 .2-1.2-.2-2.5-.4-1.4-.2-2.4 .2-1.1 .1-2.3-.1-1.2 0-2.2 .1-1.1 0-2.7-.1-1.5 .1-1.7 .1-.3 1.7-.1 1.6 .1 2.5 .8 .9 .7 4.6 1.3 3.6 .5 4.7 .3 1.1-.3 2.3-.1 1.2 .3 2.4 .1 1.3-.2 1.8 1.2 .5 1.5 .3 2.5-.2 1-.2 2.1 0 1.1-.3 2.2-.4 1.1 .1 2.4 .4 1.4 .1 2.4l-.4 1 4.3-.8q4.2-.8 11.5-3 7.3-2.1 7.6-3 .2-.9 0-6.6-.2-5.6 1.3-6.2 1.6-.5 5.1-.9 3.6-.4 4.7-.2 1.1 .3 2.4 .2 1.3 0 2.4 .1 1.2 .1 2.8 1 1.6 .9 1.3 4.1-.3 3.2-.3 5.3 0 2.1 .3 3.2 .3 1.2 3.6 2.5 3.4 1.3 8.1 3.7 4.7 2.3 6.7 3.1l2 .8 0-7.4q0-7.4-2.2-8.6-2.2-1.2-3.3-1.5-1.2-.3-2.4-1.3-1.1-.9-2.6-1.2-1.6-.3-2.5-.9-.9-.7-2.3-1.2-1.4-.5-2.4-1.2-.9-.7-1.1-3.7-.2-2.9-.1-4.2 .2-1.3 .2-2.6 0-1.3-.2-2.6-.2-1.3-.1-1.4 .1-.2 .3-.2 .2 0 1.5 .8 1.3 .7 5 2.4 3.8 1.6 4.5 2.2 .7 .5 2.2 .9 1.4 .4 3.5 1.6l2.1 1.2 0-7.7q0-7.8-.4-8-.4-.1-.8-.3-.5-.2-1.3-.5-.8-.3-2.1-.9-1.2-.6-2.4-1.2-1.2-.5-5-2.5-3.9-2.1-6.2-3l-2.3-1-.2 1.8q-.2 1.8-.1 3.2 .2 1.4 .1 2.4-.2 1.1-.1 1.7 .2 .7-.3 2.1l-.4 1.5-1.9-.5q-1.9-.4-4.8-.6-2.9-.2-4-.6-1.1-.3-2.2-.1-1.1 .3-3.4 1.1-2.2 .8-2.4 .7-.1-.2-.6-1.8-.4-1.5 .3-2.7 .7-1.1 .1-2.4-.6-1.2-.5-2.3 0-1 .4-2.4zM36.5 38.1q0-1.3-.5-3.3-.6-1.9-.5-2.2 .1-.2 1.9-.3 1.7-.1 2.9-.6 1.2-.4 2.4-.5 1.2-.1 2.2-.7 1-.6 2.4-.8 1.4-.2 2.6-.2 1.2 .1 2.4-.5 1.1-.5 2.3-.6 1.1-.1 1.3 0 .2 .1 .5 1.1 .2 1.1-.1 3.4-.3 2.4-.3 3.3 .1 .9-.1 2.3-.3 1.4-.2 2.2 .1 .8-1 1.6-1.2 .8-2.7 1.2-1.5 .3-2.4 .4-.8 0-4.2 1.3-3.4 1.3-6 1.5-2.5 .1-2.7-.1-.1-.2-.1-1.4 .1-1.2-.4-2.3-.4-1.1-.1-2.3 .4-1.2 .4-2.5z"/></svg><h3 data-i18n="s1.h">The Grid</h3><blockquote data-i18n="s1.q">I was the only girl competing among boys, and I absolutely loved it.</blockquote></li>
+        <li class="spread"><div class="top-row"><span class="n">II</span><span class="label when" data-i18n="s2.w">Early adulthood</span></div><svg class="cdraw" viewBox="0 0 106.2 111.2" aria-hidden="true"><path d="M7.1 93.6q5.1-7.8 6.3-9.6 1.2-1.9 1.6-2.5 .4-.7 .6-1.1 .3-.3 .6-.8 .3-.5 .7-1.1 .4-.7 .7-1.1 .3-.5 .7-1.2 .3-.6 1.2-2.1 .9-1.5 2.7-4.3 1.7-2.7 8.6-12.5 6.8-9.8 10.3-13.8 3.5-4 4.9-5.7 1.3-1.8 8.4-10.3 7-8.5 7.9-9.5 .9-1 1.5-1.6 .6-.6 2.6-3 2-2.3 3.4-4.1 1.3-1.7 1.6-2.1 .2-.3 .5-.6 .3-.4 .6-.7 .3-.4 .8-.9 .6-.6 1.2-1.1 .7-.6 1.6-1.1 .8-.6 1.7-.7 .9 0 1.7 .3 .7 .4 1.1 .8 .4 .5 .6 1 .2 .6 .1 1.5 0 .8-.9 2.6-.9 1.7-2.8 3.9l-1.9 2.1 3.1 .8q3.2 .8 5 1.3 1.7 .5 2.5 .7 .7 .3 1 .4 .4 .1 .7 .3 .4 .1 2.1 1 1.7 .9 3.1 2.2 1.5 1.3 3.2 3.8 1.8 2.4 3.5 5.7 1.7 3.3 2.7 6.6 1 3.2 1.2 4.7 .3 1.6 .4 3.1 0 1.5-.2 4.3-.3 2.7-1.5 5.9-1.2 3.2-2.6 5.8-1.4 2.7-3.2 5.1-1.7 2.5-3.2 4.2-1.5 1.6-3.2 3.3-1.7 1.6-2 4.5-.3 2.8-1 5-.6 2.3-1.8 4.7-1.2 2.4-2.7 4.6-1.6 2.2-2.8 3.6-1.3 1.4-2.6 2.7-1.4 1.3-4.1 3.4-2.7 2.1-4.8 3.2-2 1-4.6 1.8-2.5 .8-7 1.5-4.4 .6-6.6 .6-2.2 .1-4.4 0-2.2-.1-3.7-.4-1.5-.2-1.9-.3-.4-.1-.7-.2-.4-.1-.8-.2-.4-.2-1.4-.7-1-.6-1.9-1.3-1-.7-2.2-2.2-1.2-1.4-3.1-4.5-1.9-3-3.1-4.5-1.1-1.4-1.1-1.5l.1-.2 .8 .9q.9 .8 1.6 1.7 .6 .8 2.3 3.2 1.7 2.3 2.7 3.4 .9 1.1 2 1.9 1 .9 2.3 1.5 1.2 .6 3.2 .9 2.1 .3 4.6 .3 2.4-.1 5.3-.3 2.8-.3 6.6-1 3.9-.7 6.2-1.5 2.2-.9 4-1.9 1.8-1 3.5-2.3 1.6-1.3 3.9-3.6 2.2-2.2 3.7-4.2 1.5-1.9 2.4-3.4 .9-1.5 1.9-3.7 .9-2.2 1.4-4.2 .4-2 .5-2.5l0-.5-1.7 .9q-1.7 .9-3.2 1.4-1.5 .5-3.8 .8-2.3 .4-4.6 .4-2.3 0-4.5-.2-2.3-.3-4.5-.7-2.2-.5-4.3-1.1-2.2-.7-2.5-.8-.3-.2-.7-.3-.3-.1-.7-.3-.3-.1-.7-.3-.3-.1-.7-.3-.3-.1-1.4-.7-1-.6-1.9-1.4-.9-.7-1.9-1.9-1-1.1-1.9-2.4-.8-1.2-2.2-4.3-1.4-3.1-2.2-6l-.7-3-2.5 2.7q-2.5 2.7-3.6 4-1.1 1.4-1.7 2-.6 .7-1.8 2.1-1.1 1.4-2.2 2.7-1.1 1.3-2.9 3.3-1.8 1.9-6 6.4-4.3 4.5-11.2 12.6-6.9 8-6.9 8l-.1 0 0 0q0-.1 5.1-7.8zM44.7 53.2q-1.7 1.9-1.6 3.1 0 1.1 .5 3.2 .4 2 1.8 5.2 1.4 3.2 3 5.4 1.6 2.2 2.7 3.1 1 .8 2.2 1.5 1.2 .6 3.5 1.4 2.3 .8 4.7 1.4 2.4 .5 4.5 .8 2.1 .2 4.6 .2 2.5 0 4.2-.2 1.7-.2 3.4-.8 1.6-.5 2.8-1 1.2-.6 2.7-1.7 1.6-1.1 1.5-3.8-.1-2.7-.5-5.8-.4-3.1-1-5.4-.7-2.4-1.5-4.2-.8-1.9-1.7-3.3-.9-1.4-2.1-2.6-1.1-1.2-3.3-2.8-2.2-1.7-4-2.6-1.8-.9-4-1.7-2.3-.9-4.2-1.1-2-.3-3.5-.2-1.6 .2-3.2 .8-1.5 .5-3.3 1.5-1.8 .9-4.1 4.2-2.3 3.4-4.1 5.4zM56.5 37.9l-1.8 2 1.2-.4q1.3-.5 2.8-.7 1.5-.3 2.6-.3 1.2 0 3 .3 1.9 .3 3.7 .9 1.8 .6 3.2 1.2 1.3 .6 3.3 1.8 2 1.1 3.5 2.2 1.5 1.2 2.6 2.3 1 1.1 1.5 1.7 .5 .6 1 1.2 .4 .6 1.2 2 .7 1.4 1.3 2.8 .6 1.4 1.4 4.7 .9 3.3 1.1 4.8 .2 1.5 .3 2.6 .1 1.1 .1 1.9 .1 .7 .1 1.1 0 .3 0 .5l0 .1 1.7-1.8q1.7-1.9 3.5-4.4 1.9-2.6 3.2-5 1.3-2.5 2.3-5.1 1-2.5 1.2-3.9 .3-1.3 .3-2.9 .1-1.7 0-3.1-.1-1.3-.4-3-.4-1.7-1-3.7-.7-2-1.7-4.2-1-2.2-2.8-5.1-1.8-3-3.1-4.3-1.3-1.4-3-2.4-1.6-1-3.2-1.6-1.7-.6-6.7-2.1-5.1-1.5-5.2-1.4 0 0-.3 .4-.3 .3-1.2 1.3-.9 .9-1.7 2-.9 1-1.9 2.4-1 1.5-4 5.3-3 3.8-3.8 4.8-.9 1-1.8 2-.8 1-2.5 3.1zM68.2 16.6q-.3 .9-.1 1.2 .2 .2 .6 .1 .5 0 1.8-1.1l1.3-1.2-.7-.4q-.7-.4-.8-.9-.1-.5 .4-.8 .5-.4 1.5-.1 1.1 .3 1.7-.8 .5-1.1 .5-1.8l0-.7-.7 .1q-.7 .1-2 1.2-1.2 1.2-2.2 2.7-1.1 1.5-1.3 2.5z"/></svg><h3 data-i18n="s2.h">The Atelier</h3><blockquote data-i18n="s2.q">I loved the creative process: imagining something that didn't exist and bringing it into reality.</blockquote></li>
+        <li class="spread"><div class="top-row"><span class="n">III</span><span class="label when" data-i18n="s3.w">The finance years</span></div><svg class="cdraw" viewBox="0 0 121.9 116.6" aria-hidden="true"><path d="M98.2 10.6q3.5-2.5 3.6-2.5 .1-.1 .2-.1 0-.1 .3-.2 .2-.2 .6-.4 .5-.3 2.3-1.3 1.8-.9 2.3-1.1 .4-.2 1.1-.5 .7-.3 4.1-1.4 3.5-1.1 4.2-1 .7 .1 1.1 .3 .4 .3 1 .9 .5 .6 .7 1.8 .2 1.2 .2 3.5-.1 2.2-.3 6-.2 3.9-.5 5.8-.3 1.9-.9 3.5-.6 1.6-1.1 2.4-.5 .9-1 1.1-.6 .3-1 .1-.4-.1-.9-1.1-.5-.9-.8-2.5-.4-1.6-.6-3.3-.1-1.6 .1-3l.1-1.5-.3 .7q-.4 .6-1.1 1.8-.7 1.1-.9 1.4-.2 .3-1.2 1.9-1.1 1.6-1.2 1.9-.2 .2-.5 .8-.4 .5-.5 .8-.2 .3-.3 .5-.2 .3-.7 1.1-.6 .8-2 3.3-1.5 2.6-2 3.4-.5 .9-.9 1.5-.4 .5-.9 1.3-.5 .9-1 1.7-.5 .8-.9 1.3-.3 .6-.5 .8-.1 .3-2.4 4.6-2.3 4.3-3.1 5.5-.9 1.2-2 1.7-1.2 .4-2.4 .1-1.1-.3-5.8-4.9-4.6-4.5-6.5-6.9l-1.9-2.3-5.1 8.8q-5.1 8.8-7.5 12.7-2.4 3.8-6.3 11-4 7.1-4.5 7.9-.6 .8-1.4 1.3-.8 .5-1.4 .6-.5 .1-1.5-.1-1.1-.2-1.6-.7-.6-.4-1.1-1-.6-.5-1.2-1.2-.6-.8-2-2.2-1.3-1.4-5.1-6l-3.8-4.6-.8 1.1q-.8 1.1-3 3.9-2.2 2.8-3 3.8-.7 1-2 2.9-1.3 1.9-1.5 2.2-.2 .3-.6 .8-.4 .5-.6 .8-.2 .3-.6 .8-.4 .5-1.3 1.5-.8 1-1 1.3-.2 .2-1.2 1.5-1 1.2-1.9 2.5-1 1.3-1.2 1.6-.2 .2-1 1.2-.8 1-2.1 2.3-1.4 1.4-2.3 2-.8 .6-1.4 .7-.5 .1-1-.1-.5-.3-.7-.8-.2-.6 0-1.1 .1-.6 .5-1.3 .3-.7 .8-1.6 .5-.8 .6-1.1 .2-.2 .8-1.2 .6-.9 .8-1.2 .2-.3 1.4-1.8 1.2-1.6 3.4-4.3 2.3-2.8 2.4-3.1 .2-.2 .6-.7 .3-.6 1.2-1.9 .9-1.3 1.6-2.3 .8-1.1 1.1-1.6 .4-.6 1.1-1.7 .7-1.1 3.7-5.3 3-4.3 3.9-5.2 .9-.9 1.8-1.3 .9-.3 1.4-.3 .5 0 1.4 .2 .8 .3 1.4 .7 .5 .4 2.6 2.4 2 2 6.1 6.9l4.1 4.9 .5-.8q.4-.7 2-3.8 1.6-3.1 2.9-5.4 1.2-2.4 3.2-5.7 2-3.4 3-5 1.1-1.6 2.4-3.9 1.3-2.2 3.6-5.8 2.2-3.5 3.8-6.7 1.7-3.2 2-3.6 .2-.4 1.1-1.1 .9-.6 2.4-.5 1.4 .2 1.9 .6 .6 .4 3 3 2.5 2.7 3.9 4.1 1.3 1.3 1.7 1.8 .5 .4 1 .9 .4 .4 .9 .9 .5 .5 .7 .7 .2 .3 1.1 1.3l1 1 5.3-8.3q5.3-8.3 6.9-11.1 1.5-2.9 1.5-2.9 0 0 .2-.3 .2-.3 .3-.6 .2-.2 1-1.7 .9-1.4 1.4-2.2 .5-.8 1.1-1.9 .7-1.1 .8-1.4 .2-.2 .7-1 .5-.8 .7-1.1 .2-.3 .3-.6 .2-.3 .3-.4l.1-.2-2 .5q-1.9 .6-2.3 .6-.5 .1-1.2 .3-.8 .3-5.1 .8l-4.4 .5 0-.3q0-.2 3.5-2.8zM2.9 110.9q.4-.2 2.8-.5 2.4-.2 17.6 0 15.2 .2 29.8-.7 14.6-.9 30.4-.5l15.9 .4-10.9 .4-10.8 .5 9.1 0q9.1-.1 20.8-.4l11.8-.3-12.9 1.5q-12.9 1.6-26.3 1.8-13.5 .1-19.3 .7-5.8 .5-9.4 .6-3.5 .1-8.8 .1-5.3 .1-11.2-.2-5.9-.3-14.7-.2-8.8 .1-10.6-.2-1.7-.2-2.7-.5-1-.4-1.2-.6-.2-.3-.2-.8 0-.4 .2-.7 .2-.3 .6-.4z"/></svg><h3 data-i18n="s3.h">The Trading Floor</h3><blockquote data-i18n="s3.q">What fascinated me most wasn't simply selling a financial product. It was understanding people.</blockquote></li>
+        <li class="spread"><div class="top-row"><span class="n">IV</span><span class="label when" data-i18n="s4.w">Alongside it all</span></div><svg class="cdraw" viewBox="0 0 69.2 124.0" aria-hidden="true"><path d="M6.5 17.4q.8-.9 1.1-1.2 .2-.3 .5-.6 .3-.2 .5-.5 .3-.2 .4-.3 .1-.1 .8-.8 .8-.6 1-.8 .3-.3 .5-.5 .3-.3 .9-.8 .5-.4 1.7-1.3 1.2-.8 1.5-1 .3-.2 .6-.4 .3-.2 1.5-1.1 1.2-.8 1.8-1.2 .6-.3 .6-.3 0-.1 .1-.1 0 0 .2-.1 .3-.2 .6-.3 .3-.2 .3-.2 0 0 .4-.2 .5-.3 .9-.4 .3-.2 1.3-.6 1-.5 1.3-.6 .4-.2 .8-.3 .4-.2 .8-.3 .4-.2 1.1-.4 .8-.2 1.2-.4 .4-.1 .8-.2 .4-.1 1.2-.2 .9-.2 1.7-.2 .8-.1 3.2 0 2.4 0 4.4 .3 2 .4 3.2 .7 1.2 .3 1.5 .5 .4 .1 1.1 .4 .8 .3 1.5 .6 .7 .3 1.4 .6 .7 .4 1 .5 .4 .2 .7 .4 .4 .2 .7 .3 .3 .2 1 .6 .7 .4 1.3 .8 .7 .4 .9 .6 .3 .2 .5 .4 .1 .1 .2 .2 .1 0 .5 .4 .4 .3 1.8 1.4 1.3 1 1.6 1.3 .4 .3 .7 .6 .3 .4 1 1.2 .7 .9 .9 1.2 .2 .2 .5 .6 .3 .4 .5 .8 .2 .4 1.2 2.7 1 2.2 1.1 2.3 0 .1 0 .2 .1 .1 .2 .5 .1 .4 .3 1.1 .2 .8 .4 1.6 .2 .7 .4 1.8 .3 1.2 .6 4.3 .3 3.1 0 6-.4 2.9-1.4 6.1-1 3.2-2 4.7-1.1 1.6-2.2 3-1.2 1.3-3 2.9-1.8 1.5-6.8 5.1-5 3.6-6.3 4.9-1.3 1.4-1.9 2.3-.6 .9-.8 1.1-.2 .2-.4 .5-.2 .2-.3 .4-.2 .3-1.9 3.1-1.6 2.9-2.7 5.5-1 2.5-1.6 4.9-.5 2.3-1 5.8-.4 3.5-.6 3.9-.1 .3-.4 .5-.3 .2-.8 .2-.6 0-1-.4-.4-.4-.6-2-.2-1.6-.6-3.7-.4-2-.6-3.4-.2-1.5-.3-3.4-.1-2 .2-4.3 .2-2.3 .5-3.7 .3-1.3 1.4-4.2 1.1-2.8 2-4.5 .9-1.6 1.7-2.6 .7-1 2.8-3 2-1.9 2.3-2.1 .3-.3 .6-.5 .3-.2 .6-.5 .3-.2 .6-.4 .3-.3 3.2-2.4 3-2.2 5.3-4.8 2.3-2.6 2.8-4.2 .6-1.5 1-4.3 .4-2.9 .2-5.7-.2-2.8-.8-5.3-.6-2.4-1.4-3.9-.8-1.5-1.8-2.5-1.1-1-1.7-1.5-.7-.5-.9-.7-.3-.2-.5-.3-.3-.2-.8-.5-.5-.3-1.7-1.2-1.3-.8-3.7-1.9-2.3-1.1-4-1.6-1.6-.6-3.5-.8-1.9-.3-3.7-.2-1.9 .1-3.8 .8-1.9 .6-4.9 2.5-3.1 1.9-5.3 3.8-2.1 1.9-3.6 3.5-1.4 1.7-1.8 2.4-.3 .6-.7 2.2-.4 1.6-.7 5.8-.4 4.3-.8 6.1-.4 1.8-1.3 3.6-1 1.8-1.4 2.1-.5 .4-1.1 .4-.5 .1-1-.2-.5-.2-.8-.5-.2-.3-.6-1.6-.3-1.3-.4-3.9-.2-2.6-.1-5.8 .1-3.2 .2-4.4 .1-1.1 .2-1.9 .2-.8 .7-2.4 .4-1.6 1-2.9 .5-1.2 .7-1.6 .3-.4 .6-.7 .2-.4 1-1.3zM25.9 111.8q.3-1 1-1.8 .6-.8 1.6-1.3 .9-.5 2.5-.7 1.7-.2 2.8 0 1.2 .2 2.4 .8 1.2 .6 2.1 1.9 .9 1.2 1.2 1.7 .2 .5 .4 1.7 .2 1.1 0 2.3-.2 1.2-.4 1.7-.3 .5-1 1.4-.8 .9-1.8 1.5-1 .6-2.2 .8-1.1 .2-2.3 0-1.2-.2-2.4-.8-1.3-.7-2.3-1.7-.9-1.1-1.4-2.8-.6-1.6-.6-2.7 0-1 .4-2z"/></svg><h3 data-i18n="s4.h">The Search</h3><blockquote data-i18n="s4.q">I wasn't looking for another belief system to blindly follow.</blockquote></li>
+        <li class="spread"><div class="top-row"><span class="n">V</span><span class="label when" data-i18n="s5.w">The international years</span></div><svg class="cdraw" viewBox="0 0 108.3 109.6" aria-hidden="true"><path d="M72.6 36.8q3.3-1 3.3-2.2 0-1.1-.4-5.5-.3-4.4-1-7.4-.6-3-1.3-5-.8-2.1-1.9-3.9-1.1-1.8-4.8-3-3.8-1.2-7.3-1.9-3.5-.6-6.5-.8-3.1-.2-6.6-.1-3.6 .2-6.6 .8-3 .6-5.9 1.6-2.9 .9-6.1 2.5-3.3 1.6-6.3 3.6-3 2.1-5.3 4.1l-2.4 2.1 .8-.8q.7-.7 1.1-1.1 .4-.3 1.5-1.3 1.2-1.1 3.7-3 2.5-1.8 4.8-3.2 2.2-1.3 5-2.6 2.9-1.3 5.9-2.2 3-.9 5.5-1.4 2.6-.4 5.2-.6 2.6-.2 5.6 0l3 .1-.9-.1q-.9-.1-1.9-.1-1.1-.1-2.6-.1-1.6 0-4.7 .3-3.2 .2-6.2 .9-3.1 .7-6.6 1.9-3.4 1.3-6.2 2.7-2.9 1.4-6 3.5-3 2-5.8 4.5-2.8 2.5-4.9 4.9l-2.2 2.4 2.2-3q2.3-3.1 4.9-5.9 2.6-2.8 5.6-5.2 3-2.4 5.9-4 2.9-1.7 6-2.9 3.1-1.2 6.9-2.1 3.8-.8 7.7-1.1 3.9-.2 7.8 .2 3.9 .4 7.6 1.3 3.8 1 7.9 2.5 4.1 1.6 6.6 2.9 2.4 1.3 2.9 1.5 .5 .3 .9 .6 .5 .3 1 .6 .4 .3 .9 .6 .5 .3 3.1 2.3 2.6 2 5.4 4.7 2.7 2.7 3.8 4 1 1.2 1.7 2.1 .6 .9 .9 1.4 .4 .5 .7 .9 .3 .5 2.1 3.9 1.8 3.4 3.1 7 1.3 3.7 1.7 5.3 .3 1.6 .5 2.7 .2 1 .4 2.1 .1 1.1 .3 5 .1 3.8 .1 4.9 0 1.1-.1 2.2-.1 1.1-.4 3.3-.3 2.1-1.1 5.4-.8 3.2-1.4 4.7-.6 1.6-1 2.6-.4 1-.9 2-.5 1-2.2 3.9-1.8 2.8-4.2 5.8-2.5 3-5 5.2-2.5 2.2-5.8 4.4-3.3 2.1-6.8 3.7-3.5 1.6-7.2 2.8-3.7 1.1-8 1.9-4.4 .7-8.9 .8-4.4 .1-7.7-.4-3.4-.5-7.1-1.6-3.8-1.1-4.9-1.5-1-.4-1.5-.7-.5-.2-2-1-1.5-.8-4.8-2.9-3.3-2.1-4.6-3.2-1.3-1-1.7-1.4-.5-.4-.9-.8-.4-.4-.8-.7-.4-.4-1.2-1.2-.8-.8-1.8-2.1-1.1-1.3-1.8-2.2-.7-.9-1-1.4-.3-.4-.7-.9-.3-.4-.9-1.4-.6-.9-.9-1.4-.3-.5-.6-.9-.3-.5-.6-1-.2-.5-.5-1-.2-.5-.7-1.5-.5-1.1-.7-1.6-.3-.5-.5-1-.2-.5-.4-1.1-.2-.5-.5-1.6-.4-1-.9-2.7-.4-1.6-.8-3.8-.4-2.3-.6-4.5-.1-2.3-.1-3.4 0-1.1 .1-2.2 0-1.2 .4-4 .3-2.8 .4-3.3 .1-.6 .3-1.1 .1-.6 .3-1.6 .3-1.1 1.2-3.8 .9-2.6 1.8-4.7 .9-2 1.2-2.5 .2-.5 .5-1 .3-.5 1.1-1.9 .9-1.5 2.1-3.3 1.3-1.9 2.7-3.6 1.5-1.7 3.5-3.7 2-2 4.3-3.6 2.2-1.6 4.3-2.6 2-.9 3.4-1.3 1.4-.3 1.9-.2 .4 .2 .6 .5 .3 .3 .3 .8 0 .4-.4 .9-.3 .4-4.9 4.4-4.7 3.9-7.1 6.4-2.4 2.5-4.2 5-1.7 2.5-3.2 5.3l-1.4 2.8 1 0q1.1-.1 1.6 0 .5 0 5.8 .3 5.4 .3 10 .7 4.6 .5 5.8-2.5 1.1-2.9 1.3-3.3 .2-.5 .8-1.7 .5-1.2 .9-2 .4-.9 .6-1.3 .2-.4 .8-1.6 .6-1.2 2.5-4.4 1.9-3.1 3.8-5.7 2-2.5 4-4.5 2.1-1.9 4.1-3.2 2.1-1.3 2.5-1.5 .5-.2 1.1-.3 .6-.2 1.5-.3 .9-.1 2.5 .1 1.6 .1 2.2 .5 .7 .3 .7 .7 .1 .3-.1 .5-.1 .3-2.1 .5-2 .3-3.8 1-1.8 .7-3.8 2.2-2 1.5-4 3.7-2 2.2-3.5 4.4-1.5 2.1-3.2 5.1-1.7 3.1-3 5.9-1.4 2.7-2.4 5.5l-1.1 2.8 3.5 0q3.5-.1 10.3-.7 6.8-.7 12.3-1.9 5.5-1.3 8.8-2.4zM86.5 32.4l8.4-2.6-1.7-2.2q-1.7-2.3-3.9-4.4-2.2-2.1-5.5-4.6-3.3-2.4-7.4-4.5l-4.1-2.2 .2 .3q.2 .3 .4 .6 .3 .4 .5 .8 .2 .4 .2 .4 0 0 .2 .4 .3 .4 .6 1.3 .4 .8 1.3 3.4 .8 2.6 1.1 4 .3 1.3 .5 2.2 .1 .9 .2 1.8 .2 .9 .4 4.4l.3 3.4 8.3-2.5zM12 43.3q-2-.4-2.7 1.9-.7 2.4-1.3 5.8-.6 3.5-.7 6 0 2.5 .5 5.9 .5 3.5 6.9 4.6 6.4 1 9.7 1.3l3.3 .3 1-5.9q.9-5.9 2.6-11.9l1.7-6.1-9.5-.8q-9.6-.7-11.5-1.1zM41.5 45.2q-5 0-5.9 3-.9 3-1.8 6.9-.8 3.8-1.5 9.1l-.7 5.2 2.9 .1q3 .2 5.6 .1 2.7 0 8.5-.4 5.9-.5 9.8-1 4-.6 8.6-1.9 4.6-1.3 5.5-4.8 .9-3.4 1.5-6.5 .6-3 1.2-9.5l.6-6.4-.4 .1q-.4 .2-.8 .4-.4 .1-.9 .3-.4 .1-.8 .2-.4 .2-1.6 .6-1.2 .3-6.5 1.5-5.2 1.2-11.8 2.1-6.5 .9-11.5 .9zM86.7 34.2q-8.6 3.9-8.6 6.1-.1 2.2-.4 5.3-.3 3.2-.9 6.7-.6 3.6-.8 4.5-.1 .9-.2 1.3-.1 .4-.3 1.3-.2 .9-.3 1.4-.1 .4-.5 1.9l-.4 1.6 5.8-2q5.8-1.9 13.9-4.4 8-2.5 8.2-2.4l.2 .2-9.1 4.1q-9 4.1-14.5 6.1-5.6 2-7.5 7.2-1.9 5.2-3.8 9l-1.9 3.8 3.9-1.1q3.8-1.1 12.2-4.3 8.3-3.3 8.5-3.1l.1 .1-3.5 2.1q-3.4 2.1-7.8 4.5-4.5 2.4-7.2 3.5-2.7 1.1-5.7 1.9-3.1 .8-5.6 4.1-2.5 3.3-4.5 5.3-2 1.9-2.7 2.5-.8 .6-1.3 .9l-.5 .3 3.9-.1q3.9-.2 7.9-.9 4-.8 7.4-2 3.4-1.1 7-3 3.7-1.8 6.6-3.8 2.9-2.1 5.4-4.6 2.5-2.6 4.6-5.4 2-2.9 3.4-5.6 1.4-2.8 2.1-4.7 .8-1.9 1.5-4.9 .7-2.9 1.1-6 .3-3.1 .3-5.6 0-2.6-.3-5.7-.4-3-1-5.5-.5-2.5-1.4-4.9-.9-2.5-2-4.7-1.2-2.3-1.9-3.5-.8-1.3-9.4 2.5zM43.7 101.6q1.5 .3 2.9 0 1.4-.4 3.2-1.4 1.8-1.1 4-3.1 2.2-2 3.8-4l1.6-2-4.2 .7q-4.3 .6-7.1 1-2.8 .4-8.5 .3l-5.7-.1 .9 2q1 1.9 2.1 3.4 1.2 1.5 3.4 2.2 2.2 .7 3.6 1zM31.4 96.9l-1.7-4.2-4.9-.4 3 2.2zM19.2 86.8q1.7 1.9 5.6 2.2l3.9 .4-.2-1.5q-.3-1.5-.5-2.4-.1-.9-.1-1.4-.1-.4-.2-1.3-.1-1-.2-5.5 0-4.6-.7-4.6-.6-.1-4.3-.6-3.8-.5-5.6-.8-1.9-.3-2.9-.5-.9-.1-1.8-.3-1-.2-2-.4l-1-.2 1 2.5q.9 2.4 2.3 5.1 1.5 2.6 3.2 5 1.8 2.5 3.5 4.3zM68.4 73.9l2-5.1-5 1.2q-5.1 1.3-6.5 1.4-1.3 .2-2.2 .4-1 .1-1.4 .1-.5 .1-4.1 .5-3.6 .4-7.8 .7-4.1 .2-8.1 .1l-4-.1 .1 4.2q0 4.2 .2 6.4 .3 2.1 .6 4.1 .4 1.9 4.5 2 4.1 0 7.1-.2 3-.3 4-.4 1-.1 3-.4 2.1-.4 3.1-.5 1.1-.1 4.6-.8 3.5-.7 5.7-4.6 2.1-4 4.2-9z"/></svg><h3 data-i18n="s5.h">The World</h3><blockquote data-i18n="s5.q">For me, business was never just about financial results.</blockquote></li>
+        <li class="spread mirror"><div class="top-row"><span class="n">VI</span><span class="label when" data-i18n="s6.w">The hard chapter</span></div><svg class="cdraw" viewBox="0 0 78.7 149.9" aria-hidden="true"><path d="M26.3 45.4q2.7-3.4 5.7-8.6 3.1-5.1 3.2-5.2l.1 0-.3 2.2q-.3 2.2-1 4.5-.7 2.4-2.1 5-1.4 2.5-3.4 5.1-2.1 2.5-2.9 3.1-.8 .6-1.4 .9-.6 .2-1 .2-.3 0-.6-.4-.3-.4 0-1.1 .2-.7 .6-1.5 .4-.8 3.1-4.2zM2.2 42.9q.3-2.7 .8-5.4 .5-2.7 1.3-4.8 .7-2.2 1.4-3.9 .7-1.7 .9-2.1 .1-.4 1.9-3.6 1.8-3.2 3.9-5.7 2-2.5 3.8-4 1.8-1.5 6-3.9 4.2-2.3 6.5-3.1 2.3-.7 4.8-1 2.4-.3 5.2-.1 2.9 .1 6.1 .9 3.2 .9 5.8 2.1 2.6 1.2 4.9 3 2.3 1.7 4.6 4.1 2.3 2.5 4.4 5.6 2.1 3.1 3.8 6.5 1.7 3.4 2.9 6.7l1.1 3.4-.1-.6q-.2-.6-.4-1.4-.3-.8-.7-2-.4-1.2-1.7-4.3-1.4-3.1-3.1-6-1.6-2.9-3.7-5.6-2-2.7-3.8-4.5-1.8-1.8-3.9-3.3-2-1.4-4.3-2.6-2.3-1.1-5.1-2l-2.9-.8 1.7 .4q1.7 .3 3.3 .9 1.6 .5 3.2 1.2 1.5 .7 3 1.6 1.5 .9 4.1 3.1 2.6 2.2 4.8 4.8 2.2 2.7 3.4 4.5 1.2 1.8 2.4 4 1.2 2.3 2.9 6.2 1.6 4 2.4 7.8 .9 3.7 1.2 7.7l.3 3.9 0-.5q0-.5 0-1.4 0-.8-.1-2.6-.1-1.7-.6-4.7-.5-2.9-1.2-5.4-.7-2.5-1.8-5.3-1.1-2.9-2.5-5.5-1.4-2.7-3-5.3-1.7-2.5-3.3-4.5-1.7-2.1-3.6-3.9-1.9-1.8-3.8-3-1.8-1.3-4.2-2.4-2.4-1.2-4.9-2-2.5-.8-5.2-1.2-2.6-.4-5.3-.4-2.6 .1-4.9 .4-2.2 .4-4.3 1.1-2.2 .8-4.5 2.1l-2.4 1.4 .8-.6q.7-.5 1.5-.9 .8-.5 2.8-1.5 2.1-.9 3.8-1.4 1.8-.5 4.1-.8 2.2-.2 5.4-.2 3.1 .1 6.2 .8 3.1 .7 4.8 1.4 1.7 .6 3.3 1.4 1.6 .8 4.2 2.6 2.6 1.9 3.9 3.1 1.3 1.3 2.8 2.9 1.4 1.7 3.2 4.3 1.8 2.5 3.6 6 1.9 3.5 3.4 7.7 1.5 4.1 2.2 8.1 .7 3.9 .8 6.1 .2 2.2 .1 4.8 0 2.7-.3 4.9-.2 2.1-.8 5.1-.6 3.1-1.9 7.3-1.3 4.2-2.3 6.2-.9 2-2.4 4.2-1.4 2.3-3.2 4.4-1.7 2.1-3.4 3.5-1.7 1.5-3.9 3-2.3 1.6-4.7 2.8-2.4 1.2-4.6 1.9-2.2 .8-4.7 1.1l-2.5 .3 .3 1.5q.3 1.5-.4 7.8-.8 6.3-.6 9.8 .1 3.4-.9 7.3-1 3.8-1.6 8.6-.6 4.8-1 6.6-.4 1.7-1.3 4.7l-.9 2.9 .2-2.3q.2-2.3 .1-5.9-.2-3.6-.1-5.1l.1-1.5-1.2 7.7-1.2 7.7 0-6.3q-.1-6.3-.2-7.5-.1-1.2-.2-1.2l-.2 0-.7 4.1q-.6 4.2-.9 6.9l-.3 2.6-.2-2.7q-.2-2.6-.3-6.8l-.1-4.3 0 1.9q-.1 1.8-.5 4.2-.5 2.3-.3 6.8l.2 4.4-.9-2.8q-.8-2.8-1.1-4.5-.4-1.7-.3-2.8 0-1.1 .2-2.4 .3-1.4 .5-7.8 .1-6.5 .8-9.9 .6-3.3 .7-4.6 .1-1.4 .9-4.1 .8-2.8 1.2-5.2 .3-2.4 1.3-5.5l1-3-1.4-.4q-1.4-.4-3.1-1.1-1.7-.7-2.5-1.1-.8-.4-2.8-1.6-1.9-1.2-2.7-1.7-.7-.5-1.1-.8-.4-.3-.7-.5-.4-.3-2.7-2.5-2.4-2.2-4.1-4.3-1.7-2.2-2.7-3.7-1-1.6-1.2-2-.2-.4-.4-.8-.3-.4-.7-1.2-.4-.8-1.4-3.3-1.1-2.5-2.3-7.3-1.3-4.8-1.3-5.2-.1-.4-.2-.9 0-.4-.1-.9-.1-.4-.2-1.3-.1-.9-.2-2.7-.1-1.8-.2-3.6 0-1.8 0-2.3 0-.4 .2-3.2zM32.4 88.9q1.5 .6 3.3 1.1 1.8 .5 3 .7 1.1 .1 3 .1 1.9 0 3.8-.4 1.8-.3 3.7-.9 1.9-.6 3.3-1.3 1.4-.7 3.1-1.7 1.8-1 3.6-2.6 1.8-1.5 2.9-2.6 1.1-1.2 2.3-2.8 1.2-1.6 2-3 .8-1.3 1.7-3.2 .8-1.8 1.9-5.7 1.2-4 1.7-6.8 .5-2.8 .6-4.9 .2-2 .2-4.5 0-2.4-.4-5.2-.3-2.9-1.2-6.4-.9-3.5-2.5-7.3-1.6-3.7-4-7.5-2.4-3.8-4.7-6.5-2.4-2.7-3.9-4-1.5-1.3-2.8-2.2-1.3-.8-3-1.7-1.8-.9-3.7-1.5-1.8-.7-3.7-1.1-2-.4-3.9-.6-2-.1-3.6-.1-1.6 .1-3.5 .4-1.9 .3-3.4 .8-1.4 .5-3.1 1.3l-1.7 .8 .8-.1q.9-.1 1.3 0 .4 .1 .8 .6 .4 .4 .4 1 0 .6-.4 1.2-.4 .6-2.3 2.6-1.8 2-3.1 3.4-1.3 1.3-1.8 1.9-.5 .6-1.7 2.1-1.2 1.6-2.4 3.6-1.1 2.1-2 3.9-.8 1.7-1.9 4.7-1 2.9-1.5 4.9-.4 1.9-.6 4.2-.3 2.3-.1 6.7 .2 4.4 .7 7.6 .5 3.2 .9 4.8 .5 1.7 1.3 4.1 .9 2.4 1.9 4.5 1 2.1 2.8 4.8 1.8 2.6 3.6 4.4 1.8 1.9 4.6 3.9 2.8 2.1 4.5 3 1.8 .9 3.2 1.5zM13.3 43.5q.4-3.1 .5-3.4 .1-.4 .1-.8 .1-.4 .4-1.5 .3-1.1 .4-1.5 .1-.4 .4-1.1 .2-.7 .7-1.8 .4-1.1 .6-1.4 .1-.4 .3-.7 .1-.4 .3-.8 .2-.3 .6-1 .4-.7 1.7-2.6 1.4-1.9 2.8-3.3 1.4-1.4 3-2.6 1.6-1.2 3.4-1.9 1.8-.8 2.9-1.1 1.1-.2 1.5-.2 .3 .1 .4 .4 .2 .3 0 .6-.1 .2-3 1.9-3 1.6-4.8 3.2-1.9 1.6-3.6 4-1.6 2.3-2.7 4.6-1.1 2.2-2.1 5.7-1 3.5-1.3 6-.4 2.5-.4 6.2 0 3.6 .5 6.5 .5 2.8 1.7 6.2 1.2 3.5 2.6 6 1.5 2.6 3.2 4.9 1.8 2.3 4 4.1 2.1 1.9 4.4 3 2.2 1 4.6 1.5 2.4 .4 3.8 .4 1.4-.1 2.8-.3 1.4-.2 2.8-.7 1.3-.4 2.3-.9 1-.5 3-1.9 2.1-1.4 4-3.5 1.9-2.2 3.7-5.4 1.8-3.1 2.8-6.3 1.1-3.1 1.7-5.9 .6-2.9 .8-6.6 .1-3.6-.2-6.5-.4-2.9-1.3-6.1-.9-3.2-2.2-5.8-1.3-2.6-3.1-5.3-1.8-2.8-3.9-4.8-2.1-1.9-4.3-3.3-2.1-1.3-4.5-2-2.5-.7-5.4-.8-2.9-.2-5.1 .2-2.2 .4-3.6 .9-1.4 .5-2.7 1.2-1.3 .7-1.4 .6l-.2-.1 .4-.2q.4-.3 1.3-.8 1-.6 1.4-.8 .3-.1 .7-.3 .3-.1 1.4-.5 1.1-.4 2.9-.8 1.9-.4 3.8-.6 1.9-.1 3.4 0 1.6 .2 2.7 .4 1.1 .2 1.5 .3 .4 .2 .8 .3 .3 .1 1 .4 .8 .2 1.5 .6 .7 .3 1 .5 .4 .2 .7 .4 .3 .2 .7 .4 .3 .2 .9 .6 .7 .5 1.3 1 .6 .5 1.1 1 .6 .6 1.9 2 1.3 1.4 1.7 2 .5 .7 .7 1 .2 .3 .4 .6 .3 .3 1.4 2.3 1.1 2 1.9 3.8 .8 1.8 1.5 3.9 .7 2.2 1.2 5.6 .6 3.4 .7 5.4 0 1.9-.1 4.2-.1 2.3-.9 6-.7 3.8-.8 4.1-.1 .4-.4 1.1-.2 .8-.6 1.8-.4 1.1-1.2 2.9-.7 1.7-2.6 4.7-1.8 2.9-3.4 4.6-1.5 1.8-3.4 3.1-1.9 1.4-3.7 2.3-1.8 .8-4.1 1.4-2.2 .6-4.2 .8-2 .1-4-.2-1.9-.2-3.8-.9-1.9-.7-3.9-1.9-2-1.2-2.3-1.5-.3-.2-.6-.5-.3-.2-.6-.5-.3-.2-1.4-1.4-1.1-1.1-2.5-2.9-1.4-1.8-2.8-4.1-1.4-2.4-2.5-4.8-1-2.5-1.8-5.1-.7-2.6-1.2-5.6-.5-3.1-.4-6.2 0-3.1 .4-6.1zM34.5 53.8q3-3.7 4.3-5.9 1.2-2.2 1.4-2.2l.2-.1-.1 1.5q-.1 1.5-.4 3.3-.4 1.8-1.3 3.7-.9 1.9-2.7 3.6-1.8 1.8-2.9 2.3-1 .6-1.6 .6-.5 .1-.8-.2-.3-.3-.2-.8 .1-.5 .6-1.3 .5-.9 3.5-4.5z"/></svg><h3 data-i18n="s6.h">The Mirror</h3><blockquote data-i18n="s6.q">I had confused what I wanted with what I was willing to tolerate to get it.</blockquote></li>
+        <li class="spread"><div class="top-row"><span class="n">VII</span><span class="label when" data-i18n="s7.w">Today</span></div><svg class="cdraw" viewBox="0 0 111.4 111.3" aria-hidden="true"><path d="M51.7 5.6l.5-3.6 .1 .1q.2 0 1.4 2.3 1.3 2.3 1.7 3.7 .5 1.5 .5 2.1 .1 .6-.1 4-.1 3.4-.7 4.5-.5 1.1-.9 1.5-.5 .4-.8 .4-.4 .1-.7 0-.4 0-.7-.4-.4-.4-.7-1.7-.4-1.2-.3-1.9 0-.7 .2-1.1 .1-.4 .1-.8 0-.3 0-.6 .1-.3 0-1.2-.1-.8-.1-2.3 0-1.4 .5-5zM25.3 18.1l-1-2.9 1.6 .4q1.6 .4 2.9 1.1 1.3 .6 2 1.1 .7 .5 1.7 2.1 1.1 1.5 1.8 2.9 .8 1.5 .9 2.6 .1 1.2-.3 1.9-.4 .8-.9 1-.5 .3-1.2 .2-.6-.1-1.1-.4-.5-.3-1.1-.9-.6-.6-.8-1.2-.2-.5-1.8-2.8-1.6-2.2-2.7-5.1zM2 27.1q0-.1 .2-.2 .1-.1 2.4 .4 2.3 .5 4.6 1.2 2.4 .7 5.6 2 3.3 1.4 5.1 2.5 1.9 1.1 2.7 1.8 .8 .7 1.4 1.6 .5 .9 .5 1.6-.1 .7-.4 1-.3 .3-.8 .5-.5 .1-1.3 .1-.9 0-2.3-.4-1.4-.5-3.2-1.2-1.7-.8-4.9-2.9-3.2-2.1-4.6-3.3-1.4-1.2-3.2-2.9-1.7-1.6-1.8-1.8zM7.2 57.7q3.9-1.5 8.5-2.1 4.6-.5 6-.1 1.4 .4 1.8 .8 .4 .5 .5 .9 .1 .4 0 .9-.2 .6-.6 1-.3 .3-1.2 .8-1 .5-1.7 .7-.8 .2-1.7 .1-.9-.1-1.6 .1-.6 .2-3.4 .4-2.8 .2-6.7-.6-3.8-.8-3.9-.9-.1-.1 0-.2 .1-.2 4-1.8zM19 86.6q.9-1.9 1.8-3.4 .9-1.5 1.1-1.7 .1-.1 .2-.2 .2-.2 .3-.3 .1-.1 .3-.2 .2-.1 .3-.2 .1-.1 .7-.8 .6-.8 1.5-1.5 .8-.7 1.7-1.2 .8-.5 1.6-.6 .8-.1 1.3 0 .5 .2 .8 .4 .2 .3 .3 .9 .1 .6-.1 1.4-.3 .8-1.4 2-1 1.3-1.5 1.5-.5 .3-1.6 1.2-1 1-1.9 1.6-.8 .6-3.5 2l-2.7 1.3 0-.2q-.1-.1 .8-2zM39.7 101.6q-.4-3.2-.2-5.3 .2-2.2 1.5-5.8 1.2-3.5 1.7-4.3 .5-.7 1.1-1.2 .7-.5 1.2-.7 .5-.1 1 0 .5 .1 .9 .5 .5 .4 .6 1 .2 .5 .2 1.7-.1 1.1-1 3.2-.9 2-1.2 3.3-.2 1.3-.9 2.9-.6 1.6-2.4 4.8l-1.8 3.2-.1-.1q-.2-.1-.6-3.2zM70.8 22.2q.7-.7 1.6-2.4 1-1.7 2.9-3.8 2-2.1 2.8-3.2 .8-1.1 1-1.2l.2 0-.2 2.9q-.1 2.8-.3 3.8-.2 .9-.7 2-.4 1.2-1.4 2.3-.9 1.1-1.2 1.7-.3 .6-.5 .7-.1 .2-.2 .4-.1 .1-.3 .3-.1 .2-.7 .8-.6 .6-1.4 1-.8 .5-1.3 .5-.5 0-1.1-.2-.5-.3-.7-1.1-.3-.9 .3-2.3 .5-1.4 1.2-2.2zM87 33.7q1-.4 4.7-2.2 3.6-1.9 5.1-2.4 1.6-.6 4.6-1.6 2.9-1 3.1-.9l.2 .1-3 2.8q-2.9 2.9-3.8 3.6-.9 .7-2.1 1.5-1.1 .8-2.6 1.5-1.6 .7-3 1.6-1.4 .9-2.6 1.4-1.1 .5-2.3 .7-1.2 .1-1.9-.2-.7-.2-.9-.5-.2-.3-.3-.7 0-.4 .4-1.2 .4-.8 1.8-2 1.5-1.1 2.6-1.5zM36.1 52.9q.4-1.7 1.1-3.5 .8-1.8 1.7-3.1 .9-1.3 1.9-2.4 1.1-1.1 2.4-2 1.3-1 3.4-1.8 2.1-.9 4.1-1.2 1.9-.3 4.3-.2 2.4 .2 3.9 .6 1.5 .5 2.8 1.3 1.4 .9 2.9 2.4 1.6 1.5 2.3 2.7 .7 1.2 1.3 2.8 .6 1.6 .8 3.3 .2 1.8-.1 3.5-.2 1.8-.8 3.2-.5 1.5-1.4 2.9-1 1.4-2.3 2.5-1.3 1.1-2.7 1.8-1.4 .7-3.1 1.1-1.7 .4-2.2 .4-.4 0-.7 0-.3 0-.4 0-.2 0-1-.1-.9-.1-2.4-.6-1.5-.4-3-1.3-1.5-.9-2.6-2.1-1.1-1.2-1.9-2.6l-.8-1.4 .3 .7q.3 .6 .7 1.3 .3 .6 .9 1.3 .5 .7 1.1 1.2 .5 .6 1.7 1.4 1.2 .8 2.7 1.4 1.5 .6 3 .8 1.4 .2 3 .1 1.6-.1 3.3-.7 1.7-.6 2.9-1.4 1.3-.8 2.1-1.6 .9-.8 1.6-1.8 .8-1.1 1.4-2.3 .6-1.1 .9-2.4 .4-1.2 .5-2.5 .2-1.3 .1-2.7-.1-1.3-.4-2.5-.3-1.3-.8-2.4-.4-1.1-1-2.1-.6-1-1.6-2.1-.9-1.2-3-2.6-2-1.5-4.4-2.3-2.5-.8-4.9-.9l-2.4-.2 .5 0q.4-.1 1.4-.1 .9-.1 1.8 0 .9 0 3 .4 2.1 .5 4.2 1.5 2.1 1.1 3.7 2.4 1.5 1.3 2.7 2.9 1.1 1.6 2 3.7 .8 2.1 1.1 4.2 .3 2.1-.1 4.5l-.3 2.3 .4-1.3q.3-1.3 .5-2.3 .2-1 0-3.4-.1-2.4-.6-3.9-.4-1.5-.9-2.8-.6-1.2-2.2-3.3-1.6-2-4.1-3.8-2.5-1.8-5.2-2.8l-2.6-.9 .5 0q.6 .1 2.7 .5 2.1 .5 4.1 1.4 2 .9 3.1 1.6 1.1 .7 2.8 2.2 1.8 1.6 2.6 2.9 .9 1.3 1.9 3.5 1 2.2 1.4 4.5 .4 2.2 .4 3.9-.1 1.6-.5 3.9-.5 2.3-1 3.5-.5 1.2-1.6 3.1-1.1 1.9-2.5 3.2-1.4 1.4-3.2 2.7-1.8 1.2-4.5 2.1-2.7 1-4 1.2-1.4 .2-4 0-2.6-.2-4.6-.7-2-.5-4.1-1.4-2.1-1-3.6-2.2-1.5-1.1-3-3-1.5-1.9-2.2-3.5-.8-1.5-1.2-3.2-.5-1.7-.5-3.7 0-2 .5-3.7zM89.4 58.6q-.6-.8-.5-1.4 0-.7 .4-1 .4-.4 1.1-.6 .7-.3 1.8-.3 1.1 0 4.1 .4 2.9 .3 5.7 1 2.7 .7 5 1.3 2.2 .6 2.3 .8l.1 .1-2.4 .9q-2.5 .8-4.4 1.2-2 .4-3 .4-.9 0-1.3-.1-.5-.1-1.6-.2-1.2 0-1.5 0-.2-.1-1.7-.5-1.5-.4-2.5-.9-.9-.4-1.6-1.1zM79.2 77.6q-.3-1 .1-1.5 .3-.6 .9-.7 .6-.1 1.4 .1 .8 .2 2.1 .9 1.2 .7 3.9 2.9 2.6 2.2 3.9 3.5 1.3 1.4 1.8 2 .5 .7 1.2 1.8 .7 1 1.8 3.1l1.2 2.1-.1 0q-.2 0-3.2-1.8-3.1-1.8-3.9-2.3-.9-.6-5.1-3.9-4.2-3.4-4.5-3.8-.4-.3-.8-.9-.4-.5-.7-1.5zM60.5 87q.4-.5 .7-.7 .4-.2 .7-.1 .4 0 .8 .3 .4 .2 .9 .8 .5 .7 .9 1.5 .3 .8 1.1 3.7 .8 3 1.1 6.3 .3 3.3 .2 6.8-.2 3.4-.3 3.6-.1 .1-.2 0-.2 0-2.2-4.3-2.1-4.3-2.6-6-.6-1.7-1.2-5.2-.6-3.6-.4-4.9 .2-1.3 .5-1.8z"/></svg><h3 data-i18n="s7.h">Now</h3><blockquote data-i18n="s7.q">I have no intention of becoming so spiritually evolved that I forget how to enjoy being human.</blockquote></li>
+      </ol>
+      <p class="label scroll-hint" data-i18n="ch.hint">Scroll sideways for all seven →</p>
+    </div>
+  </section>
+
+  <section class="book wrap" aria-labelledby="bt-h">
+    <div class="inner">
+      <div class="cover-stage">
+        <div class="cover" aria-hidden="true">
+          <span class="label tag" data-i18n="cover.tag">Coming soon</span>
+          <div class="ttl"><b>Beyond the</b><i>Illusion</i></div>
+          <div class="au"><span class="label">Gabriella Vari</span><svg class="sigmark s"><use href="#gv-sig"/></svg></div>
+        </div>
+      </div>
+      <div class="book-copy">
+        <p class="label" data-i18n="bt.k">My first book · Coming soon</p>
+        <h2 class="big" id="bt-h">Beyond the <em>Illusion</em></h2>
+        <blockquote data-i18n="bt.q">“Its purpose is not to tell people what they should believe. It is to encourage them to question what they have accepted as truth.”</blockquote>
+        <form class="signup" data-signup novalidate>
+          <label class="label" for="email-home" data-i18n="form.l">Be first to read it</label>
+          <input id="email-home" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+          <button class="btn" type="submit"><span data-i18n="form.b">Put me on the list</span> <span class="arr" aria-hidden="true">→</span></button>
+        </form>
+        <p class="note" role="status"></p>
+        <a class="more" href="#book" data-i18n="bt.more" style="justify-self:start;border-color:currentColor">More about the book</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec wrap" aria-labelledby="bel-h">
+    <div class="inner">
+      <div class="sec-head">
+        <h2 id="bel-h" data-i18n="bel.h">Three beliefs <em>worth questioning</em></h2>
+        <div class="aside"><p data-i18n="bel.p">Most of what we call “just who I am” was learned somewhere. Move your cursor over a belief, or tap it, to look beyond it.</p></div>
+      </div>
+      <div class="belief-list">
+        <article class="belief">
+          <div class="lens" tabindex="0" role="button" aria-pressed="false">
+            <p class="surface" data-i18n="b1.s">“I am not enough.”</p>
+            <p class="under" aria-hidden="true" data-i18n="b1.u">I am.</p>
+          </div>
+          <div class="q"><span class="label k-rose" data-i18n="ask">Ask yourself</span><p data-i18n="b1.q">When did you learn that you had to earn love and acceptance? What would you stop doing to prove yourself if you already believed you were enough?</p></div>
+        </article>
+        <article class="belief">
+          <div class="lens" tabindex="0" role="button" aria-pressed="false">
+            <p class="surface" data-i18n="b2.s">“I'll finally be happy when I get what I want.”</p>
+            <p class="under" aria-hidden="true" data-i18n="b2.u">Make room for that feeling today.</p>
+          </div>
+          <div class="q"><span class="label k-rose" data-i18n="ask">Ask yourself</span><p data-i18n="b2.q">What are you hoping the money, the relationship, or the recognition will finally let you feel?</p></div>
+        </article>
+        <article class="belief">
+          <div class="lens" tabindex="0" role="button" aria-pressed="false">
+            <p class="surface" data-i18n="b3.s">“This is just who I am.”</p>
+            <p class="under" aria-hidden="true" data-i18n="b3.u">You learned this. You can learn something else.</p>
+          </div>
+          <div class="q"><span class="label k-rose" data-i18n="ask">Ask yourself</span><p data-i18n="b3.q">Did you learn to keep quiet to avoid conflict? To say yes so you'd be accepted? Try responding differently once and see what you learn about yourself.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec wrap how navy grain" aria-labelledby="how-h">
+    <div class="inner">
+      <p class="label k-rose" id="how-h" data-i18n="how.k">How I work</p>
+      <p class="opener" data-i18n="how.q">Why do you keep saying yes when you're already exhausted?</p>
+      <ol class="steps">
+        <li><span class="ring r1" data-mk="ring-1"><span class="n">01</span></span><b data-i18n="st1.h">Recognize</b><p data-i18n="st1.p">What keeps happening, and what part do I play in that pattern?</p></li>
+        <li><span class="ring r2" data-mk="ring-2"><span class="n">02</span></span><b data-i18n="st2.h">Question</b><p data-i18n="st2.p">Where did I learn this? Does it reflect who I am today?</p></li>
+        <li><span class="ring r3" data-mk="ring-3"><span class="n">03</span></span><b data-i18n="st3.h">Understand</b><p data-i18n="st3.p">Psychology, practical knowledge, spiritual perspectives and honest reflection.</p></li>
+        <li><span class="ring r4" data-mk="ring-4"><span class="n">04</span></span><b data-i18n="st4.h">Experience</b><p data-i18n="st4.p">Have the conversation, express a need, adjust a habit. Notice what happens.</p></li>
+        <li><span class="ring r5" data-mk="ring-5"><span class="n">05</span></span><b data-i18n="st5.h">Choose</b><p data-i18n="st5.p">What feels authentic to me, and what am I willing to do differently?</p></li>
+      </ol>
+      <div class="dims-row">
+        <span class="label" style="color:var(--mist)" data-i18n="dim.k">Across five dimensions:</span>
+        <span class="chip label" data-i18n="d1">Inner</span><span class="chip label" data-i18n="d2">Body</span><span class="chip label" data-i18n="d3">Life</span><span class="chip label" data-i18n="d4">Connection</span><span class="chip label" data-i18n="d5">Freedom</span>
+      </div>
+      <p class="outcome" data-i18n="how.o">“I saw what I usually do, understood why I do it, and chose differently this time.”</p>
+    </div>
+  </section>
+
+  <section class="closer signoff" aria-label="Sign-off">
+    <div class="glass shot" tabindex="0" role="button" aria-pressed="false" aria-label="Look beyond the glass">
+      <img class="sharp" src="band-turq-hero-sharp.webp" width="2400" height="1400" alt="Gabriella Vari smiling, arms crossed, in front of a fuchsia light" loading="lazy">
+      <img class="reeded" src="band-turq-hero-reeded.webp" width="2400" height="1400" alt="" aria-hidden="true" loading="lazy">
+    </div>
+    <div class="wrap copywrap"><div class="inner">
+      <div class="letter">
+        <p class="label" data-i18n="so.k">Stay close</p>
+        <p class="closing" data-i18n="so.c">“Today, I am still learning, still exploring, still questioning, and still very much interested in everything life has to offer.”</p>
+        <svg class="sigmark draw" role="img" aria-label="Gaby Vari"><use href="#gv-sig"/></svg>
+        <p class="aside-q" data-i18n="so.f">I take my freedom seriously. Myself? Not so much.</p>
+        <a class="btn" href="#book"><span data-i18n="hero.cta2">Be first to read the book</span> <span class="arr" aria-hidden="true">→</span></a>
+        <p class="small" data-i18n="so.s2">Or find me on <a href="#speaking">LinkedIn</a> and <a href="#speaking">Instagram</a>, one question a week.</p>
+      </div>
+    </div></div>
+  </section>
+</div>
+
+<!-- ===================================================== STORY -->
+<div data-view="story">
+  <section class="ph wrap">
+    <div class="inner">
+      <h1 data-i18n="st.h">My <em>story</em></h1>
+      <div class="intro">
+        <p class="label k-rose" data-i18n="st.k">A journey beyond the ordinary</p>
+        <p class="lead" data-i18n="st.l">I spent the first part of my life discovering what I was capable of. The next chapter began when I started questioning who I believed I was.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="prologue wrap">
+    <div class="inner">
+      <figure>
+        <img src="gabriella-study.webp" width="1050" height="1400" alt="Gabriella Vari at home, smiling, in a blue and white striped top in front of bookshelves" loading="lazy">
+        <figcaption data-i18n="pr.cap">At home, between the books that started the questions.</figcaption>
+      </figure>
+      <div class="prose">
+        <p class="label k-rose" data-i18n="pr.k">Before the chapters</p>
+        <p class="dc" data-i18n="pr.1">Apparently, I started speaking at around eight to ten months old. And judging by everything that followed, I probably had quite a lot to say.</p>
+        <p data-i18n="pr.2">I grew up in an environment where education, discipline, achievement and social expectations played an important role. The idea was fairly straightforward: study hard, choose a respectable profession, work diligently, and build a secure life.</p>
+        <p data-i18n="pr.3">Unfortunately, I was never particularly talented at following someone else's idea of how my life should look. I was curious, strong-willed, independent, and constantly questioning rules that didn't make sense to me.</p>
+        <p data-i18n="pr.4">At the same time, like most children, I wanted to be loved and accepted. So somewhere along the way, I learned to adapt parts of myself to meet expectations. I didn't realize until much later how deeply those early adaptations could shape my adult life.</p>
+      </div>
+    </div>
+  </section>
+
+  <nav class="toc wrap" aria-label="Chapters">
+    <div class="inner">
+      <ol class="label">
+        <li><a href="#story" data-jump="c-grid"><span class="n">I</span><span data-i18n="s1.h">The Grid</span></a></li>
+        <li><a href="#story" data-jump="c-atelier"><span class="n">II</span><span data-i18n="s2.h">The Atelier</span></a></li>
+        <li><a href="#story" data-jump="c-floor"><span class="n">III</span><span data-i18n="s3.h">The Trading Floor</span></a></li>
+        <li><a href="#story" data-jump="c-search"><span class="n">IV</span><span data-i18n="s4.h">The Search</span></a></li>
+        <li><a href="#story" data-jump="c-world"><span class="n">V</span><span data-i18n="s5.h">The World</span></a></li>
+        <li><a href="#story" data-jump="c-mirror"><span class="n">VI</span><span data-i18n="s6.h">The Mirror</span></a></li>
+        <li><a href="#story" data-jump="c-now"><span class="n">VII</span><span data-i18n="s7.h">Now</span></a></li>
+      </ol>
+    </div>
+  </nav>
+
+  <article class="chap wrap" id="c-grid" data-n="I">
+    <div class="inner">
+      <header class="head"><span class="n">I</span><h2 data-i18n="s1.h">The Grid</h2><span class="label when" data-i18n="s1.w">Teens</span>
+        <svg class="raceline" viewBox="0 0 400 140" aria-hidden="true"><path d="M8 120 C 60 120, 70 30, 130 30 S 200 110, 250 100 S 300 20, 340 40 S 380 90, 392 60"/><rect class="flag" x="380" y="26" width="16" height="12"/></svg>
+      </header>
+      <div class="body prose">
+        <p data-i18n="g.1">Skating, then skiing, then fencing, a sport I apparently had a natural talent for. Then, around the age of fourteen, I discovered something rather unexpected. Go-kart racing.</p>
+        <blockquote class="pull" data-i18n="s1.q">I was the only girl competing among boys, and I absolutely loved it.</blockquote>
+        <p data-i18n="g.2">The speed, the concentration, the competition, the freedom. There was something incredibly exciting about being in complete control of a machine while pushing its limits. Over the years, I won numerous competitions and championships. There wasn't any prize money waiting at the finish line.</p>
+        <p data-i18n="g.3">But I learned about discipline, determination and focus, and about competing where I wasn't necessarily expected to succeed. Perhaps most importantly, I discovered that being different wasn't necessarily a disadvantage. Sometimes it was the most interesting part.</p>
+      </div>
+    </div>
+  </article>
+
+  <article class="chap wrap" id="c-atelier" data-n="II">
+    <div class="inner">
+      <header class="head"><span class="n">II</span><h2 data-i18n="s2.h">The Atelier</h2><span class="label when" data-i18n="s2.w">Early adulthood</span></header>
+      <div class="body prose">
+        <p data-i18n="a.1">Following my father's path into veterinary medicine would have been a respectable choice. I had absolutely no intention of doing that. Instead, I became fascinated by fashion, creativity and design.</p>
+        <p data-i18n="a.2">My graduation collection and fashion show became a tremendous success. I started designing and producing custom clothing, including stage outfits for singers, actors and performers. I even opened my own shop.</p>
+        <blockquote class="pull" data-i18n="s2.q">I loved the creative process: imagining something that didn't exist and bringing it into reality.</blockquote>
+        <p data-i18n="a.3">The repetitive administration of running a retail business? Not nearly as exciting. Eventually I closed the shop. It wasn't the end of my entrepreneurial ambitions, just the realization that I needed a different place to express them. Somewhere in those years I also ended up on a beauty pageant stage, after years of racing go-karts among boys. Life clearly had a sense of humor.</p>
+      </div>
+    </div>
+  </article>
+
+  <article class="chap wrap dark" id="c-floor" data-n="III">
+    <div class="inner">
+      <header class="head"><span class="n">III</span><h2 data-i18n="s3.h">The Trading Floor</h2><span class="label when" data-i18n="s3.w">The finance years</span></header>
+      <div class="body prose">
+        <p data-i18n="f.1">One weekend training program at an international financial brokerage changed the direction of my professional life. For the first time, I felt that my ability to connect with people and communicate ideas could become the foundation of a serious career.</p>
+        <p data-i18n="f.2">I progressed quickly. I became one of the company's top performers, won incentive trips, and built real experience in sales, recruitment, training and team building.</p>
+        <blockquote class="pull" data-i18n="s3.q">What fascinated me most wasn't simply selling a financial product. It was understanding people.</blockquote>
+        <p data-i18n="f.3">Why do some people take action while others remain stuck? What makes someone trust another person? Eventually I grew uncomfortable with some of the values inside the business. Once again, I chose change over remaining somewhere simply because I had become successful.</p>
+      </div>
+    </div>
+  </article>
+
+  <article class="chap wrap" id="c-search" data-n="IV">
+    <div class="inner">
+      <header class="head"><span class="n">IV</span><h2 data-i18n="s4.h">The Search</h2><span class="label when" data-i18n="s4.w">Alongside it all</span></header>
+      <div class="body prose">
+        <p data-i18n="se.1">Even as a child, I struggled with the idea that certain beliefs should simply be accepted without questioning them. Then a colleague handed me The Celestine Prophecy. I still have it on my shelf.</p>
+        <p data-i18n="se.2">Meditation, psychology, the law of attraction, hypnotherapy training, Kabbalah. Some teachings resonated deeply. Others raised more questions than answers. That was precisely what interested me.</p>
+        <blockquote class="pull" data-i18n="s4.q">I wasn't looking for another belief system to blindly follow.</blockquote>
+        <p data-i18n="se.3">I wanted to understand why we believe what we believe, and how much of what we call our personality is the result of conditioning. At that stage, though, my understanding was still mostly intellectual. I could explain the theories. I didn't yet know how deeply they would challenge my own life.</p>
+      </div>
+    </div>
+  </article>
+
+  <article class="chap wrap" id="c-world" data-n="V">
+    <div class="inner">
+      <header class="head"><span class="n">V</span><h2 data-i18n="s5.h">The World</h2><span class="label when" data-i18n="s5.w">The international years</span></header>
+      <div class="body prose">
+        <p data-i18n="w.1">Health and wellness ventures, then blockchain. In my first major crypto project I worked with an international organization of about 8,000 people, and later organized events for up to 2,000 participants.</p>
+        <p data-i18n="w.2">Working with people from very different cultural and religious backgrounds was an education in itself. Some people would look straight through me because I was a woman, despite my leadership position. Frustrating, and valuable: a lesson in conditioning I couldn't have learned from a book.</p>
+        <blockquote class="pull" data-i18n="s5.q">For me, business was never just about financial results.</blockquote>
+        <p data-i18n="w.3">It was also about discovery, relationships, learning, and the chance to take part in something new. And I came to believe the strongest organizations integrate structure and decisiveness with intuition, empathy and connection rather than treating them as opposites.</p>
+      </div>
+    </div>
+  </article>
+
+  <article class="chap wrap dark" id="c-mirror" data-n="VI">
+    <div class="inner">
+      <header class="head"><span class="n">VI</span><h2 data-i18n="s6.h">The Mirror</h2><span class="label when" data-i18n="s6.w">The hard chapter</span></header>
+      <div class="body prose">
+        <p data-i18n="m.1">Then came the most challenging and transformative years of my life. I had studied psychology, spirituality and human behavior for decades. I had built organizations and travelled the world. Yet none of that knowledge could do the inner work for me.</p>
+        <p data-i18n="m.2">I had to ask myself uncomfortable questions. Why had I accepted what I would never accept for someone I loved? Why had I compromised my boundaries? What did I actually believe about myself, beneath all the confidence and achievement?</p>
+        <blockquote class="pull" data-i18n="s6.q">I had confused what I wanted with what I was willing to tolerate to get it.</blockquote>
+        <p data-i18n="m.3">You can understand boundaries without having them. You can speak about self-worth while accepting less than you deserve. Understanding something intellectually is not the same as embodying it. These years taught me more about myself than all my previous achievements combined.</p>
+      </div>
+    </div>
+  </article>
+
+  <article class="chap wrap" id="c-now" data-n="VII">
+    <div class="inner">
+      <header class="head"><span class="n">VII</span><h2 data-i18n="s7.h">Now</h2><span class="label when" data-i18n="s7.w">Today</span>
+        <figure class="pic"><img src="gabriella-glasses.webp" width="1000" height="1000" alt="Gabriella Vari in glasses and a navy blazer, arms crossed" loading="lazy"></figure>
+      </header>
+      <div class="body prose">
+        <p data-i18n="n.1">Today I want to bring these experiences together. Not as someone who has all the answers. Quite the opposite: the more I've lived, the more I've seen how much of what we believe is shaped by conditioning and limited perspective.</p>
+        <p data-i18n="n.2">That's what Beyond the Illusion is for. Not to tell people what to believe, but to help them question what they have accepted as truth, across their inner life, their body, their experiences, their relationships and their money.</p>
+        <blockquote class="pull" data-i18n="s7.q">I have no intention of becoming so spiritually evolved that I forget how to enjoy being human.</blockquote>
+        <p data-i18n="n.3">I enjoy beautiful things, extraordinary experiences, fascinating people, intelligent conversations and a healthy dose of humor. After all, life is an experience, not an examination we are supposed to pass.</p>
+      </div>
+    </div>
+  </article>
+
+  <section class="younger wrap" aria-labelledby="yg-h">
+    <div class="inner">
+      <p class="label" id="yg-h" data-i18n="yg.k">What I'd tell my younger self</p>
+      <ol>
+        <li data-i18n="yg.1">“There's nothing wrong with you because you ask questions other people don't ask.”</li>
+        <li data-i18n="yg.2">“You're allowed to change direction, even when you're good at what you do and everyone expects you to stay.”</li>
+        <li data-i18n="yg.3">“You're already worthy of love. You don't have to prove it by showing how much you can endure.”</li>
+      </ol>
+      <div class="ctas"><a class="btn" href="#book" style="background:#12172A;color:#F1EDEF"><span data-i18n="yg.cta">The whole story is in the book</span> <span class="arr" aria-hidden="true">→</span></a></div>
+    </div>
+  </section>
+</div>
+
+<!-- ===================================================== BOOK -->
+<div data-view="book">
+  <section class="bk-hero wrap">
+    <div class="inner">
+      <div style="display:grid;gap:24px">
+        <p class="label" style="margin:0" data-i18n="bt.k">My first book · Coming soon</p>
+        <h1 class="bk-title">
+          <span>Beyond the</span>
+          <span class="blurlens il" tabindex="0" role="button" aria-pressed="false" aria-label="Illusion. Press to bring it into focus.">
+            <span class="surface">Illusion</span><span class="under" aria-hidden="true">Illusion</span>
+          </span>
+        </h1>
+        <svg class="sigmark" role="img" aria-label="Gaby Vari"><use href="#gv-sig"/></svg>
+        <p class="hint" data-i18n="bk.hint">Move over the blurred word, or tap it, to bring it into focus.</p>
+      </div>
+      <div class="book-copy">
+        <div class="cover-stage bk-cover"><div class="cover" role="img" aria-label="Book cover: Beyond the Illusion, Gabriella Vari"></div></div>
+        <blockquote data-i18n="bt.q">“Its purpose is not to tell people what they should believe. It is to encourage them to question what they have accepted as truth.”</blockquote>
+        <p data-i18n="bk.p">Racing, fashion, finance, an international community of thousands, and the years that taught me more than everything before them. The book is my story, and the questions it taught me to ask.</p>
+        <form class="signup" data-signup novalidate>
+          <label class="label" for="email-book" data-i18n="form.l">Be first to read it</label>
+          <input id="email-book" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+          <button class="btn" type="submit"><span data-i18n="form.b">Put me on the list</span> <span class="arr" aria-hidden="true">→</span></button>
+        </form>
+        <p class="note" role="status"></p>
+      </div>
+    </div>
+  </section>
+  <section class="glassband glass" tabindex="0" role="button" aria-pressed="false" aria-label="Look beyond the glass">
+    <img class="sharp" src="band-deep-glasses-sharp.webp" width="2400" height="1400" alt="Gabriella Vari in glasses, in front of a fuchsia light" loading="lazy">
+    <img class="reeded" src="band-deep-glasses-reeded.webp" width="2400" height="1400" alt="" aria-hidden="true" loading="lazy">
+    <div class="wrap gb-copy"><div class="inner">
+      <p class="label" data-i18n="gl.k">Beyond the glass</p>
+      <p class="gb-h" data-i18n="gl.h">Knowing a lot about life and truly <em>seeing yourself</em> are two very different things.</p>
+      <p class="gb-hint label" data-i18n="gl.hint">Move over the picture, or tap it, to look beyond the glass.</p>
+    </div></div>
+  </section>
+
+  <section class="sec wrap notebook" aria-labelledby="nb-h">
+    <div class="inner">
+      <div class="sec-head">
+        <h2 id="nb-h" data-i18n="nb.h">From the <em>notebook</em></h2>
+        <div class="aside"><p data-i18n="nb.p">Lines I keep coming back to while I write. The book is where they get their full story.</p></div>
+      </div>
+      <ul>
+        <li><blockquote data-i18n="nb.1">“Awareness begins where automatic reactions end and conscious choices become possible.”</blockquote><span class="label" data-i18n="nb.1k">On awareness</span></li>
+        <li><blockquote data-i18n="nb.2">“Knowing the right things does not necessarily mean living them.”</blockquote><span class="label" data-i18n="nb.2k">On knowledge</span></li>
+        <li><blockquote data-i18n="nb.3">“Professional achievement does not automatically create emotional freedom.”</blockquote><span class="label" data-i18n="nb.3k">On success</span></li>
+        <li><blockquote data-i18n="nb.4">“The most important journey isn't necessarily the one that takes us around the world. Sometimes it is the one that takes us beyond everything we thought we knew about ourselves.”</blockquote><span class="label" data-i18n="nb.4k">On the journey</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec wrap" aria-labelledby="faq-h" style="padding-top:0">
+    <div class="inner">
+      <div class="sec-head"><h2 id="faq-h" data-i18n="faq.h">Questions <em>so far</em></h2></div>
+      <div class="faq">
+        <details><summary data-i18n="faq.1q">When does it come out?</summary><p data-i18n="faq.1a">There's no date yet. Join the list and you'll be the first to hear, before anyone else.</p></details>
+        <details><summary data-i18n="faq.2q">What will I get if I join the list?</summary><p data-i18n="faq.2a">Early news about the book, a first look at the opening pages when they're ready, and nothing you didn't ask for.</p></details>
+        <details><summary data-i18n="faq.3q">Is it a self-help book?</summary><p data-i18n="faq.3a">It's my story and the questions it taught me to ask. I'm not a coach or a therapist, and the book doesn't pretend otherwise. It won't tell you what to believe.</p></details>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ===================================================== SPEAKING -->
+<div data-view="speaking">
+  <section class="ph wrap with-pic pearl-plate">
+    <div class="inner">
+      <div class="stack">
+        <h1 data-i18n="sp.h">Speaking <em>&amp; contact</em></h1>
+        <div class="intro">
+          <p class="label k-rose" data-i18n="sp.k">For event organisers, hosts and partners</p>
+          <p class="lead" data-i18n="sp.l">I share what I've lived, ask direct questions, and leave people with something they can try the same day.</p>
+          <p data-i18n="sp.p">Founder of Beyond the Illusion. Speaker. Years of leading teams and communities across very different cultures.</p>
+          <div class="ctas"><a class="btn" href="#speaking" data-jump="ct-h"><span data-i18n="sp.cta">Invite me to speak</span> <span class="arr" aria-hidden="true">→</span></a></div>
+        </div>
+      </div>
+      <figure class="pic"><img src="gabriella-glasses.webp" width="1000" height="1000" alt="Gabriella Vari in glasses and a navy blazer, arms crossed"></figure>
+    </div>
+  </section>
+
+  <section class="proof wrap" aria-label="Experience">
+    <div class="inner">
+      <ul>
+        <li><b>8,000</b><span data-i18n="pf.1">people in an international community I helped lead, across very different cultures</span></li>
+        <li><b>2,000</b><span data-i18n="pf.2">participants at the largest events I have organized</span></li>
+        <li><b data-i18n="sp.f3b">Top performer</b><span data-i18n="sp.f3">in international finance, sales, recruitment and team building</span></li>
+        <li><b data-i18n="sp.f4b">Trainer</b><span data-i18n="sp.f4">of sales teams and leaders, and builder of educational programs</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec wrap" aria-labelledby="tp-h">
+    <div class="inner">
+      <div class="sec-head">
+        <h2 id="tp-h" data-i18n="tp.h">What I <em>talk about</em></h2>
+        <div class="aside"><p data-i18n="tp.p">Every talk starts with a situation people recognize and ends with a question they can take home.</p></div>
+      </div>
+      <ol class="topics">
+        <li><h3 data-i18n="t1.h">Knowing isn't living</h3><p data-i18n="t1.p">Why smart, successful people repeat the same patterns, and how to close the gap between insight and behaviour one choice at a time.</p></li>
+        <li><h3 data-i18n="t2.h">Money, worth and the price we put on ourselves</h3><p data-i18n="t2.p">Beliefs about worth, scarcity, pricing and rejection, from someone who spent years in finance and sales.</p></li>
+        <li><h3 data-i18n="t3.h">Leading without people-pleasing</h3><p data-i18n="t3.p">Setting clear expectations, giving feedback, delegating and facing conflict, without the habit of keeping everyone happy.</p></li>
+        <li><h3 data-i18n="t4.h">After the setback</h3><p data-i18n="t4.p">Loss, betrayal and broken trust: learning from what happened without letting it dictate every future decision.</p></li>
+        <li><h3 data-i18n="t5.h">Leading across cultures</h3><p data-i18n="t5.p">What leading thousands of people from very different backgrounds taught me about authority, trust, and balancing structure with empathy.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec wrap" aria-labelledby="fm-h" style="padding-top:0">
+    <div class="inner">
+      <div class="sec-head"><h2 id="fm-h" data-i18n="fm.h">Ways to <em>work together</em></h2></div>
+      <ul class="formats">
+        <li><b data-i18n="fm1.h">Keynotes</b><p data-i18n="fm1.p">For conferences, company events and community gatherings.</p></li>
+        <li><b data-i18n="fm2.h">Podcasts</b><p data-i18n="fm2.p">Interviews and conversations, in English or Hungarian.</p></li>
+        <li><b data-i18n="fm3.h">Workshops</b><p data-i18n="fm3.p">Smaller groups working through the five steps on real situations.</p></li>
+        <li><b data-i18n="fm4.h">Partnerships</b><p data-i18n="fm4.p">Projects that fit Beyond the Illusion and its five dimensions.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec wrap contact rose grain" aria-labelledby="ct-h">
+    <div class="inner">
+      <div class="left">
+        <h2 id="ct-h" data-i18n="ct.h">Write <em>to me</em></h2>
+        <p data-i18n="ct.p">Tell me about your event, your audience and your date. I read every message myself.</p>
+        <div class="socials">
+          <a class="btn" href="#speaking">LinkedIn <span class="arr" aria-hidden="true">↗</span></a>
+          <a class="btn ghost" href="#speaking">Instagram</a>
+        </div>
+      </div>
+      <form class="cform" id="contact" novalidate>
+        <label><span class="label" data-i18n="cf.n">Your name</span><input id="cf-name" name="name" autocomplete="name" required></label>
+        <label><span class="label" data-i18n="cf.e">Email</span><input id="cf-email" name="email" type="email" autocomplete="email" required></label>
+        <label><span class="label" data-i18n="cf.o">Organisation</span><input id="cf-org" name="org" autocomplete="organization"></label>
+        <label><span class="label" data-i18n="cf.t">What is it about?</span>
+          <select id="cf-type" name="type">
+            <option data-i18n="cf.t1">Keynote or event</option>
+            <option data-i18n="cf.t2">Podcast or interview</option>
+            <option data-i18n="cf.t3">Workshop</option>
+            <option data-i18n="cf.t4">Partnership</option>
+            <option data-i18n="cf.t5">Something else</option>
+          </select>
+        </label>
+        <label class="full"><span class="label" data-i18n="cf.m">Message</span><textarea id="cf-msg" name="message" required></textarea></label>
+        <div class="full" style="display:flex;flex-wrap:wrap;gap:14px;align-items:center">
+          <button class="btn" type="submit"><span data-i18n="cf.b">Send message</span> <span class="arr" aria-hidden="true">→</span></button>
+          <p class="note" role="status" style="color:var(--rose)"></p>
+        </div>
+      </form>
+    </div>
+  </section>
+</div>
+</main>
+
+<footer class="wrap navy grain">
+  <div class="bigsig"><svg class="sigmark" role="img" aria-label="Gaby Vari"><use href="#gv-sig"/></svg></div>
+  <div class="inner">
+    <span class="sig" aria-hidden="true"><svg class="sigmark"><use href="#gv-sig"/></svg></span>
+    <div style="display:grid;gap:10px">
+      <nav class="label" aria-label="Footer">
+        <a href="#story" data-i18n="nav.story">Her story</a><a href="#book" data-i18n="nav.book">The book</a><a href="#speaking" data-i18n="nav.speaking">Speaking &amp; contact</a>
+      </nav>
+      <p data-i18n="ft.d">Founder of Beyond the Illusion. Speaker. Gabriella shares lived experience and perspective; nothing here is medical, psychological, financial or legal advice.</p>
+    </div>
+    <p>gabyvari.com · <span data-i18n="ft.p">Preview, not live</span></p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var VIEWS = ['home','story','book','speaking'];
+  var HU = null, EN = {}, lang = 'en';
+  var nodes = document.querySelectorAll('[data-i18n]');
+  nodes.forEach(function(n){ var k=n.getAttribute('data-i18n'); if(!(k in EN)) EN[k]=n.innerHTML; });
+  var SEAL = {en:"The book is coming · Beyond the Illusion · ", hu:"Hamarosan jön a könyv · Beyond the Illusion · "};
+  var MSG = {
+    en:{ok:"Thanks. On the live site this would put you on the list. Nothing was sent from this preview.", bad:"Enter an email address like name@example.com.", cok:"Thanks. On the live site this message would reach Gabriella. Nothing was sent from this preview.", cbad:"Add your name, a valid email and a message."},
+    hu:{ok:"Köszönöm. Az élő oldalon ezzel feliratkoznál a listára. Ebből az előnézetből semmi nem lett elküldve.", bad:"Adj meg egy e-mail címet, például nev@pelda.hu.", cok:"Köszönöm. Az élő oldalon ez az üzenet eljutna Gabriellához. Ebből az előnézetből semmi nem lett elküldve.", cbad:"Add meg a neved, egy érvényes e-mail címet és az üzenetet."}
+  };
+
+  // Masthead
+  var mh = document.getElementById('mh'), h1 = mh.parentNode;
+  var word = mh.textContent; mh.textContent = '';
+  word.split('').forEach(function(c,i){ var s=document.createElement('span'); s.className='ch'; s.style.setProperty('--i',i); s.textContent=c; mh.appendChild(s); });
+  function fit(){ var box = h1.parentNode.clientWidth; if(!box) return; h1.style.fontSize='100px'; var w = mh.getBoundingClientRect().width || 1; h1.style.fontSize = (100 * box / w * 0.995) + 'px'; }
+  if (document.fonts){ if (document.fonts.ready) document.fonts.ready.then(fit); document.fonts.addEventListener && document.fonts.addEventListener('loadingdone', fit);
+    if (document.fonts.load) document.fonts.load('850 100px Archivo', 'GABRIELLA').then(fit, function(){}); }
+  window.addEventListener('load', fit); setTimeout(fit, 700); setTimeout(fit, 2000);
+  window.addEventListener('resize', fit);
+
+  // Motto words
+  var motto = document.querySelector('[data-motto]'), words = [];
+  function splitMotto(){
+    var html = '', tmp = document.createElement('div'); tmp.innerHTML = motto.innerHTML;
+    tmp.childNodes.forEach(function(n){
+      var hot = n.nodeType===1 && (n.hasAttribute('data-hot') || n.classList.contains('hot'));
+      n.textContent.split(/(\s+)/).forEach(function(t){ if(!t.trim()){ html += t; return; } html += '<span class="w'+(hot?' hot':'')+'">'+t+'</span>'; });
+    });
+    motto.innerHTML = html; words = motto.querySelectorAll('.w');
+  }
+
+  function labelLenses(){
+    document.querySelectorAll('.lens').forEach(function(l){
+      var s = l.querySelector('.surface').textContent;
+      l.setAttribute('aria-label', (lang==='hu' ? 'Hiedelem: ' : 'Belief: ') + s + (lang==='hu' ? ' Nyomd meg, és nézz mögé.' : ' Press to look beyond it.'));
+    });
+  }
+
+
+  // Hand-drawn layer: brush marks (path + brush guide for the draw-on)
+  var MK = {"circle-3":[472.8,102.8,"M34.4 27.2q-4.9 1.7-9.6 3.8l-4.8 2 1.2-.5q1.1-.6 2.3-1.1 1.2-.6 3.6-1.6 2.4-1 8.5-3.1 6.1-2.2 12.3-3.9 6.2-1.7 13.8-3.5 7.6-1.7 13.9-2.9 6.3-1.2 16.6-2.7 10.2-1.6 28.1-3.6 18-1.9 30.9-2.9 12.8-.9 28.3-1.8 15.5-.8 43.8-1.9 28.4-1.1 50.3-1.3 21.9-.2 29.7-.1 7.7 0 20.6 .4 12.9 .3 32.3 1.5 19.3 1.2 33.5 2.8 14.1 1.5 20.5 2.5 6.4 1.1 11.6 2 5.1 1 10.1 2.3 5.1 1.2 8.8 2.4 3.8 1.2 6.3 2.1 2.5 .9 3.7 1.4 1.2 .5 3.6 1.7 2.4 1.2 4.7 2.7 2.2 1.5 3.3 2.4 1.1 .8 2.1 1.8 1 1 2.6 3.3 1.7 2.4 2.2 3.7 .6 1.4 1.1 4.2 .5 2.8 .4 5.5 0 2.8-.6 5.6-.6 2.8-1.2 4.1-.6 1.3-2.2 3.6-1.6 2.3-2.6 3.3-1 1-2 1.9-1 .9-3.2 2.5-2.1 1.6-4.4 3-2.3 1.4-3.5 2-1.2 .6-2.4 1.2-1.2 .5-3.6 1.6-2.4 1-3.6 1.5-1.2 .5-3.7 1.4-2.4 .9-8.7 2.8-6.2 1.9-15.1 4-8.8 2-19.1 3.8-10.2 1.7-21.7 3.2-11.6 1.4-27 2.9-15.4 1.4-32.2 2.5-16.7 1.1-29.6 1.7-12.9 .7-38.7 1.6-25.7 .9-39.9 1.3-14.2 .3-33.6 .3-19.3 .1-37.4-.4-18.1-.5-32.3-1.4-14.2-.8-27.1-2.1-12.8-1.3-20.6-2.5-7.7-1.2-11.5-2-3.8-.8-8.9-2.1-5.1-1.3-8.9-2.6-3.8-1.3-6.3-2.3-2.4-1.1-3.7-1.8-1.2-.6-3.5-2.2-2.3-1.6-4.4-3.7-2-2.1-2.8-3.4-.9-1.4-1.4-2.8-.6-1.5-.9-3-.3-1.5-.3-2.9-.1-1.5-.1-2.9 .1-1.5 .3-3 .2-1.5 .7-2.9 .5-1.5 1.2-2.8 .7-1.4 1.6-2.6 .8-1.2 1.8-2.3 1-1.1 2.1-2 1-1 2.2-1.8 1.1-.9 2.2-1.6 1.2-.8 6-3.3 4.8-2.4 7.2-3.4 2.5-1 3.7-1.4 1.3-.5 2.5-.9 1.3-.4 2.5-.8 1.3-.4 11.4-2.9 10.1-2.6 19.1-4.2 8.9-1.6 17.9-2.8 9-1.1 18-1.7 9.1-.6 9.6-.5 .5 .2 .7 .6 .2 .4 .1 1-.1 .5-.6 .8-.4 .2-19.4 3.5-19 3.2-27.8 5-8.7 1.9-12.5 2.8-3.7 .9-9.7 2.7-6.1 1.8-11.9 4.1-5.8 2.4-8 3.5-2.2 1.1-4.3 2.4-2 1.3-3.8 2.8-1.8 1.5-3.2 3.2-1.4 1.7-2.2 3.6-.8 1.9-.9 3-.2 1-.2 3.3-.1 2.2 .5 4.2 .5 2 1.7 3.7 1.2 1.7 2.1 2.4 .8 .8 2.7 2.1 1.9 1.3 5.2 2.9 3.3 1.5 6.9 2.8 3.5 1.2 8.3 2.6 4.9 1.4 9.9 2.4 5 1 11.3 2 6.3 1 13.9 1.9 7.6 .9 24.3 2.1 16.6 1.1 37.2 1.7 20.5 .5 50.1 .4 29.6-.2 60.5-1 30.9-.8 51.5-1.8 20.5-1 33.4-2 12.8-1 24.3-2.2 11.5-1.2 20.4-2.3 8.9-1.2 16.5-2.4 7.6-1.2 15.1-2.7 7.6-1.5 13.8-3 6.2-1.5 12.2-3.4 6.1-1.9 10.8-3.9 4.7-1.9 8-3.6 3.4-1.7 6.4-3.8 3.1-2.1 4.8-3.8 1.7-1.6 2.5-2.5 .7-1 1.8-3 1.1-2 1.6-4.3 .5-2.2 .4-5.8-.1-3.6-.8-5.7-.7-2.2-1.3-3.2-.6-1-2.2-2.7-1.6-1.8-3.5-3.2-2-1.4-4.2-2.6-2.2-1.2-5.6-2.7-3.3-1.4-6.9-2.6-3.6-1.2-7.3-2.1-3.7-1-13.7-2.9-10.1-1.9-21.5-3.4-11.5-1.4-23-2.3-11.5-.9-26.9-1.5-15.4-.6-33.4-.9-18-.3-33.5-.2-15.4 .1-48.9 .8-33.4 .8-50.1 1.4-16.7 .6-29.6 1.3-12.8 .7-29.5 2.2-16.6 1.4-28.1 2.8-11.5 1.4-22.9 3.4l-11.4 1.9 3.8-.7q3.8-.8 7.6-1.5 3.8-.7 13.9-2.3 10.2-1.6 19.1-2.7 9-1.1 20.5-2.2 11.5-1.1 33.4-2.6 21.8-1.4 49.9-2.3l28.2-1-19.1 .5q-19.2 .4-28.2 .7-9 .3-29.6 1.4-20.6 1-38.6 2.7-17.9 1.6-25.6 2.6-7.7 .9-15.3 2.1-7.6 1.2-14 2.5-6.3 1.2-12.6 2.7-6.3 1.4-11.2 2.8-5 1.4-9.9 3.1z","M111.6 22.9l-28.1 3.5-25.4 4.6-19.9 5.2-14.4 5.5-11 6.7-5.2 5.7-2.4 7.2 0 5.2 1.4 4.9 3 4.2 6.1 4.6 7 3.3 9.8 3.3 25.2 5.1 30.7 3.5 41.2 2.1 46.4 .5 51.5-.9 69.6-2.6 41.1-2.8 33.3-3.5 28-4.3 25.1-5.7 19.5-6.7 13.5-7.4 7.4-7.2 2.4-4.5 1.2-5-.9-10.2-3.9-6.6-3.9-3.4-6.6-4-14.4-5.5-20.1-4.7-22.9-3.3-30.8-2.8-33.5-1.6-43.8-.6-49 .7-66.9 2.4-46.3 3.2-33.3 3.8-30.4 5.4-22.5 5.8-19.1 7.5",10.5],"strike-pass":[300.7,27.2,"M22.8 9.6q4.1 .1 29.8-.7 25.7-.9 47.4-1.2 21.8-.2 41.5-.7 19.8-.5 42.8-1.2 23.1-.7 45.5-1.7 22.3-1 42.8-1.6 20.4-.5 21.2-.5 .8 0 2.2 .3 1.4 .3 1.8 .8 .5 .5 .7 1.1 .2 .7 0 1.3-.2 .7-.7 1.2-.4 .5-1.5 1-1 .5-2 .6-.9 .1-29.9 2-28.9 2-47.3 3.1-18.4 1-23 1.4-4.6 .3-20 1.4l-15.3 1.1 18.5 1q18.4 .9 65.8 3.9l47.4 2.9-71.7-3.5q-71.7-3.5-73.2-3.4l-1.5 .1 29.1 1.6 29 1.7-31.7-1.5q-31.8-1.4-35.2-1.2l-3.4 .2 16 1 16.1 1-9.9-.5q-9.9-.5-17.1-.9-7.2-.4-12.2-.1-5 .3-34.7 1.9-29.6 1.6-50.6 2.6-21.1 1-27.7 1-6.6 0-7.2 0-.7-.1-1.4-.5-.8-.3-1-1.1-.2-.7 .3-1.3 .4-.6 3.4-1.1 3-.5 10.9-1.2 7.9-.7 31.1-2.1l23.2-1.5-22.2-1q-22.2-1.1-25.3-1-3.1 .1-4.4 0l-1.2-.1 .3-2.4q.3-2.3 4.5-2.2zM133.2 12.8q24.3-1.5 25-1.5 .6-.1 1.9-.2 1.4-.1 4-.3 2.6-.2 3.8-.3l1.2-.1-44.1 1.1-44.1 1.1 14 .8q14.1 .8 38.3-.6zM94.6 14.9l.6 0-12.9-.7zM71.7 9.9l28.2-.7-1.6 0q-1.6 0-6.8 0-5.3 .1-11.2 .2-6 .1-22.7 .6l-16.6 .5 1.2 0q1.3 .1 29.5-.6zM78.2 15.9l5.8-.3-39.6-1.9-5.8 .1z","M3.8 23.1l86.8-4.9 10.6-.5 5.2-.3 7.9-.4 1.3-.1 1.4-.1 1.3 0 6.5-.4 14.5-.8 153.9-9.9 2.8-.8-30.6 .3-64.5 2.3-131.8 3.1-11.9 .3-21 .7-4 .2-6.6 .2-1.3 0-5.1 .2 .2-.6 5.2 .3 1.3 .1 1.3 .1 7.9 .4 17.1 .9 47.4 2.5 14.5 .8 1.3 .1 1.3 .1 3.9 .3 14.5 .9 7.9 .5 15.8 .9 131.6 6.4",10.7],"underline-wave":[305.3,24.7,"M9.3 6.5q1.8-1.1 3.2-1.6 1.4-.5 2.9-.7 1.5-.3 3-.2 1.5 .1 2.9 .5 1.4 .3 4.5 1.9 3.1 1.5 8.9 5.3 5.9 3.9 7.6 4.7 1.7 .8 3.5 1.1 1.8 .3 3.6 .1 1.8-.3 3.6-1 1.8-.8 3.4-1.7 1.5-.9 2-1.2 .5-.4 .7-.5 .3-.2 .8-.5 .5-.4 2.3-1.6 1.8-1.3 2.4-1.7 .5-.3 .7-.5 .3-.2 .8-.6 .6-.3 .9-.5 .3-.2 1.4-.9 1.2-.6 1.5-.8 .3-.1 .6-.3 .3-.2 .6-.3 .3-.1 2.3-.8 1.9-.7 3.7-1 1.8-.2 3.9-.1 2.2 .2 4.2 .7 2 .6 3.5 1.2 1.6 .7 2.2 1 .6 .3 1.7 .9 1.1 .6 6.9 4 5.9 3.3 7.7 4 1.9 .6 3.6 .9 1.6 .2 3.5 0 2-.2 3.9-.8 1.9-.6 9.9-5.1 8-4.4 8-4.4 0 0 .2-.1 .3-.1 .6-.2 .3-.2 .6-.3 .3-.1 1.2-.4 .9-.3 1.9-.6 1.1-.3 3.1-.6 2-.3 4-.2 2 0 4.3 .5 2.2 .4 4.4 1.2 2.1 .8 4.2 1.7 2 .9 2.6 1.2 .6 .3 1.4 .7 .8 .4 1.7 .8 .8 .4 1.1 .6 .2 .1 2.2 .9 1.9 .9 4.1 1.5 2.2 .7 4.1 1 1.9 .2 3.5 .1 1.7-.1 3.3-.5 1.7-.4 3.6-1.2 1.8-.7 6.5-3.1 4.8-2.4 5.3-2.7 .6-.3 1.5-.7 .9-.3 2.4-1 1.5-.6 3.8-1.3 2.3-.7 3.9-.9 1.7-.3 4.8-.2 3.1 .1 5.7 .7 2.7 .6 3.9 1 1.2 .4 1.9 .7 .6 .2 1.2 .4 .6 .3 .9 .4 .3 .1 .6 .2 .3 .1 6.4 2.8 6.2 2.6 8.7 3.1 2.5 .5 4.5 .5 2-.1 4.3-.4 2.2-.4 11.3-3.8 9-3.3 10.8-3.8 1.9-.5 4.1-.8 2.3-.3 4.5-.4 2.3 0 4.5 .4 2.2 .3 4.7 1 2.5 .7 5.7 2l3.2 1.3-2.9-1.1q-3-1.1-5.1-1.8-2.2-.6-4.4-.9-2.2-.4-4.1-.4-1.9-.1-4.1 .2-2.2 .2-4.3 .8-2.2 .5-10.3 3.8-8.1 3.3-11.3 4.2-3.3 .8-5.1 1-1.8 .2-3.6 .1-1.8-.1-3.6-.5-1.7-.4-3.7-1l-1.9-.7 .8 .3q.7 .3 1.9 .7 1.2 .4 2.9 .8 1.8 .4 3.6 .5 1.8 .2 3.6 .1 1.9-.2 5.2-1 3.2-.8 11.1-3.8 7.9-3 10-3.5 2.1-.5 4.2-.7 2.1-.3 4-.2 1.8 0 3.9 .4 2.2 .3 4.5 1 2.4 .7 4.7 1.6l2.3 .9-2.3-.8q-2.4-.8-5-1.5-2.7-.7-4.8-.9-2.1-.2-4.2-.1-2.1 .1-4.2 .6-2 .4-4.3 1.1-2.3 .8-8 3.3-5.7 2.6-8.4 3.6-2.7 1-4.9 1.6-2.2 .5-4.6 .7-2.3 .1-4.6-.1-2.3-.2-4.2-.7-2-.5-4.4-1.4-2.4-.9-5.8-2.3-3.4-1.5-6.8-2.7-3.4-1.1-5.4-1.5-2-.3-4-.4-2 0-4.8 .5-2.8 .6-4.5 1.3-1.6 .6-2.2 .8-.5 .3-1.3 .6-.9 .4-1.2 .5-.2 .2-3.5 1.9-3.3 1.7-4.5 2.3-1.1 .6-2.6 1.3-1.5 .7-2.4 1-.9 .4-2.9 .9-2 .5-4.1 .7-2 .2-4.5 0-2.4-.2-3-.4-.7-.1-2-.5-1.3-.4-2-.6-.6-.2-1.2-.4-.6-.2-1-.4-.3-.1-.6-.2-.3-.2-6.1-3-5.8-2.9-7.5-3.5-1.6-.6-3.5-1.1-1.8-.4-4-.5-2.2 0-4.1 .4-1.9 .3-4 1.2-2.2 .9-4.1 1.9-1.8 1-2.1 1.1-.3 .2-.8 .5-.5 .3-.8 .5-.2 .2-1.6 1-1.3 .8-1.6 .9-.3 .2-.6 .3-.2 .2-.8 .5-.6 .3-.8 .5-.3 .2-.6 .3-.3 .2-.6 .3-.3 .2-.6 .4-.2 .1-.8 .4-.6 .3-.9 .4-.4 .2-.7 .3-.3 .1-.6 .3-.3 .1-2.3 .7-2 .6-2.7 .7-.7 .1-2.1 .2-1.4 .1-3.2-.1-1.8-.2-3.1-.6-1.3-.3-1.7-.4-.3-.1-.6-.2-.4-.1-.7-.3-.3-.1-.9-.3-.6-.3-1.5-.7-.9-.5-1.2-.6-.3-.2-.6-.3-.3-.2-.8-.5-.6-.3-.9-.5-.3-.1-.8-.5-.6-.3-1.1-.6-.6-.3-.8-.5-.3-.1-1.4-.8-1-.6-2.8-1.7-1.9-1.1-3.2-1.8-1.3-.7-3.4-1.5-2.1-.7-4-.9-1.9-.1-4.1 .3-2.2 .4-4.3 1.4-2.2 1-7.8 5-5.6 3.9-5.8 4.1-.3 .2-.6 .4-.3 .1-.6 .3-.2 .2-1.1 .6-.9 .5-3.2 1.3-2.3 .9-4.5 1.1-2.1 .2-3.9 0-1.8-.3-2.2-.3-.3-.1-.7-.2-.3-.1-.6-.2-.4-.1-1-.4-.7-.2-1-.4-.3-.1-2.3-1.3-2.1-1.1-3.4-2-1.4-.9-2.1-1.5-.8-.5-1.1-.7-.2-.2-.5-.4-.2-.1-.7-.5-.5-.4-.8-.5-.2-.2-1-.7-.7-.6-2.2-1.5-1.5-1-3.2-1.8-1.8-.8-2.8-1-1-.3-2.3-.3-1.2 0-2.5 .3-1.3 .4-2.8 1.1-1.5 .8-4.6 2.9-3 2.1-3.7 2.1-.6-.1-.8-.4-.2-.3-.1-.8 .1-.5 .5-1.1 .4-.5 1.2-1.5 .8-1 2.3-2.4 1.4-1.4 3.2-2.5z","M3.1 14.3l7.2-6 6.6-1.9 7.2 2 16.3 10.2 6.6 1.6 7.2-1.7 16.3-10.5 8.5-2.4 7.4 1.4 17.5 9.6 8.5 2 7.4-1.5 17-9.3 8.3-2.2 8.4 1.2 17.6 7.9 8.6 1.7 7.3-1.3 18.1-8.5 9.1-2.1 9.2 1.1 17.4 6.9 7.9 1.6 8.6-1.1 17.4-6.8 8.4-2 9.2 .5 10.7 3.6",9.7],"strike-1":[308.0,21.2,"M33.5 7.3q20.2-.7 28.2-1.1 8-.4 10.4-.6 2.5-.2 3.1-.3 .6 0 1.2 0 .7-.1 1.9-.1 1.2-.1 13.9-.5 12.7-.5 18.9-.8 6.3-.4 10.1-.8 3.7-.5 9.4-.7 5.7-.2 10.2-.2 4.5 .1 13.4 .6 8.8 .6 12.5 .6 3.7 0 15-.5 11.2-.6 16.3-.7 5-.1 47.6-.1 42.6-.1 51.5 .1l8.9 .2-18.2 1.6q-18.2 1.6-37.8 1.7l-19.6 0 17.7 .2q17.8 .1 26.5-.2l8.8-.3-5.6 .4q-5.7 .5-31.7 1l-26 .5 10.9 0q11 .1 17.9 .3l6.9 .3-12.5 .4q-12.6 .4-30.1 .6l-17.6 .3 23.2-.2q23.2-.1 32.6 .1 9.4 .3 14.5 .2 5.1 0 20.7-1.2l15.7-1.2-15.6 1.6q-15.7 1.5-22 1.7-6.4 .1-15.2 .1-8.7-.1-33.2 .6-24.4 .6-35.1 .6-10.8-.1-17.4-.3-6.7-.2-12-.1-5.3 .2-7.8 .2-2.5 0-23 1-20.6 .9-30.5 2.3-9.9 1.5-15.7 2.1-5.7 .7-19 .6-13.2-.1-27.6 .9-14.4 1-17.6 .7-3.2-.3-4.9-.9-1.7-.6-2.4-1.3-.8-.7-1-1.4-.2-.7-.2-1.4 0-.7 .4-1.6 .4-1 1-1.4 .5-.5 3.9-1.5 3.5-1 4.7-1.2 1.2-.2 21.4-.9z","M6 13.9l62.8-2.3 32.6-2.8 35.1-1.9 36.4 .6 93-1 40.1-2.2",16.5],"strike-long":[607.2,22.8,"M28.8 11.2q11.4-.7 33.6-1.5 22.2-.8 31.5-1.3 9.2-.5 47.9-1.8 38.6-1.2 52.5-2.1 14-.9 26.6-1.3 12.7-.5 25.3-.3 12.5 .1 23.8 .5 11.3 .3 21.3 .3 10.1 0 37.7-.5 27.6-.5 61.5-.9 34-.3 47.8-.1 13.9 .2 30.1 .7 16.3 .4 22.6 .5 6.2 .1 13.7 0l7.5-.1-3.7 .1q-3.8 .1-7.5 .1-3.8 .1-10 .1-6.3 0-36.4-.5-30.1-.4-55.5 .1l-25.3 .4 25.3-.3q25.4-.3 60.5 .4 35.1 .7 64 .4 28.9-.3 55.3 .1l26.3 .5-28.8 0q-28.9 0-60.3 .8-31.4 .9-49.6 .8l-18.3-.2 19.5 .3q19.5 .3 47.2 0 27.6-.4 46.4 0l18.8 .4-15 .3q-15.1 .3-32.6 1-17.6 .8-28.9 1.1-11.3 .2-46.1-.1l-34.8-.3 28.5 .6q28.5 .7 43.6 .6l15.1-.1-13.8 .5q-13.9 .5-72.9 .3-59-.2-74.4-.2-15.4 .1-27.6 .5-12.2 .4-28.5 .8-16.4 .4-29 .5-12.5 .2-21.2 .4-8.8 .2-13.8 .3-4.9 .1-13.7 .5-8.7 .3-13.7 .7-5.1 .3-10.1 .6-5 .2-6.3 .3-1.2 0-43.9 1.5-42.7 1.4-71.6 2.2-28.8 .8-41.5 1.4-12.6 .6-17.9 .4-5.3-.1-6.3-.7-.9-.5-1.3-1.3-.4-.8-.3-1.6 .1-.8 .4-1.3 .3-.5 1.4-1.2 1.1-.7 7.4-1.6 6.2-.9 17.5-1.7z","M5.3 17.3l42.6-2.6 185.7-6.9 60.3 0 125.5-1.5 67.8 .8 60.3-1.3 57.8 .1",15.6],"strike-3":[307.1,16.2,"M12.8 6.1q3.2-.3 15.8-.9 12.7-.6 32.9-1 20.1-.5 34.4-.6 14.4 0 19.5-.2 5.1-.2 15.8-.2 10.8-.1 15.2 .1 4.4 .2 15.5 .4 11.1 .1 26.9-.3 15.7-.4 40.8-.4 25.2 0 41.4-.5 16.3-.5 25.2-.1l8.9 .5-8.3-.1q-8.2 0-18.9 .7-10.6 .7-16.2 .9-5.7 .3-21.4 .2-15.7 0-26.4 .1-10.6 .2-21.5 .5l-10.8 .4 11.5-.3q11.4-.3 37.2-.3 25.7 0 40.8-.5 15-.6 20.1-.5l5 0-4.4 0q-4.4 .1-18.8 .9-14.5 .8-28.3 1-13.8 .2-28.9 .7l-15.1 .4 16.4-.2q16.3-.1 31.4-.1 15.1 .1 29.5-.4l14.4-.6-13.7 .9q-13.8 .9-28.9 1-15.1 .2-32.7 .8l-17.6 .6 17.6-.5q17.6-.4 32.7-.1 15.1 .4 18.3 .3l3.1 0-3.1 .2q-3.2 .2-24.5 .7-21.4 .5-35.8 1.1-14.4 .7-22.5 1.3-8.1 .6-15.1 .9-7 .2-13.4 .1-6.4-.2-13.3-.6-6.8-.4-11.7-.3-5 0-15 .5-10.1 .5-16.4 .6-6.3 .1-17-.3-10.6-.4-24.4-.6-13.8-.3-20-.1-6.2 .1-18.1 1.1-11.8 .9-13.1 .8-1.3-.1-2.6-.4-1.2-.3-1.7-.6-.4-.2-.9-.9-.4-.6-.4-1.7 0-1 .4-1.6 .5-.7 .9-.9 .5-.3 3.4-1 2.8-.7 5.9-.9z","M5 10.5l35.1-2.1 60.3 0 31.4-.9 33.9 1 36.4-1.4 102.9-1.9",14.7],"arrow-1":[203.5,95.1,"M2.5 2.5q.4-.4 .9-.4 .4 0 .8 .3 .4 .3 1 1.9 .6 1.5 1.2 3.5 .5 1.9 .8 3.9 .2 2 .6 8.1 .3 6.1 1.1 9.6 .8 3.6 2.1 6.9 1.3 3.3 3.2 6.3 1.9 2.9 4.8 6 2.8 3 6.2 6.3 3.4 3.2 6.3 5.5 2.8 2.4 7.4 5.6 4.6 3.3 7 4.8 2.3 1.4 4.7 2.7 2.5 1.3 9.4 4 6.9 2.7 16.5 5.2 9.5 2.4 12.7 3.1 3.2 .6 11.6 1.5 8.4 .9 13.1 .9 4.6 0 10.8-.6 6.1-.6 8.4-.9 2.2-.4 11.4-2.7 9.1-2.3 26.8-8.6l17.8-6.4-3.7-.9q-3.8-.9-4-1-.3-.1-1-.3-.8-.2-1.1-.3-.4-.1-1-.4-.5-.2-.9-.3-.4-.1-2.2-.7-1.8-.6-2.4-.7-.6-.2-.7-.4-.2-.1 0-.3 .1-.2 4.1-.3 4-.1 7-.1 3 0 3.9 .1 .9 0 6 .7 5.2 .6 5.9 .8 .8 .2 1.3 .7 .5 .5 .9 1.2 .3 .7 .2 1.4-.1 .8-.5 1.4-.4 .7-1.8 2.2-1.5 1.6-5.9 5.8-4.4 4.3-6.4 5.8-1.9 1.4-3.3 2.2-1.4 .7-1.9 .6-.4-.1-.6-.6-.2-.4 .4-1.7 .5-1.2 2.4-3.8 1.8-2.5 2.2-2.9 .4-.4 .6-.6 .2-.2 .6-.6 .4-.5 1-1 .6-.6 1.2-1.3l.6-.7-3.9 1.8q-4 1.9-6.7 2.9-2.7 1-13.6 4.8-11 3.7-19.8 5.9-8.9 2.1-16.1 3-7.2 1-10.1 1.2-2.9 .3-3.3 .3-.5 .1-4 .1-3.5 .1-7.8-.1-4.4-.2-7.8-.5-3.3-.3-10.5-1.6-7.2-1.4-9.1-1.8-1.8-.5-2.8-.7-.9-.2-1.8-.4-1-.2-1.4-.3-.5-.1-1.5-.4-.9-.3-2.8-.8-1.9-.6-2.8-.9-1-.3-4.6-1.8-3.6-1.4-8-3.5-4.4-2.1-5.3-2.6-.9-.5-1.3-.8-.4-.2-.8-.4-.4-.3-.8-.5-.4-.3-.4-.3 0 0-.9-.5-.9-.6-3.7-2.5-2.7-1.9-4.7-3.3-2-1.4-5.5-4.1-3.5-2.8-6.3-5.4-2.9-2.7-3.2-3-.3-.4-.7-.7-.3-.4-1.3-1.5-.9-1.1-1.9-2.1-1.1-1.1-1.4-1.4-.4-.4-1-1.2-.6-.7-1.3-1.5-.6-.9-.9-1.3-.3-.4-1.4-2.2-1.1-1.8-1.4-2.3-.2-.4-.6-1.4-.4-1-.8-1.9-.4-1-.7-1.9-.3-1-.5-1.5-.1-.5-.3-1-.1-.5-.3-1.4-.3-1-.5-2-.2-1-.3-1.5-.1-.5-.2-1-.1-.5-.2-1.5-.2-1-.2-2-.1-1-.2-1.5 0-.4-.1-.9 0-.5-.1-1 0-.5-.1-1 0-.5-.1-8.6-.2-8.2-.2-8.9 .1-.7 .5-1.1z","M3.4 3.4l2.9 27.5 2.6 8.3 3.8 6.6 14 14.5 12.9 9.7 11.5 6.9 14.9 6.1 19.4 4.9 12.3 1.9 15.3 .9 18.1-1.4 25.8-6.2 42.1-15.4M181.9 85.2l16.7-17.2-26.3-4.1",10.4],"rays-3":[46.2,49.5,"M3.2 22q1.1-5.1 1.5-6.1 .3-1 1-2.6 .7-1.7 1.7-3.6 .9-2 2.4-4.8 1.4-2.7 1.6-2.8l.1-.1-.8 7.8q-.9 7.8-2.4 13.6-1.5 5.7-2.2 7.1-.8 1.3-1.4 1.8-.6 .4-1.2 .2-.6-.1-.9-.8-.4-.7-.5-2.6-.1-2 1.1-7.1zM17.3 24.5q4.4-4.9 6.5-6.9 2.1-2 4.4-3.8 2.3-1.8 6-4.4 3.8-2.6 4-2.6l.1 .1-4.1 5.2q-4.2 5.3-8.7 10.5-4.6 5.1-5.5 6.4-1 1.3-2.8 3.5-1.8 2.2-2.1 2.5-.2 .3-.9 .8-.6 .6-1.6 1.2-1 .6-1.4 .7-.3 .1-.7 0-.4-.1-.7-.4-.3-.3-.4-.8-.1-.5 .7-2.2 .7-1.8 1.7-3.3 1.1-1.5 5.5-6.5zM19.4 41.5q1.6-.2 2-.3 .4-.1 .8-.3 .5-.1 .8-.2 .3 0 .6-.1 .3-.1 .6-.1 .4-.1 .6-.1 .3 0 .6-.1 .3-.1 .6-.2 .3-.1 .6-.1 .3-.1 .6-.2 .3-.1 1.2-.3 .9-.2 2.4-.5 1.5-.3 7.3-1 5.8-.7 5.9-.5 .2 .1 .1 .2-.1 .2-4.1 2.5-4 2.4-5.7 3.2-1.7 .8-3.3 1.3-1.5 .5-4.3 1.2-2.9 .6-6.4 1.1-3.5 .5-4.2 .4-.6 0-1.7-.3-1.1-.2-1.6-.6-.4-.4-.5-1.1-.1-.7 .6-1.3 .6-.7 2.1-1.3 1.5-.7 2.2-.8 .6-.2 2.2-.5z","M3.9 31.3l7.5-29M10.9 36.3l12.6-15 14.6-14.3M13.9 45.3l14.9-2.9 15.1-4.8",10.2],"ring-1":[105.5,107.6,"M7.2 29.4l-2.7 4.6 .6-1.5q.7-1.4 1.2-2.4 .5-.9 2.1-3.7 1.6-2.7 3.2-4.9 1.6-2.1 3.3-4.1 1.8-2.1 3.5-3.5 1.6-1.5 3.3-2.8 1.8-1.3 3.6-2.4 1.9-1.2 3.8-2.2 2-.9 4.6-1.9 2.6-.9 4.8-1.4 2.1-.5 4.3-.7 2.2-.3 4.9-.4 2.8-.1 5.5 .1 2.7 .1 4.9 .5 2.2 .3 4.8 1 2.7 .6 5.3 1.6 2.5 .9 5 2.1 2.5 1.1 3 1.4 .5 .2 1.4 .8 1 .5 1.9 1.1 1 .6 2.7 1.9 1.8 1.3 2.6 2 .9 .7 1.3 1 .4 .4 .8 .8 .4 .4 1.9 1.9 1.6 1.6 2.6 2.9 1.1 1.2 1.7 2.1 .7 .9 2.2 3.2 1.5 2.3 2.7 4.8 1.2 2.4 1.6 3.4 .4 1 .6 1.6 .2 .5 .4 1 .1 .5 .3 1 .2 .5 .9 3.2 .7 2.6 1.1 5.3 .4 2.8 .5 4.9 .1 2.2 0 3.9 0 1.6-.1 2.7-.1 1.1-.3 2.2-.2 1.1-.3 1.6-.1 .6-.2 1.1-.1 .5-.6 2.7-.6 2.1-1.6 4.6-.9 2.6-3.3 6.9-2.4 4.3-3 5.1-.7 .9-1.7 2.2-1 1.3-2.9 3.2-1.8 2-3.9 3.8-2 1.9-4.1 3.5-2.2 1.6-4.5 3.1-2.3 1.4-4.3 2.4-2 .9-4.6 1.9-2.5 .9-4.7 1.5-2.1 .5-4.8 .9-2.7 .4-5.5 .5-2.8 .1-5-.1-2.2-.2-4.9-.7-2.7-.6-6.9-2-4.2-1.4-5.7-2.1-1.5-.7-2.5-1.2-1-.5-2.4-1.4-1.4-.9-1.9-1.2-.4-.3-.9-.6-.5-.3-.9-.6-.5-.3-3.4-2.9-3-2.5-4.5-4.2-1.6-1.6-2.9-3.4-1.4-1.8-2.3-3.2-.9-1.4-1.2-1.9-.3-.5-.6-1-.3-.5-1.4-3.1-1.1-2.7-1.3-3.2-.1-.5-.3-1.1-.2-.5-.6-2.2-.4-1.6-.8-3.9-.4-2.2-.5-5.7-.1-3.4 .2-5.6 .2-2.3 .4-3.4 .2-1.1 .4-1.7 .1-.5 .4-1.6 .3-1.1 1.3-3.8 1-2.6 2.2-5.1 1.3-2.5 1.9-3.5 .6-.9 1.6-2.3 1-1.4 2.8-3.5 1.9-2.1 3.6-3.5 1.7-1.5 4-2.9 2.4-1.4 3.8-1.9 1.4-.5 2-.2 .6 .3 .7 .8 .1 .5-.1 .8-.1 .3-4.5 4.8-4.3 4.5-6.1 6.9-1.8 2.3-3.1 4.7-1.4 2.5-2.4 5.2-1 2.7-1.7 6-.7 3.3-.8 6.7-.1 3.4 .6 7.5 .7 4.1 1.8 7.3 1.1 3.2 2.3 5.3 1.1 2.1 3.1 4.9 2.1 2.7 3.8 4.5 1.7 1.8 4 3.7 2.3 1.9 4.8 3.5 2.5 1.6 5.7 3.1 3.1 1.5 6 2.4 2.8 .9 5.3 1.4 2.4 .4 5.4 .7 3 .2 5.5 0 2.5-.3 5.4-.9 2.9-.7 5.7-1.8 2.8-1.1 5.5-2.5 2.6-1.5 5.1-3.3 2.4-1.9 5-4.3 2.6-2.5 4.5-4.8 2-2.3 3.9-5.3 1.9-3 3-5.2 1.1-2.3 2-4.7 .8-2.3 1.3-4.8 .5-2.5 .8-5.5 .2-3 .1-6-.2-3-.6-5.4-.5-2.5-1.4-5.4-.8-2.9-2.5-6.5-1.7-3.7-3.7-6.6-1.9-2.9-4.7-5.9-2.8-2.9-5.6-5-2.8-2.1-5.9-3.8-3.1-1.7-6.8-3.1-3.8-1.5-7.2-2.3-3.5-.7-7.5-1.1-4-.3-7.6-.1-3.5 .3-6.9 1-3.4 .8-7.1 2.3-3.7 1.6-6.7 3.4-3 1.8-5.7 4.1-2.7 2.3-5.4 5.4-2.7 3-4.6 6-2 3.1-4 7.2l-2 4.2 .4-.9q.4-1 .8-1.9 .4-1 1.5-3.3 1.2-2.3 3.1-5.4 1.9-3 4.5-6.2 2.7-3.1 5.8-5.8 3-2.7 4.7-3.8 1.7-1.2 4-2.3 2.2-1.2 6.1-2.6 3.9-1.3 7.9-2 4.1-.6 6.1-.7 2.1 0 4.5 .1l2.5 .2-.9-.1q-.9-.1-1.9-.2-1.1-.1-4.7-.1-3.6 .1-7.2 .7-3.6 .5-7 1.6-3.5 1.1-6.3 2.5-2.8 1.4-5.8 3.5-3 2.1-5.3 4.3-2.3 2.2-4.3 4.6-2 2.4-4.7 6.9z","M26.1 21.8l-7.4 5.8-5.5 6.4-4.1 7.3-2.8 9-.8 9.4 1.1 8.4 2.7 7.9 5 8 6.5 6.9 8.6 6 8.6 3.9 9.2 2.2 9.5 .2 8.2-1.6 7.8-3.1 8-5.1 9.1-8.7 6.4-9.6 4.1-10.7 1.2-10.5-1.5-11.4-4.6-11.7-6.7-9.4-8.6-7.6-10.2-5.4-12.2-3.4-12.5-.5-11.4 2.3-9.4 4.5-9 7.3-7.6 10-5.3 11.4",11.0],"ring-2":[108.1,110.8,"M2.8 50.2q.7-4 1-5.1 .3-1.1 1.5-4.4 1.2-3.2 1.7-4.3 .5-1 1-2 .6-1 1.5-2.5 .9-1.4 1.6-2.4 .7-.9 2.6-3.1 1.8-2.2 4.4-4.5 2.6-2.3 4.5-3.6 1.9-1.4 4.4-2.7 2.6-1.4 5.2-2.4 2.7-1 3.3-1.2 .5-.2 1.1-.3 .5-.2 2.2-.6 1.7-.3 4.5-.7 2.9-.4 5.7-.5 2.9 0 5.7 .3 2.9 .2 6.2 1 3.3 .8 5.5 1.5 2.2 .7 5.2 2.2 3.1 1.5 6.4 3.8 3.3 2.2 5 3.7 1.7 1.5 3.2 3.2 1.6 1.7 3.9 4.9 2.3 3.3 4 6.8 1.8 3.6 2.7 6.9 1 3.3 1.5 7.3 .5 3.9 .4 7.9-.2 3.9-.3 4.5-.1 .5-.2 1.1-.1 .6-.2 1.1-.1 .6-.3 1.7-.3 1.1-.5 1.7-.1 .5-.3 1.1-.1 .5-1.6 4.2-1.6 3.8-2.6 5.7-1.1 1.9-2.4 3.8-1.4 1.9-4.1 4.9-2.6 2.9-4.4 4.4-1.7 1.5-3.2 2.5-1.4 1-3.3 2.1-2 1.2-3 1.7-1 .5-2.1 1-1 .5-4.8 1.7-3.9 1.2-7.8 1.7-4 .5-7.9 .4l-3.8-.1 .8 .1q.7 .1 2.3 .2 1.6 .1 3.7 .1 2.1 0 4.7-.2 2.7-.2 5.3-.7 2.6-.6 5.1-1.4 2.5-.7 5-1.8 2.4-1 4.7-2.2 2.4-1.3 4.5-2.9 2.2-1.5 4.2-3.2 2-1.8 3.8-3.8 1.8-1.9 3.3-4 1.6-2.2 2.9-4.5 1.4-2.3 2.4-4.7 1.1-2.4 1.9-5 .8-2.5 1.3-5.1 .5-2.6 .7-5.3 .3-2.6 .2-5.3-.1-2.6-.4-5.2-.4-2.7-1-5.2-.7-2.6-1.6-5.1-.9-2.5-2.1-4.9-1.1-2.4-2.8-5.1-1.7-2.7-3.4-4.7-1.7-2.1-3.5-4-1.9-1.9-3.9-3.6-2.1-1.6-4.3-3.1-2.2-1.4-4.6-2.6-2.3-1.3-4.8-2.2-2.4-.9-5-1.6-2.5-.7-5.1-1.1-2.7-.4-5.8-.5-3.2-.1-5.3 0-2.1 .1-5.2 .7-3.1 .6-5.7 1.3-2.5 .8-5 1.8-2.4 1-4.8 2.3-2.3 1.3-4.5 2.8-2.2 1.5-4.3 3.2-2.1 1.8-3.9 3.7-1.9 2-3.6 4.1l-1.7 2.1 1.9-2.6q1.9-2.7 4.1-5.1 2.2-2.4 4.7-4.6 2.5-2.1 4.8-3.7 2.2-1.5 4.7-2.8 2.4-1.3 5.5-2.5 3.1-1.2 5.8-1.8 2.6-.7 5.7-1l3.1-.4-.9 0q-.9 .1-2 .2-1.1 .1-3.3 .4-2.2 .3-5.9 1.4-3.8 1.1-7.3 2.7-3.6 1.6-7.3 4.1l-3.7 2.5 1.3-1.1q1.3-1 2.7-2 1.4-1 3.8-2.4 2.4-1.5 6-3 3.6-1.6 6.9-2.5 3.3-.9 7.3-1.3 3.9-.5 7.9-.3 4 .3 6.8 .8 2.8 .6 5 1.3 2.1 .7 3.2 1.1 1.1 .4 1.6 .6 .5 .2 1 .4 .6 .3 3.1 1.6 2.5 1.3 3 1.6 .5 .3 1 .6 .4 .3 1.8 1.3 1.4 1 3.6 2.8 2.2 1.9 4.1 3.9 2 2 3.5 3.8 1.4 1.8 2.9 4.1 1.6 2.4 2.2 3.4 .5 1 1 2 .5 1 1.6 3.6 1.1 2.6 2 5.3 .8 2.7 .9 3.3 .2 .5 .3 1.1 .1 .5 .3 1.6 .3 1.1 .5 2.8 .2 1.7 .3 2.8 .1 1.2 .1 4 0 2.8-.1 4-.1 1.1-.2 2.2-.1 1.1-.2 1.7-.1 .6-.3 1.7-.2 1.1-.3 1.7-.1 .5-.4 1.6-.3 1.1-.6 2.2-.3 1.1-.7 2.2-.3 1-.5 1.6-.2 .5-1.1 2.6-1 2.1-2.1 4.1-1.1 1.9-2.4 3.8-1.3 1.9-1.6 2.3-.3 .5-.7 .9-.3 .5-.7 .9-.4 .5-1.1 1.3-.8 .9-2.8 2.8-2.1 2-4.3 3.8-2.2 1.7-3.2 2.4-.9 .6-1.4 .9-.5 .3-1 .6-.5 .3-3 1.6-2.5 1.3-4.6 2.1-2.2 .8-4.9 1.6-2.7 .8-4.9 1.3-2.3 .4-5.1 .7-2.8 .2-5.1 .2-2.3 0-5.1-.3-2.9-.3-5.1-.8-2.2-.4-5-1.3-2.7-.8-4.8-1.7-2.1-.9-4.1-2-2-1.1-5.7-3.8-3.7-2.7-5.7-4.7-2.1-2-2.8-2.9-.8-.8-1.2-1.3-.3-.4-.7-.9-.3-.4-.7-.9-.3-.4-1.8-2.9-1.6-2.4-2.6-4.4-1-2.1-1.5-3.1-.4-1.1-.6-1.6-.2-.6-.6-1.7-.4-1.1-.9-3.3-.6-2.2-1.1-5-.5-2.9-.6-5.2-.1-2.3-.1-2.8 0-.6 0-1.2 0-.6 .1-1.7 .1-1.2 .7-5.1zM43.1 99.5q4 .8 6.1 .9 2.1 .2 4.2 .1 2.1-.1 4.2-.4 2-.2 4.1-.7 2-.5 4-1.2 2-.6 3.9-1.5 1.9-.8 4.2-2.2 2.2-1.3 3.9-2.6 1.7-1.2 4.7-4.2 3-3 4.2-4.6 1.3-1.7 2.6-4 1.4-2.2 2.3-4.1 .9-2 1.6-4 .7-1.9 1.2-4 .5-2.1 .7-4.1 .3-2.1 .4-4.2 .1-2.1 0-4.3-.2-2.1-.5-4.1-.4-2.1-.9-4.1-.6-2.1-1.4-4-.7-2-1.6-3.9-1-1.9-2.1-3.7-1.1-1.8-2.4-3.4-1.3-1.7-4.4-4.6-3-2.9-4.7-4.2-1.8-1.2-4.1-2.5-2.3-1.3-6.2-2.8-3.9-1.5-6.5-2.1-2.6-.5-4.7-.8-2.1-.2-4.2-.3-2.1-.1-4.7 .1-2.6 .3-5.2 .8-2.5 .5-4 1-1.5 .5-3.9 1.4-2.5 1-3.8 1.8-1.4 .7-3.6 2.2-2.1 1.4-4.1 3.1-2 1.7-3.4 3.2-1.5 1.5-3.3 3.8l-1.8 2.4 2.3-2.2q2.3-2.2 4.7-3.8 2.4-1.6 3.3-1.9 1-.4 1.4-.1 .5 .3 .5 .8 .1 .4 0 .7-.2 .3-2.2 2.2-2.1 1.9-3.9 3.9-1.7 1.9-4 5.4-2.2 3.5-3.8 7.3-1.6 3.8-2.2 7.3-.6 3.6-.5 7.2 .1 3.6 1 7.6 1 4.1 2.5 7.4 1.5 3.3 2.6 5.1 1.1 1.7 2.7 3.8 1.6 2 4.6 4.8 3.1 2.8 6.2 4.8 3.1 1.9 6.5 3.3 3.4 1.4 7.5 2.2z","M25 26.7l-8.3 7.1-6 9.2-3.1 9.4-.4 10.9 2.4 10.7 5.2 9.6 8.1 8.9 9.3 5.9 9.3 3.3 10.9 1.1 10.8-1.6 10.2-4.1 8.9-6.4 7.1-8.3 5-9.7 2.6-10.7-.2-10.9-3.3-11.6-5.6-9.4-8.6-8.5-10.4-6-11.6-3.3-12.1-.2-11.7 2.8-10.5 5.8-8 7.5-5.9 9.3-3.8 11.4-.9 12 2.1 11.9 4.9 11 6.7 8.7 7.6 6.3 8.8 4.6 9.4 2.7 9.9 .8 9.8-1.1 9.4-2.9 8.7-4.7 7.7-6.2 6.9-8.5 5-9.8 2.7-10.6 .4-9.8-1.8-10.9-4.1-10.2-6-9.1-7.7-7.8-9.2-5.9-10.3-3.9-10.8-1.6-9.9 .7-9.5 2.6-9.8 5.1-8.4 6.9-6.9 8.6",8.8],"ring-3":[111.6,104.5,"M61.3 3.4q-.1-.2 .1-.3 .1-.2 2.8-.6 2.7-.5 3.1-.5 .5 0 2.3 .3 1.8 .3 3.1 1 1.4 .7 2.7 1 1.2 .3 2.2 .8 1 .5 2.1 1.5 1.1 1 1.2 1.8 .1 .8-.1 1.1-.2 .3-.8 .5-.5 .3-1.8 .1-1.3-.1-1.7-.3-.4-.2-1.3-.5-.9-.3-1.7-.7-.9-.5-2.7-.9-1.8-.4-3-.9-1.2-.5-2.9-1.5-1.6-.9-2.6-1.3-.9-.4-1-.6zM31.6 8.4q1.4-1.3 2.6-2 1.1-.7 4.2-1.9 3.1-1.1 4.7-1.5 1.7-.3 3.3-.2 1.5 .2 2.1 .5 .5 .4 .7 .8 .1 .3 .1 .7 0 .4-.4 1-.4 .5-1.6 1.1-1.2 .7-2.3 1-1.1 .3-2.8 .8-1.7 .4-1.9 .4-.3 0-1.4 .6-1.1 .5-2.6 1-1.5 .4-4.5 .9l-3 .6-.1-.3q0-.2 .8-1.2 .8-1 2.1-2.3zM88.1 14.5q0-.2 .2-.2 .2 0 2.9 1.5 2.6 1.4 4.2 2.9 1.6 1.5 3 3.4 1.5 2 2.3 3.7 .9 1.6 1.2 2.8 .3 1.1 0 1.8-.2 .7-.8 .8-.6 .1-1.4-.5-.8-.6-4.1-5.2-3.4-4.6-5.5-7.7-2-3.1-2-3.3zM10.1 27.6q.5-2.9 1.1-4 .5-1.1 .8-1.5 .3-.3 2.7-3.2 2.4-2.8 3.7-3.3 1.2-.6 1.7-.5 .6 .1 .9 .3 .3 .2 .5 .7 .2 .4 .2 .9-.1 .5-.8 1.9-.7 1.3-2.2 2.9-1.5 1.5-2.8 3.4-1.3 1.9-3.6 3.8l-2.4 1.9-.1-.2q-.2-.3 .3-3.1zM104.9 40.7l.2-3.8 .2 0q.1 .1 1 1.6 .9 1.5 1.5 2.7 .5 1.3 .9 2.2 .3 .8 .4 1.3 .1 .5 .2 1.4 .2 .8 .2 3.2 .1 2.4-.1 4-.1 1.6-.4 2.4-.3 .9-.7 1.5-.4 .5-.7 .6-.3 .2-.6 .1-.3 0-.6-.3-.4-.2-.8-1.9-.4-1.6-.4-2.3 0-.7 0-1.5 .1-.7 .1-.9-.1-.3-.1-.5 .1-.3-.2-3.2-.3-2.9-.1-6.6zM7.5 47.5q.4 1.3 .4 5.8 0 4.4-.4 7.6-.5 3.2-.7 3.4l-.2 .1-1.2-1.5q-1.2-1.6-1.9-2.9-.6-1.4-1-3.8-.4-2.4-.4-5.1 .1-2.6 .3-3.4 .3-.8 .7-1.3 .3-.5 .8-1 .5-.4 .9-.5 .4-.1 .9 .1 .6 .2 1 .7 .4 .5 .8 1.8zM93 82.1q.5-.4 2.5-2.9 1.9-2.5 3.8-4.3 1.9-1.8 2.1-1.8l.2 0-.3 2.1q-.4 2.1-.9 3.4-.5 1.3-1.6 2.7-1 1.4-1.6 2.1-.6 .6-.7 .9-.1 .2-.2 .3-.2 .2-.4 .5-.3 .4-.8 .9-.5 .5-1.4 1-.9 .5-1.7 .6-.8 0-1.1-.4-.4-.5-.3-1.2 .1-.7 .9-2 .9-1.4 1.5-1.9zM11.9 74.6q.4-.2 1.3 .1 1 .3 1.6 .8 .7 .6 1.3 1.3 .5 .6 1 1.4 .5 .8 2.6 3 2.1 2.3 4.1 5.6 2 3.3 2 3.5l-.1 .3-1.3-.4q-1.3-.3-3.2-1.1-1.9-.8-3.5-2.2-1.6-1.5-3.9-4.6-2.3-3.2-2.6-4.2-.3-.9-.2-1.6 0-.8 .3-1.3 .2-.4 .6-.6zM67.3 96.1q1.4-.4 2.1-.7 .7-.2 3.1-.9 2.4-.7 5.1-.9 2.7-.3 2.9-.1l.1 .1-1.9 2.1q-2 2.1-2.7 2.5-.7 .3-1.9 .9-1.3 .6-2.8 1-1.5 .5-3.3 .7-1.8 .2-2.5 .1-.8-.1-1.4-.5-.6-.4-.8-1-.1-.5 .4-1.2 .4-.7 1.3-1.2 .8-.4 2.3-.9zM31.3 96.9q-.3-.9-.2-1.4 .2-.6 .5-1 .4-.4 1.2-.5 .7-.2 1.4-.2 .7 .1 1.9 .4 1.1 .3 1.8 .8 .7 .4 1.4 .7 .7 .2 .9 .3 .2 .1 2.3 .7 2.1 .6 4.9 2.2 2.8 1.6 2.9 1.9 .1 .2-.1 .3-.2 .2-2.9 .8-2.8 .6-3.6 .5-.8 0-2.4-.4-1.7-.4-4.9-1.6-3.2-1.2-4-1.9-.7-.8-1.1-1.6z","M47.8 4.7l-10 2.7-8.8 4.5M20.2 16.6l-5.6 6.3-4.6 7.6M5.2 46.4l-.1 8.6 1.5 9M12.6 76l5.9 8 7 6.3M32.7 95.8l8.2 3.2 9.1 1.9M64.5 99.1l8.4-2.1 7.4-3.3M91.6 86.5l5.6-6.3 4.2-6.8M107.1 56.8l.1-9.7-2-9.9M100.9 30.2l-5.6-8.7-7-7M79.6 8.7l-9-3.6-9-1.8",10.3],"ring-4":[111.9,107.6,"M48.9 9.1q-1.2 0-1.7-.3-.6-.3-1-1-.5-.7-.6-1.2-.1-.6 .1-1.4 .2-.8 1.1-1.5 .9-.8 1.6-1 .7-.1 1.7 0 1.1 .1 1.8 .5 .7 .5 .9 1 .3 .5 .4 1.4 .1 .8-.3 1.6-.3 .7-1 1.2-.7 .5-1.1 .6-.3 .2-.5 .2-.2 0-1.4-.1zM27.6 14.9q-.5-.3-.9-.9-.4-.6-.5-1.4-.1-.8 .3-1.5 .3-.8 .9-1.4 .5-.7 1.2-1 .7-.4 1.4-.5 .6 0 1.2 .1 .7 .1 1.3 .5 .7 .5 1.1 1.3 .3 .7 .3 1.2 0 .6-.3 1.2-.2 .7-.8 1.3-.5 .7-1.2 1-.8 .3-1.6 .4-.9 .1-1.4 .1-.5-.1-1-.4zM19.5 26.3q-.3 .6-1.3 1.3-.9 .8-1.8 1.1-.9 .4-1.7 .3-.9-.1-1.4-.4-.5-.2-1-.9-.4-.7-.5-1.3-.1-.5 0-1.5 .2-1 .6-2 .4-1 1-1.5 .7-.5 1.5-.9 .9-.3 1.8-.2 1 .1 1.5 .4 .6 .3 1 .8 .4 .5 .7 1.4 .2 .9 0 1.8-.1 1-.4 1.6zM10.9 41.1q-.3 1.4-.8 2-.5 .6-1 .9-.5 .3-1.3 .3-.9 .1-1.6-.2-.7-.4-1.1-.8-.4-.5-.6-1-.2-.6-.2-1.5 0-.9 .4-1.8 .3-1 .8-1.5 .5-.6 1.2-1 .8-.3 1.4-.3 .5 0 1.3 .3 .7 .4 1.1 .8 .3 .4 .5 1.4 .3 1-.1 2.4zM3.5 55.8q.6-.4 1.3-.6 .8-.2 1.5 0 .8 .2 1.4 .6 .6 .5 1.1 1.4 .5 .9 .6 1.8 .2 1 0 1.6-.1 .6-.4 1.2-.3 .6-1.1 1.1-.8 .6-1.8 .6-.9 .1-1.5-.1-.6-.2-1.1-.6-.5-.4-.9-1-.3-.6-.4-1.5-.2-.9 0-1.9 .1-.9 .5-1.5 .3-.6 .8-1.1zM11.2 68.6q.8 .2 1.4 .5 .6 .4 1.2 1 .6 .6 .7 2.2 .2 1.6 0 2.2-.2 .6-.7 1.2-.4 .5-1 .8-.6 .3-1.6 .4-1 .1-1.9-.3-.9-.4-1.4-1-.6-.7-.9-1.5-.4-.8-.4-1.5 0-.8 .3-1.5 .3-.7 1-1.4 .7-.7 1.6-1 1-.2 1.7-.1zM18.4 88.3q.3-.4 1-.7 .7-.3 1.2-.3 .5 0 1.9 .6 1.3 .7 1.7 1.4 .4 .7 .6 1.4 .1 .7 0 1.2-.1 .5-.5 1.1-.4 .6-1.4 .9-.9 .4-1.6 .2-.7-.1-1.4-.5-.7-.3-1.3-1.2-.5-.8-.7-1.6-.2-.7 0-1.4 .2-.7 .5-1.1zM35.1 100.8q-.4-.6-.4-1.6-.1-1 .1-1.6 .2-.6 .7-1.1 .4-.6 1.3-1 .9-.4 1.6-.4 .7 0 1.8 .4 1.1 .5 1.6 .9 .5 .4 1 1.3 .4 1 .3 1.9-.1 1-.4 1.5-.3 .6-.8 1-.5 .4-1.2 .7-.6 .2-2.1 0-1.5-.2-2.4-.8-.8-.6-1.1-1.2zM57.8 105.1q-.7 .3-1.4 .4-.7 .1-1.6-.1-.9-.2-1.8-.9-1-.6-1.3-1.2-.3-.6-.3-1.1 0-.4 .5-1.2 .4-.7 1.2-1.2 .8-.6 1.8-.8 .9-.2 1.8 0 .9 .1 1.7 .6 .7 .6 1.1 1.4 .4 .8 .4 1.4-.1 .5-.7 1.4-.6 .9-1.4 1.3zM63.7 4.5q.2-.6 .6-1.1 .4-.5 1-.8 .5-.3 2-.5 1.5-.1 2.5 .5 .9 .6 1.5 1.4 .5 .8 .6 1.8 .1 .9-.1 1.5-.2 .6-.9 1.3-.7 .7-1.3 .9-.6 .2-1.7 .3-1.2 0-1.8-.3-.7-.3-1.2-.8-.6-.6-1-1.1-.3-.6-.4-1.5-.1-1 .2-1.6zM79.5 13.1q-.2-.8-.1-1.3 .1-.4 .5-1 .4-.6 1.2-.9 .7-.4 1.4-.4 .6 0 1.3 .3 .7 .3 1.2 .8 .6 .6 1 1.3 .3 .7 .3 1.2 0 .5-.3 1.2-.4 .7-.8 1.1-.3 .3-1.4 .5-1 .1-2-.3-1-.4-1.6-1-.5-.6-.7-1.5zM93 25.5q.1-.9 .4-1.4 .3-.5 1-.9 .7-.5 1.3-.6 .6-.1 1.4 .1 .9 .2 1.7 1.1 .9 .8 1.1 1.4 .2 .5 .2 1.4 .1 .8-.1 1.3-.2 .6-.8 1.2-.6 .6-1.1 .7-.5 .2-1.6 0-1.1-.1-2.1-1-.9-.9-1.2-1.6-.2-.7-.2-1.7zM100.3 38.4q.4-.7 1-1.1 .7-.3 1.5-.2 .8 .1 1.3 .4 .6 .3 1.3 1.1 .8 .9 .9 1.3 .2 .4 .3 .9 .1 .5 .1 1.3-.1 .8-.3 1.4-.3 .7-.8 1.3-.6 .6-1.4 .8-.8 .2-1.3 .1-.5-.1-1.1-.5-.7-.3-1.2-1-.5-.6-.8-1.2-.3-.7-.3-1.6 0-.9 .1-1.6 .2-.7 .7-1.4zM102.4 62q0-1 .4-2.1 .3-1.1 .7-1.6 .4-.5 1.2-1 .7-.4 1.5-.5 .7-.1 1.3 .2 .7 .3 1.3 1.1 .6 .7 .8 1.3 .2 .6 .2 1.9 .1 1.3 0 1.5 0 .2-.3 .8-.3 .6-.7 1.1-.5 .6-1 .9-.6 .3-1.5 .4-.9 .1-1.8-.3-.8-.4-1.2-.9-.4-.5-.7-1.2-.2-.6-.2-1.6zM98.3 77.6q-.2-.7-.1-2.1 .1-1.5 .5-2.1 .3-.6 .9-1.1 .5-.5 1.4-.8 .8-.3 1.5-.3 .6 0 1.2 .2 .6 .3 1 .8 .5 .5 .8 1.4 .3 .8 .1 2.1-.1 1.3-1.4 2.5-1.3 1.3-2.1 1.5-.8 .2-1.6 0-.8-.2-1.4-.8-.6-.6-.8-1.3zM84.3 92.8q0-1 .6-1.8 .5-.9 1.4-1.3 1-.5 2.2-.3 1.1 .2 1.5 .5 .4 .3 .7 1 .3 .6 .2 1.3 0 .6-.3 1.3-.4 .8-.8 1.2-.5 .5-1.3 .8-.8 .3-1.6 .2-.7 0-1.2-.3-.5-.2-.9-.9-.5-.6-.5-1.7zM77.4 98.8q-.1 .8-.4 1.3-.3 .5-1.1 1.1-.7 .6-1.2 .8-.5 .3-1.2 .4-.7 .1-1.8-.3-1.2-.4-1.5-.8-.4-.4-.5-1-.2-.7-.1-1.3 .1-.5 .6-1.3 .5-.8 1.3-1.3 .8-.5 1.8-.6 1.1-.1 1.7 0 .7 .2 1.3 .6 .7 .4 .9 1 .3 .6 .2 1.4z","M50.5 5.8l-3.2 .4M31.2 11l-3.5 2.2M16.8 23.3l-2.9 3.9M8.2 38.8l-1.2 4.2M5.6 57.8l.5 4.1M10.3 71.8l1.3 3M20.2 89.8l3 2.6M37.7 98.7l3.3 1.1M53.9 102.2l4.9 0M72.1 99.6l4.1-1.6M86.6 93.3l2.6-2.1M101.1 77.1l2.1-4.6M105.9 63.2l.7-5M103.5 42.9l-1.3-4.5M97.2 27.1l-1.7-2.4M83.7 13.3l-2.6-1.6M68.8 6.2l-3.3-.8",13.0],"ring-5":[92.9,88.9,"M6.5 24.8q2.1-3.8 4.7-6.8 2.5-3 5.7-5.6 3.1-2.5 6.2-4.3 3.2-1.7 7.7-3.3 4.6-1.6 9.4-2.2 4.8-.6 8.5-.3 3.6 .3 7.6 1.3 3.9 .9 8.4 2.9 4.6 1.9 8.3 4.6 3.7 2.6 6.5 5.8 2.9 3.1 4.5 5.6 1.6 2.5 3.6 7.3 1.9 4.8 2.6 9.1 .7 4.4 .5 8.7-.2 4.4-.8 7.1-.7 2.6-2.7 7.1-2 4.5-5.3 8.8-3.3 4.3-6.1 6.6-2.8 2.3-6.8 4.5-4 2.2-5.8 2.8-1.7 .6-3.5 1.1-1.8 .4-2.7 .6-.9 .2-2.3 .3-1.3 .1-1.8 .2-.5 0-1.9 .1-1.3 .1-2.3 0-1 0-1.4 0-.5 0-1-.1-.4 0-.9 0-.4-.1-2.8-.5-2.3-.4-4.6-1.1-2.3-.6-6.6-2.8-4.2-2.2-7.2-4.8-3-2.5-5.4-5.7-2.4-3.2-4-6.3-1.6-3.1-2.6-6.5-1-3.4-1.4-7-.3-3.6 0-7.1 .4-3.6 1.4-7.1 1.1-3.4 2.7-6.3 1.6-3 3.7-5.6 2.1-2.6 4.7-4.7 2.6-2.2 6.1-4 3.6-1.9 6.5-2.7 3-.9 6.7-1.2 3.7-.3 7.4 .2 3.7 .5 6.9 1.6 3.2 1.1 6.4 3.1 3.2 1.9 5.6 4.2l2.4 2.2-.3-.4q-.3-.3-.7-.8-.4-.4-.9-.9-.4-.4-1.9-1.6-1.4-1.3-4.6-3.3-3.2-2-7.1-3.3-3.8-1.4-7.9-1.9-4.1-.5-8-.1-3.8 .4-7.8 1.6-4 1.3-7.5 3.3-3.4 1.9-6.3 4.6l-3 2.6 1.3-1.5q1.2-1.6 2.7-3 1.4-1.4 5-3.9 3.6-2.5 7.8-4.2 4.1-1.6 7.5-2.2l3.4-.6-2.8 .3q-2.8 .2-5.1 .8-2.4 .5-5 1.4-2.7 1-5.1 2.3-2.5 1.3-4.3 2.5-1.7 1.1-4.3 3.6-2.6 2.4-5.6 6.8-2.9 4.5-3.9 7.1-1 2.7-1.6 5.1-.6 2.4-.9 5.5-.3 3.2-.2 6 .2 2.8 .7 5.5 .5 2.8 1.5 5.7 1 3 2.5 6 1.6 3.1 3.3 5.6 1.6 2.6 3.4 4.6 1.8 2.1 4 4.1l2.3 1.9-1.6-1.2q-1.5-1.2-2.3-1.9-.7-.7-2.3-2.5-1.7-1.7-4.4-5.7-2.7-4-4.7-8.8-2-4.8-2.8-8.7-.7-3.9-.6-9.3 .2-5.4 1.4-9.7 1.2-4.2 3.3-8.1 2-4 4.7-7.1 2.7-3.1 5.9-5.6 3.3-2.5 5.6-3.7 2.3-1.2 4.7-2.2 2.4-.9 6.4-1.8 3.9-.9 6.9-1.1 2.9-.2 5.5 0 2.6 .2 6.9 1.2 4.3 1 7.1 2.1 2.7 1.1 5 2.4 2.3 1.3 5.8 4.2 3.5 2.8 6.5 6.8l3.1 4-1.5-2.3q-1.4-2.4-3.4-4.7-1.9-2.4-5.5-5.3-3.6-2.9-5.9-4.2-2.3-1.3-5.1-2.4-2.9-1.1-8.1-2.2-5.2-1.1-9.7-.9-4.6 .1-8 .9-3.4 .7-6.6 1.9-3.2 1.2-6.9 3.4-3.7 2.1-6.3 4.4-2.6 2.3-4.6 4.7-2 2.4-4 5.8-2 3.3-3.2 6.6l-1.2 3.3 .3-1.2q.3-1.1 .8-2.6 .5-1.4 .9-2.6 .4-1.1 2.5-4.9z","M47.1 44.3l-3.4 1.5-1 3.7 1.6 3.6 3.8 2.3 4 .2 3.6-1.5 2.9-2.7 1.7-3.6 0-6.1-3.3-5.9-5.5-3.8-7.2-1.2-5.5 1.3-5.2 3.3-3.5 4.5-2.1 5.8 0 7.3 2.7 6.8 4.8 5.6 6.9 3.9 9.4 1.5 9.3-2.2 4.4-2.5 3.8-3.4 5-8.2 1.4-4.9 .3-5.6-.8-5.1-1.8-5.3-2.9-4.9-3.8-4.2-4.5-3.4-5-2.6-11-2.4-11.2 1.6-9.9 5.3-4.2 3.8-3.7 5-2.7 5.6-1.7 6-.5 6.8 .8 6.2 1.8 5.9 3 6.1 4.2 5.4 4.5 4.2",42.6],"circle-2":[323.7,105.2,"M17.4 35.4q-3 2.1-5.2 3.8l-2.2 1.8 .7-.6q.7-.6 1.4-1.2 .8-.6 2.2-1.7 1.5-1.2 4.7-3.2 3.1-2 7.2-4.1 4.1-2.2 9.2-4.4 5.1-2.2 10.4-4 5.2-1.9 11.4-3.7 6.2-1.8 11.6-3.1 5.4-1.3 12.6-2.7 7.3-1.5 12.7-2.4 5.5-.9 14.6-2.1 9.2-1.3 24.8-2.7 15.6-1.4 31.2-2.2 15.7-.7 30.4-.7 14.8 0 27.7 .7 12.9 .6 24 2 11 1.3 21 3.4 10 2.1 14.5 3.3 4.5 1.3 8 2.6 3.5 1.3 6.1 2.4 2.6 1.2 4.3 2 1.7 .9 2.5 1.3 .9 .5 1.7 1 .8 .5 3.2 2.1 2.4 1.7 4.5 3.7 2.1 2 3.9 4.4 1.8 2.4 2.3 3.2 .5 .9 .9 1.9 .4 .9 1 2.8 .5 2 .8 5 .2 3 .1 4 0 1-.2 2-.1 1-.4 2-.3 .9-.6 1.9-.3 1-.7 1.9-.4 .9-.9 1.8-.5 .9-1.6 2.5-1.1 1.7-1.8 2.4-.6 .8-1.3 1.5-.7 .7-1.4 1.3-.7 .7-1.4 1.4-.7 .6-2.2 1.8-1.5 1.1-3.1 2.2-1.6 1.1-2.4 1.6-.8 .5-2.4 1.4-1.7 .9-6.8 3.4-5 2.4-7.6 3.4-2.7 1-6.2 2.2-3.5 1.3-9.7 3.1-6.2 1.8-14.3 3.7-8.1 2-16.3 3.5-8.2 1.6-16.3 2.9-8.2 1.3-16.4 2.3-8.2 1-18.5 1.9-10.2 1-24 1.8-13.7 .8-24.8 1-11 .3-19.3 .2-8.3-.2-13.8-.4-5.6-.2-14.8-1-9.2-.7-14.7-1.4-5.5-.6-11-1.5-5.5-.8-11-1.9-5.5-1.1-10-2.2-4.5-1.1-9-2.4-4.5-1.4-8.9-3.1-4.4-1.7-7.8-3.4-3.4-1.8-5.9-3.4-2.4-1.7-3.2-2.3-.8-.6-1.5-1.3-.8-.7-1.5-1.4-.7-.8-1.9-2.5-1.3-1.7-1.8-2.7-.5-.9-.9-2-.3-1-.6-2-.3-1.1-.4-2.2-.2-1-.2-3.2 0-2.1 .2-3.2 .1-1 .4-2.1 .3-1 .6-2.1 .4-1 .9-1.9 .4-1 1.6-2.7 1.1-1.8 2.5-3.3 1.3-1.5 2.8-2.9 1.5-1.3 5.5-4 4.1-2.6 4.9-3.1 .9-.5 1.7-.9 .9-.4 1.7-.8 .9-.5 3.4-1.7 2.6-1.2 5.2-2.2 2.6-1.1 5.3-2 2.6-.9 10.7-3.2 8.1-2.3 15.4-3.7 7.3-1.3 11-1.7 3.6-.4 4.9-.4 1.3 0 1.7 .3 .4 .4 .5 .7 .1 .4 0 .7-.1 .4-.5 .7-.4 .3-13.7 3.9-13.4 3.6-20.2 5.8-6.9 2.3-12.7 4.7-5.8 2.4-11.1 5.5-5.3 3.1-7.3 4.7-2 1.6-3.7 3.4-1.7 1.8-2.6 3.1-.9 1.2-1.5 2.6-.6 1.4-1 2.9-.3 1.4-.2 3.7 .1 2.3 .5 3.7 .5 1.4 1.2 2.7 .8 1.3 2.4 3.1 1.6 1.8 3.6 3.3 2 1.6 4.3 2.9 2.2 1.3 6.2 3.1 4 1.9 10 3.9 6 2 12.1 3.6 6.2 1.5 10.6 2.4 4.5 .8 14.4 2.2 9.9 1.4 18.1 2.1 8.2 .7 14.6 1 6.4 .3 19.2 .5 12.8 .1 24.7-.3 11.9-.3 23.7-1.1 11.9-.7 19.2-1.4 7.3-.7 21.8-2.7 14.5-2 22.6-3.5 8.1-1.5 14.3-3 6.2-1.4 12.3-3.1 6.2-1.8 11.4-3.5 5.1-1.7 10.2-3.7 5-2 9-4 4-2.1 7-3.9 3-1.9 5.7-4.1 2.7-2.3 4.8-4.9 2.1-2.7 3.1-4.9 1-2.3 1.4-4.7 .3-2.5 .3-4.1-.1-1.7-.5-3.3-.3-1.6-1.3-3.9-1-2.2-1.9-3.6-1-1.3-2.2-2.6-1.1-1.2-3.9-3.3-2.7-2.2-6.5-4.3-3.9-2.2-8-3.8-4.2-1.7-10.2-3.6-6.1-1.8-11.4-2.9-5.3-1.2-12.5-2.3-7.2-1.2-16.2-2.1-9.1-.9-16.4-1.3-7.3-.5-22.8-.8-15.6-.2-37.6 .3-22 .5-31.1 1-9.2 .5-20.1 1.5l-11 .9 11.8-1.5q11.9-1.5 22.8-2.5 11-1.1 25.7-1.9 14.7-.9 26.7-1.1l11.9-.2-1.8 0q-1.9-.1-16.6 .1-14.7 .2-24.8 .6-10.1 .5-19.3 1.1-9.2 .7-22 2-12.8 1.4-24.7 3.2-11.8 1.9-21.7 4.1-9.9 2.2-15.2 3.7-5.3 1.6-9.7 3-4.4 1.5-8.7 3.2-4.3 1.7-7.6 3.3-3.4 1.6-6.6 3.3-3.3 1.8-6.4 3.9z","M81.6 22.3l-19.8 3.9-17.7 5-15.3 6-11.2 6.4-8.1 7.4-3.5 6.4-.8 3.6 .3 5.5 2.9 6.7 3.7 4 4.4 3.3 13.2 6.5 17.6 5.4 23.4 4.5 25.6 2.7 25.7 1.1 27.5-.3 33.1-1.8 29.2-3 25.4-4 23.3-5.2 21.1-6.4 15.2-6.5 12.4-7.9 7.2-8.2 2.9-8.7-.7-9.1-4.3-8-8.2-7.3-13.1-6.6-15.8-5-19.8-4-23.7-2.6-25.7-1.2-33.1 .1-36.7 1.9-29.2 2.7-27.3 4.2-23.3 5.3-19.2 6.3-16.6 7.8-12 8.5",10.8],"tick":[64.1,52.5,"M4 26.9q.5 0 2.4 .9 1.9 .9 3.6 2.4 1.8 1.4 2.2 1.9 .4 .4 2.6 3.4 2.1 2.9 3.3 4.6 1.1 1.6 1.5 2.3l.4 .6 .9-.9q1-1 1.2-1.2 .3-.3 .7-.7 .5-.5 1-1 .5-.4 2.2-2 1.8-1.6 3.9-4.3 2.1-2.7 5.8-6.8 3.7-4.2 5-5.5 1.3-1.4 2.6-2.7 1.4-1.3 2-1.8 .5-.4 2.4-1.9 1.9-1.6 3.9-3.4 2-1.9 2.5-2.3 .4-.5 .7-.7 .2-.2 .5-.4 .2-.2 .5-.4 .2-.2 2-1.5 1.7-1.3 2.8-2.4 1.1-1 1.3-1 .2 0 .2 .2 0 .1-.2 .3-.2 .3-.4 .5-.2 .3-.4 .5-.2 .2-.6 .7-.4 .5-.8 1-.4 .5-.9 .9-.4 .5-.8 .9-.5 .5-1.3 1.4-.8 .9-2.8 3.7-2 2.7-4.9 5.9-2.8 3.3-4.5 5.5-1.7 2.2-5.3 6-3.7 3.8-5.2 5.7-1.6 1.8-1.8 2.1-.2 .2-.6 .7-.5 .5-3.3 3.3-2.9 2.8-4.5 5.1-1.6 2.2-2.4 2.9-.7 .7-2 .9-1.2 .2-2.2-.3-1.1-.5-2.2-1.5-1.1-1.1-1.9-2.2-.9-1-1.2-1.4-.3-.5-1.6-1.8-1.3-1.3-2-2-.6-.7-1.2-1.5-.6-.8-.7-1-.2-.3-.4-.5-.2-.3-.5-.8-.4-.5-1.3-2.1-.9-1.6-1.5-3.7-.7-2.1-.7-2.5 0-.4 .3-.9 .2-.5 .7-.8 .4-.3 1-.4z","M4.1 29l14.1 18 1.2 .3 26-28.3 16.5-16.8",13.8]};
+  var mkN = 0;
+  function mkSvg(name, cls, stretch){
+    var m = MK[name], id = 'mkm' + (++mkN), w = m[0], h = m[1];
+    return '<svg class="mk-draw ' + (cls||'') + '" viewBox="0 0 ' + w + ' ' + h + '"' + (stretch ? ' preserveAspectRatio="none"' : '') + ' aria-hidden="true" focusable="false">' +
+      '<mask id="' + id + '" maskUnits="userSpaceOnUse" x="-14" y="-14" width="' + (w+28) + '" height="' + (h+28) + '"><path d="' + m[3] + '" pathLength="1" fill="none" stroke="#fff" stroke-width="' + m[4] + '" stroke-linecap="round" stroke-linejoin="round"/></mask>' +
+      '<path d="' + m[2] + '" mask="url(#' + id + ')"/></svg>';
+  }
+  var mkIO = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); mkIO.unobserve(e.target);} }); }, {threshold:.6});
+  function addMark(el, name, cls, stretch, where){
+    if (!el || el.querySelector(':scope > svg.mk-draw')) return;
+    el.insertAdjacentHTML(where||'beforeend', mkSvg(name, cls, stretch));
+  }
+  function applyMarks(){
+    var em = document.querySelector('.hero .lede em'); if (em){ em.classList.add('mk','circle'); addMark(em,'circle-3','',true); }
+    var st = document.querySelector('.hero .lede .strike'); if (st){ st.classList.add('mk','strike'); addMark(st,'strike-pass','',true); }
+    var ct = document.querySelector('#ct-h em'); if (ct){ ct.classList.add('mk','circle'); addMark(ct,'circle-2','',true); }
+    document.querySelectorAll('.topics h3').forEach(function(h){ addMark(h,'tick','tick',false,'afterbegin'); });
+    var ch = document.querySelector('#ch-h em'); if (ch){ ch.classList.add('mk','under'); addMark(ch,'underline-wave','',true); }
+    var strikes = ['strike-1','strike-long','strike-3'];
+    document.querySelectorAll('.belief .lens .surface').forEach(function(s,i){ addMark(s, strikes[i%3], 'bstrike', true); });
+    document.querySelectorAll('.signup').forEach(function(f){
+      if (!f.querySelector(':scope > svg.arrow')) f.insertAdjacentHTML('afterbegin', mkSvg('arrow-1','arrow',false));
+      var b = f.querySelector('button'); if (b && !b.querySelector('svg.rays')) b.insertAdjacentHTML('beforeend', mkSvg('rays-3','rays',false));
+    });
+    document.querySelectorAll('[data-mk]').forEach(function(r){ if (!r.querySelector('svg.mk-draw')) r.insertAdjacentHTML('afterbegin', mkSvg(r.dataset.mk,'',false)); });
+    document.querySelectorAll('svg.mk-draw:not(.in)').forEach(function(s){ mkIO.observe(s); });
+    fitStrikes();
+  }
+  // a belief's strike runs along its first line only, as wide as that line
+  function fitStrikes(){
+    document.querySelectorAll('[data-view].on .belief .lens .surface').forEach(function(sf){
+      var rects = [], tw = document.createTreeWalker(sf, NodeFilter.SHOW_TEXT), t;
+      while ((t = tw.nextNode())){ if (t.parentNode.closest('svg')) continue; var r = document.createRange(); r.selectNodeContents(t); Array.prototype.forEach.call(r.getClientRects(), function(x){ if (x.width > 2) rects.push(x); }); }
+      if (!rects.length) return; var top = rects[0].top, L = Infinity, R = -Infinity;
+      rects.forEach(function(x){ if (Math.abs(x.top - top) < 4){ L = Math.min(L, x.left); R = Math.max(R, x.right); } });
+      sf.style.setProperty('--sw', (R - L + 0.12 * parseFloat(getComputedStyle(sf).fontSize)) + 'px');
+    });
+  }
+  window.addEventListener('resize', function(){ fitStrikes(); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitStrikes);
+  window.addEventListener('load', fitStrikes);
+  window.addEventListener('hashchange', function(){ setTimeout(fitStrikes, 50); });
+
+  // Beyond the glass: the reeded picture lies on top, a lens follows the pointer, tap or Enter lifts it
+  document.querySelectorAll('.glass').forEach(function(g){
+    var R = function(){ return Math.max(90, Math.min(200, g.clientWidth * .16)); };
+    g.addEventListener('pointermove', function(e){ if (e.pointerType==='touch') return; var b=g.getBoundingClientRect(); g.style.setProperty('--x',(e.clientX-b.left)+'px'); g.style.setProperty('--y',(e.clientY-b.top)+'px'); g.style.setProperty('--r',R()+'px'); });
+    g.addEventListener('pointerleave', function(){ g.style.setProperty('--r','0px'); });
+    function toggle(){ var o=!g.classList.contains('open'); g.classList.toggle('open',o); g.setAttribute('aria-pressed',o); }
+    g.addEventListener('click', function(e){ if (e.pointerType!=='mouse') toggle(); });
+    g.addEventListener('keydown', function(e){ if (e.key==='Enter'||e.key===' '){ e.preventDefault(); toggle(); } });
+  });
+  function applyLang(l){
+    lang = l;
+    nodes.forEach(function(n){ var k=n.getAttribute('data-i18n'); var v = (l==='hu' && HU && HU[k]!=null) ? HU[k] : EN[k]; if (v!=null) n.innerHTML = v; });
+    document.documentElement.lang = l;
+    document.getElementById('seal-text').textContent = SEAL[l];
+    document.querySelectorAll('.lang button').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.lang===l); });
+    document.querySelectorAll('.note').forEach(function(n){ n.textContent=''; });
+    splitMotto(); labelLenses(); applyMarks(); onScroll();
+    try { localStorage.setItem('gv-lang', l); } catch(e){}
+  }
+  function setLang(l){
+    if (l==='hu' && !HU){
+      fetch('hu.json').then(function(r){ return r.json(); }).then(function(j){ HU=j; applyLang('hu'); }).catch(function(){ applyLang('en'); });
+    } else applyLang(l);
+  }
+  document.querySelectorAll('.lang button').forEach(function(b){ b.addEventListener('click', function(){ setLang(b.dataset.lang); }); });
+
+  // Routing
+  var drawer = document.getElementById('drawer'), menuBtn = document.querySelector('.menu-btn');
+  function route(){
+    var h = (location.hash||'').slice(1); var v = VIEWS.indexOf(h) >= 0 ? h : 'home';
+    document.querySelectorAll('[data-view]').forEach(function(s){ s.classList.toggle('on', s.dataset.view===v); });
+    document.querySelectorAll('.nav a, .drawer a, footer nav a').forEach(function(a){ if (a.getAttribute('href')==='#'+v) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current'); });
+    drawer.classList.remove('open'); menuBtn.setAttribute('aria-expanded','false');
+    window.scrollTo(0,0);
+    if (v==='home') fit();
+    observe(); onScroll();
+  }
+  window.addEventListener('hashchange', route);
+  menuBtn.addEventListener('click', function(){ var o=!drawer.classList.contains('open'); drawer.classList.toggle('open',o); menuBtn.setAttribute('aria-expanded',o); });
+  document.querySelectorAll('[data-jump]').forEach(function(a){ a.addEventListener('click', function(e){ e.preventDefault(); var t=document.getElementById(a.dataset.jump); if(t) t.scrollIntoView({behavior: reduce?'auto':'smooth'}); }); });
+
+  // Scroll effects
+  var mast = document.querySelector('.masthead'), ticking=false;
+  function onScroll(){
+    if (ticking) return; ticking = true;
+    requestAnimationFrame(function(){
+      ticking=false;
+      if (motto && motto.offsetParent){
+        var r = motto.getBoundingClientRect(), vh = window.innerHeight;
+        var p = reduce ? 1 : Math.min(1, Math.max(0, (vh*0.85 - r.top) / (r.height + vh*0.35)));
+        var lit = Math.round(p * words.length);
+        words.forEach(function(w,i){ w.classList.toggle('on', i < lit); });
+      }
+      if (!reduce && mast.offsetParent){ var y = Math.min(window.scrollY, 900); mast.style.transform='translate3d(0,'+(y*0.18)+'px,0)'; }
+    });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+
+  var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }); }, {threshold:.35});
+  function observe(){ document.querySelectorAll('[data-view].on .belief, [data-view].on .chap, [data-view].on .signoff').forEach(function(b){ if(!b.classList.contains('in')) io.observe(b); }); }
+
+  // Lenses (beliefs + book title)
+  document.querySelectorAll('.lens, .blurlens').forEach(function(l){
+    var under = l.querySelector('.under');
+    function pos(e){ var r=l.getBoundingClientRect(); l.style.setProperty('--x',(e.clientX-r.left)+'px'); l.style.setProperty('--y',(e.clientY-r.top)+'px'); }
+    l.addEventListener('pointermove', function(e){ if(e.pointerType!=='mouse') return; pos(e); l.style.setProperty('--r','clamp(70px, 9vw, 130px)'); });
+    l.addEventListener('pointerleave', function(e){ if(e.pointerType!=='mouse') return; l.style.setProperty('--r','0px'); });
+    function toggle(){ var o=!l.classList.contains('open'); l.classList.toggle('open',o); l.setAttribute('aria-pressed',o); under.setAttribute('aria-hidden',!o); }
+    l.addEventListener('click', function(e){ pos(e); toggle(); });
+    l.addEventListener('keydown', function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); l.style.setProperty('--x','50%'); l.style.setProperty('--y','50%'); toggle(); } });
+  });
+
+  // Forms (preview only)
+  document.querySelectorAll('[data-signup]').forEach(function(f){
+    f.addEventListener('submit', function(e){ e.preventDefault(); var v=f.querySelector('input'), n=f.nextElementSibling; n.textContent = v.checkValidity() ? MSG[lang].ok : MSG[lang].bad; });
+  });
+  var cf = document.getElementById('contact');
+  cf.addEventListener('submit', function(e){ e.preventDefault(); var n=cf.querySelector('.note'); var ok=['cf-name','cf-email','cf-msg'].every(function(id){ return document.getElementById(id).checkValidity(); }); n.textContent = ok ? MSG[lang].cok : MSG[lang].cbad; });
+
+  splitMotto(); labelLenses(); applyMarks();
+  route();
+  var saved='en'; try{ saved = localStorage.getItem('gv-lang') || 'en'; }catch(e){}
+  if (saved==='hu') setLang('hu');
+})();
+</script>
