@@ -8,3 +8,14 @@
   for = "/*"
   [headers.values]
     X-Robots-Tag = "noindex, nofollow"
+
+# The thank-you page and the workbook itself stay out of search engines also after the site goes live. Keep these two.
+[[headers]]
+  for = "/koszonom*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/csodateremto-munkafuzet.pdf"
+  [headers.values]
+    X-Robots-Tag = "noindex"
