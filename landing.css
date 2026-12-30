@@ -74,8 +74,8 @@ h1 em,h2 em{font-family:var(--f-serif);font-weight:500;text-transform:none;lette
 .hp{position:absolute;left:-9999px}
 .scene{position:relative;align-self:end;display:grid}
 .scene .her{grid-area:1/1;justify-self:end;width:min(112%,660px);max-width:none;margin-right:-6%}
-.scene .wb{position:absolute;left:-7%;bottom:7%;width:min(46%,268px);rotate:-7deg}
-.wb img{border-radius:3px 6px 6px 3px;box-shadow:0 1px 0 rgba(255,255,255,.35) inset,-2px 3px 0 #E3E7EC,-4px 6px 0 #B9C6D0,0 34px 50px rgba(7,18,38,.45)}
+.scene .wb{position:absolute;left:-11.5%;bottom:1.5%;width:min(48%,284px);rotate:-4deg}
+.wb img{filter:drop-shadow(0 3px 4px rgba(7,18,38,.32)) drop-shadow(0 24px 26px rgba(7,18,38,.36))}
 
 /* workbook */
 .inside{background:var(--white);color:var(--navy);padding-block:var(--gap);overflow:hidden}
@@ -165,7 +165,7 @@ h1 em,h2 em{font-family:var(--f-serif);font-weight:500;text-transform:none;lette
 .legal ul{list-style:disc;padding-left:1.2em;display:grid;gap:6px}
 .legal mark{background:var(--sun);color:var(--navy);padding:.05em .35em;border-radius:3px}
 
-@media (min-width:861px) and (max-width:1240px){.scene .her{margin-right:-10%}.scene .wb{left:4%;width:40%}}
+@media (min-width:861px) and (max-width:1240px){.scene .her{margin-right:-10%}.scene .wb{left:2%;width:42%}}
 @media (max-width:860px){
   .hero::before{background:linear-gradient(180deg,rgba(74,226,216,.6) 0%,rgba(74,226,216,.5) 52%,rgba(74,226,216,0) 72%)}
   .hero .in,.inside .in,.days .in,.me .in,.faq .in,.ty .in,.share .in{grid-template-columns:minmax(0,1fr)}
@@ -173,7 +173,7 @@ h1 em,h2 em{font-family:var(--f-serif);font-weight:500;text-transform:none;lette
   .pitch{gap:16px;padding-bottom:8px}
   .scene{width:min(100%,520px);justify-self:center;margin-top:16px}
   .scene .her{width:100%;margin-right:-12%}
-  .scene .wb{left:0;width:42%}
+  .scene .wb{left:0;bottom:-3%;width:43%}
   .rack-col{display:contents}
   .rack{position:sticky;top:0;z-index:2;margin-inline:calc(-1*var(--gut));padding:44px var(--gut) 0;background:var(--deep);gap:8px;justify-content:center}
   .rack li{max-width:32px}
