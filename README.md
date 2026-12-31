@@ -6,10 +6,11 @@ The Gaby Vari personal brand site, turquoise and yellow version B. One static pa
 |---|---|
 | `index.html` | The whole site: layout, styles, English text, and the script that switches pages (`#home`, `#story`, `#book`, `#speaking`) and languages |
 | `hu.json` | Hungarian texts, loaded when a visitor presses HU |
-| `munkafuzet.html` | Hungarian landing page for the workbook campaign, at `/munkafuzet` |
-| `koszonom.html` | Thank-you page. It has no download: the workbook link is in the day 1 email |
+| `munkafuzet.html` | Hungarian landing page for the workbook campaign, at `/munkafuzet`. The texts are Gabriella's, word for word |
+| `koszonom.html` | Page after the sign-up form: asks people to confirm by email. It has no download: the workbook link is in the day 1 email |
+| `megerositve.html` | Page that opens after the click in the confirmation email. Brevo links to it, so keep the name |
 | `adatkezeles.html`, `privacy.html` | Privacy notice in Hungarian and English. Keep both in step, and update them when a form, a mail service or a tracking tool changes |
-| `landing.css`, `landing.js`, `fonts/` | Styles, behaviour and typefaces of those three pages |
+| `landing.css`, `landing.js`, `fonts/` | Styles, behaviour and typefaces of those pages |
 | `csodateremto-munkafuzet.pdf` | The workbook. The campaign emails link to it, so keep the name |
 | `email/` | Pictures of the eight campaign emails. Sent emails load them from here, so never rename or delete them |
 | `netlify/functions/subscribe.mjs` | Takes the workbook form and the book list form and adds the person to Brevo. Messages from the contact form go to Netlify Forms |

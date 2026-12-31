@@ -1,4 +1,4 @@
-// Behaviour of munkafuzet.html and koszonom.html
+// Behaviour of munkafuzet.html, koszonom.html and megerositve.html
 {
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 
@@ -65,7 +65,7 @@
   if (share) share.addEventListener('click', async () => {
     const url = new URL('munkafuzet.html', location.href).href.replace(/\.html$/, ''), note = $('[data-share-note]');
     try {
-      if (navigator.share) await navigator.share({ title: 'Csodateremtő munkafüzet', url });
+      if (navigator.share) await navigator.share({ title: '8 napos Csodateremtő program', url });
       else { await navigator.clipboard.writeText(url); note.textContent = 'A link a vágólapon van.'; }
     } catch (e) { if (e.name !== 'AbortError') note.textContent = url; }
   });

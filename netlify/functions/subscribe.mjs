@@ -5,6 +5,10 @@
 //   BREVO_NEWS_LIST_ID  number of the list for people who also ticked the newsletter box
 // Book list form (hidden field list=book): Brevo lists by language. Never the list that starts the eight-day series.
 const BOOK = { en: 7, hu: 8 };
+// Workbook form: double opt-in. Brevo sends this template first and adds the person to the lists only after the click
+// in it, then opens CONFIRMED. The number is the template in Brevo (Templates), not a secret.
+const CONFIRM_TEMPLATE = 16;
+const CONFIRMED = 'https://gabyvari.com/megerositve';
 const THANKS = '/koszonom.html';
 const EMAIL = /^[^\s@<>()",;:]+@[^\s@<>()",;:]+\.[^\s@<>()",;:]{2,}$/;
 
@@ -40,17 +44,18 @@ export default async (req) => {
 
   const contact = book
     ? { email, listIds: [form.get('lang') === 'hu' ? BOOK.hu : BOOK.en], updateEnabled: true }
-    : { email, attributes: { FIRSTNAME: name }, listIds: wantsNews ? [list, news] : [list], updateEnabled: true };
+    : { email, attributes: { FIRSTNAME: name }, includeListIds: wantsNews ? [list, news] : [list], templateId: CONFIRM_TEMPLATE, redirectionUrl: CONFIRMED };
 
   try {
-    const res = await fetch('https://api.brevo.com/v3/contacts', {
+    const res = await fetch('https://api.brevo.com/v3/contacts' + (book ? '' : '/doubleOptinConfirmation'), {
       method: 'POST',
       headers: { 'api-key': key, 'content-type': 'application/json', accept: 'application/json' },
       body: JSON.stringify(contact),
       signal: AbortSignal.timeout(8000),
     });
     if (res.ok) return done(200);
-    console.error('Brevo answered', res.status, (await res.json().catch(() => ({}))).code || '');
+    const out = await res.json().catch(() => ({})); // 400 'An active DOI template does not exist': CONFIRM_TEMPLATE is missing or switched off in Brevo
+    console.error('Brevo answered', res.status, out.code || '', String(out.message || '').replaceAll(email, '(email)'));
     return done(502, 'service');
   } catch (e) {
     console.error('Brevo could not be reached:', e.name);
