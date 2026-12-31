@@ -417,6 +417,18 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
 footer.navy .inner{border-top:0;padding-block:clamp(48px,7vw,96px) 40px}
 footer .bigsig{max-width:1360px;margin-inline:auto;padding-top:clamp(48px,7vw,96px);border-bottom:1px solid var(--line)}
 footer .bigsig .sigmark{width:min(100%,780px);color:var(--ink);margin-bottom:-2%}
+footer .bigsig{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:end}
+footer .wbk{display:grid;grid-template-columns:clamp(92px,27vw,172px) minmax(0,1fr);gap:clamp(18px,2.4vw,36px);align-items:center;padding-bottom:28px;text-decoration:none;color:var(--ink)}
+footer .wbk img{display:block;width:100%;height:auto;rotate:-4deg;filter:drop-shadow(0 14px 18px rgba(0,0,0,.45));transition:rotate .35s,translate .35s}
+footer .wbk:hover img{rotate:-1deg;translate:0 -6px}
+footer .wbk .tx{display:grid;gap:12px;justify-items:start;font-size:var(--step-0);line-height:1.4}
+footer .wbk b{font-family:var(--f-display);font-weight:700;font-size:var(--step-2);line-height:1.08;letter-spacing:-.02em}
+footer .wbk b i{display:block;font-family:var(--f-serif);font-weight:500;font-size:.72em;line-height:1.3;color:var(--rose);letter-spacing:0}
+footer .wbk .btn{margin-top:4px}
+@media (max-width:1180px){footer .bigsig{grid-template-columns:1fr;gap:40px}footer .wbk{max-width:34rem;padding-bottom:36px}}
+@media (max-width:480px){footer .wbk .btn{font-size:.74rem;padding:.8em 1.05em;letter-spacing:.04em}}
+@media (max-width:370px){footer .wbk{grid-template-columns:78px minmax(0,1fr);gap:16px}footer .wbk .btn{font-size:.68rem;letter-spacing:.02em}footer .wbk .arr{display:none}}
+@media (prefers-reduced-motion:reduce){footer .wbk img{transition:none}}
 footer.navy .inner > .sig{display:none}
 footer.navy .inner{grid-template-columns:minmax(0,1fr) auto}
 @media (max-width:700px){footer.navy .inner{grid-template-columns:1fr}}
@@ -1230,12 +1242,13 @@ body::after{mix-blend-mode:screen!important;opacity:.05!important}
 </main>
 
 <footer class="wrap navy grain">
-  <div class="bigsig"><svg class="sigmark" role="img" aria-label="Gaby Vari"><use href="#gv-sig"/></svg></div>
+  <div class="bigsig"><svg class="sigmark" role="img" aria-label="Gaby Vari"><use href="#gv-sig"/></svg>
+    <a class="wbk" href="munkafuzet.html"><img src="workbook-notebook.webp" width="800" height="1140" alt="" loading="lazy"><span class="tx"><b data-i18n="wb.t">Free workbook <i>(in Hungarian)</i></b><span data-i18n="wb.p">41 pages, eight days, one candle a day.</span><span class="btn"><span data-i18n="wb.b">Get the workbook</span> <span class="arr" aria-hidden="true">→</span></span></span></a></div>
   <div class="inner">
     <span class="sig" aria-hidden="true"><svg class="sigmark"><use href="#gv-sig"/></svg></span>
     <div style="display:grid;gap:10px">
       <nav class="label" aria-label="Footer">
-        <a href="#story" data-i18n="nav.story">Her story</a><a href="#book" data-i18n="nav.book">The book</a><a href="#speaking" data-i18n="nav.speaking">Speaking &amp; contact</a><a href="munkafuzet.html" data-i18n="nav.workbook">Free workbook (in Hungarian)</a><a id="pp" href="privacy.html" data-i18n="nav.privacy">Privacy</a>
+        <a href="#story" data-i18n="nav.story">Her story</a><a href="#book" data-i18n="nav.book">The book</a><a href="#speaking" data-i18n="nav.speaking">Speaking &amp; contact</a><a id="pp" href="privacy.html" data-i18n="nav.privacy">Privacy</a>
       </nav>
       <p data-i18n="ft.d">Founder of Beyond the Illusion. Speaker. Gabriella shares lived experience and perspective; nothing here is medical, psychological, financial or legal advice.</p>
     </div>
