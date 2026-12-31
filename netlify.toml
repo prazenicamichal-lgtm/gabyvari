@@ -3,13 +3,7 @@
   publish = "."
   command = ""
 
-# Review copy: keep search engines out until the site goes live on gabyvari.com.
-[[headers]]
-  for = "/*"
-  [headers.values]
-    X-Robots-Tag = "noindex, nofollow"
-
-# The thank-you page and the workbook itself stay out of search engines also after the site goes live. Keep these two.
+# The thank-you page and the workbook itself stay out of search engines.
 [[headers]]
   for = "/koszonom*"
   [headers.values]

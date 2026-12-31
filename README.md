@@ -1,4 +1,4 @@
-# gabyvari.com (review version, turquoise)
+# gabyvari.com
 
 The Gaby Vari personal brand site, turquoise and yellow version B. One static page with no build step.
 
@@ -14,8 +14,8 @@ The Gaby Vari personal brand site, turquoise and yellow version B. One static pa
 | `email/` | Pictures of the eight campaign emails. Sent emails load them from here, so never rename or delete them |
 | `netlify/functions/subscribe.mjs` | Takes the sign-up form and adds the person to Brevo |
 | `*.webp` | Photos, colour bands, plates and the book cover |
-| `netlify.toml` | Netlify settings: publish this folder as it is, and tell search engines not to index it |
-| `robots.txt` | Keeps search engines out while this is a review copy |
+| `netlify.toml` | Netlify settings: publish this folder as it is, and keep the thank-you page and the workbook out of search engines |
+| `robots.txt` | Lets search engines in |
 
 ## How to change something
 
@@ -36,7 +36,3 @@ In Netlify, open Project configuration > Environment variables and add the three
 | `BREVO_NEWS_LIST_ID` | Number of the Brevo list for people who also ticked the newsletter box |
 
 Until they are set, the form says that signing up did not work and stores nothing.
-
-## Before going live on gabyvari.com
-
-Remove the `robots` meta line in `index.html`, the `[[headers]]` block in `netlify.toml`, and `robots.txt`.
