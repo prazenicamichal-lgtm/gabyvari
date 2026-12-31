@@ -2,9 +2,8 @@
 {
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 
-  // Before the common start (1 January 2027, 09:00 in Budapest) the pages name the date; afterwards the line stays empty.
-  if (Date.now() < Date.parse('2027-01-01T09:00:00+01:00'))
-    $$('[data-start]').forEach(e => { e.textContent = e.closest('.hero') ? 'Január 1-jén, reggel 9\u2011kor indulunk.' : 'Január 1-jén, reggel 9-kor érkezik az első levél.'; });
+  // The series starts for each person at their own sign-up: day 1 at once, then one letter a day
+  $$('[data-start]').forEach(e => { e.textContent = e.closest('.hero') ? 'Az első levél rögtön a feliratkozás után érkezik.' : 'Az első levél már úton van hozzád.'; });
 
   // Eight candles: one more is lit with every day that scrolls past the middle of the screen
   const sec = $('.days');
