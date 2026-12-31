@@ -7,7 +7,7 @@ The Gaby Vari personal brand site, turquoise and yellow version B. One static pa
 | `index.html` | The whole site: layout, styles, English text, and the script that switches pages (`#home`, `#story`, `#book`, `#speaking`) and languages |
 | `hu.json` | Hungarian texts, loaded when a visitor presses HU |
 | `munkafuzet.html` | Hungarian landing page for the workbook campaign, at `/munkafuzet` |
-| `koszonom.html` | Thank-you page with the workbook download |
+| `koszonom.html` | Thank-you page. It has no download: the workbook link is in the day 1 email |
 | `adatkezeles.html`, `privacy.html` | Privacy notice in Hungarian and English. Keep both in step, and update them when a form, a mail service or a tracking tool changes |
 | `landing.css`, `landing.js`, `fonts/` | Styles, behaviour and typefaces of those three pages |
 | `csodateremto-munkafuzet.pdf` | The workbook. The campaign emails link to it, so keep the name |
