@@ -231,6 +231,8 @@ em.s,.serif-i{font-family:var(--f-serif);font-style:italic;font-weight:500;text-
 .book .btn{background:var(--cover-bg);color:var(--cover-fg)}
 .book .btn:hover{background:var(--field);color:var(--field-fg)}
 .note{min-height:1.5em;font-size:var(--step--1);margin:0}
+.fineprint{font-size:var(--step--1);margin:0;opacity:.85}
+.trap{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden}
 @media (max-width:860px){.book .inner{grid-template-columns:1fr}.cover{width:min(78%,300px)}}
 
 /* blur lens on the book title */
@@ -766,12 +768,15 @@ body::after{mix-blend-mode:screen!important;opacity:.05!important}
         <p class="label" data-i18n="bt.k">My first book · Coming soon</p>
         <h2 class="big" id="bt-h">Beyond the <em>Illusion</em></h2>
         <blockquote data-i18n="bt.q">“Its purpose is not to tell people what they should believe. It is to encourage them to question what they have accepted as truth.”</blockquote>
-        <form class="signup" data-signup novalidate>
+        <form class="signup" data-signup method="post" action="/.netlify/functions/subscribe" novalidate>
           <label class="label" for="email-home" data-i18n="form.l">Be first to read it</label>
           <input id="email-home" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
           <button class="btn" type="submit"><span data-i18n="form.b">Put me on the list</span> <span class="arr" aria-hidden="true">→</span></button>
+          <input type="hidden" name="list" value="book">
+          <label class="trap" aria-hidden="true">Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label>
         </form>
         <p class="note" role="status"></p>
+        <p class="fineprint" data-i18n="form.f">Only news about the book. Unsubscribe whenever you like. <a href="privacy.html">Privacy</a></p>
         <a class="more" href="#book" data-i18n="bt.more" style="justify-self:start;border-color:currentColor">More about the book</a>
       </div>
     </div>
@@ -1081,12 +1086,15 @@ body::after{mix-blend-mode:screen!important;opacity:.05!important}
         <div class="cover-stage bk-cover"><div class="cover" role="img" aria-label="Book cover: Beyond the Illusion, Gabriella Vari"></div></div>
         <blockquote data-i18n="bt.q">“Its purpose is not to tell people what they should believe. It is to encourage them to question what they have accepted as truth.”</blockquote>
         <p data-i18n="bk.p">Racing, fashion, finance, an international community of thousands, and the years that taught me more than everything before them. The book is my story, and the questions it taught me to ask.</p>
-        <form class="signup" data-signup novalidate>
+        <form class="signup" data-signup method="post" action="/.netlify/functions/subscribe" novalidate>
           <label class="label" for="email-book" data-i18n="form.l">Be first to read it</label>
           <input id="email-book" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
           <button class="btn" type="submit"><span data-i18n="form.b">Put me on the list</span> <span class="arr" aria-hidden="true">→</span></button>
+          <input type="hidden" name="list" value="book">
+          <label class="trap" aria-hidden="true">Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label>
         </form>
         <p class="note" role="status"></p>
+        <p class="fineprint" data-i18n="form.f">Only news about the book. Unsubscribe whenever you like. <a href="privacy.html">Privacy</a></p>
       </div>
     </div>
   </section>
@@ -1194,7 +1202,9 @@ body::after{mix-blend-mode:screen!important;opacity:.05!important}
           <a class="btn ghost" href="#speaking">Instagram</a>
         </div>
       </div>
-      <form class="cform" id="contact" novalidate>
+      <form class="cform" id="contact" name="contact" method="post" action="/" data-netlify="true" netlify-honeypot="website" novalidate>
+        <input type="hidden" name="form-name" value="contact">
+        <label class="trap" aria-hidden="true">Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label>
         <label><span class="label" data-i18n="cf.n">Your name</span><input id="cf-name" name="name" autocomplete="name" required></label>
         <label><span class="label" data-i18n="cf.e">Email</span><input id="cf-email" name="email" type="email" autocomplete="email" required></label>
         <label><span class="label" data-i18n="cf.o">Organisation</span><input id="cf-org" name="org" autocomplete="organization"></label>
@@ -1210,8 +1220,9 @@ body::after{mix-blend-mode:screen!important;opacity:.05!important}
         <label class="full"><span class="label" data-i18n="cf.m">Message</span><textarea id="cf-msg" name="message" required></textarea></label>
         <div class="full" style="display:flex;flex-wrap:wrap;gap:14px;align-items:center">
           <button class="btn" type="submit"><span data-i18n="cf.b">Send message</span> <span class="arr" aria-hidden="true">→</span></button>
-          <p class="note" role="status" style="color:var(--rose)"></p>
+          <p class="note" role="status"></p>
         </div>
+        <p class="fineprint full" data-i18n="cf.f">I use what you write here only to answer you. <a href="privacy.html">Privacy</a></p>
       </form>
     </div>
   </section>
@@ -1241,8 +1252,8 @@ body::after{mix-blend-mode:screen!important;opacity:.05!important}
   nodes.forEach(function(n){ var k=n.getAttribute('data-i18n'); if(!(k in EN)) EN[k]=n.innerHTML; });
   var SEAL = {en:"The book is coming · Beyond the Illusion · ", hu:"Hamarosan jön a könyv · Beyond the Illusion · "};
   var MSG = {
-    en:{ok:"Thanks. On the live site this would put you on the list. Nothing was sent from this preview.", bad:"Enter an email address like name@example.com.", cok:"Thanks. On the live site this message would reach Gabriella. Nothing was sent from this preview.", cbad:"Add your name, a valid email and a message."},
-    hu:{ok:"Köszönöm. Az élő oldalon ezzel feliratkoznál a listára. Ebből az előnézetből semmi nem lett elküldve.", bad:"Adj meg egy e-mail címet, például nev@pelda.hu.", cok:"Köszönöm. Az élő oldalon ez az üzenet eljutna Gabriellához. Ebből az előnézetből semmi nem lett elküldve.", cbad:"Add meg a neved, egy érvényes e-mail címet és az üzenetet."}
+    en:{ok:"Thank you, you're on the list. I'll write when there is news about the book.", bad:"Enter an email address like name@example.com.", cok:"Thank you. Your message is on its way to me.", cbad:"Add your name, a valid email and a message.", err:"That didn't work. Try again in a few minutes, or write to gabriella@gabyvari.com."},
+    hu:{ok:"Köszönöm, felkerültél a listára. Írok, ha hír van a könyvről.", bad:"Adj meg egy e-mail címet, például nev@pelda.hu.", cok:"Köszönöm. Úton van hozzám az üzeneted.", cbad:"Add meg a neved, egy érvényes e-mail címet és az üzenetet.", err:"Most nem sikerült. Próbáld újra pár perc múlva, vagy írj a gabriella@gabyvari.com címre."}
   };
 
   // Masthead
@@ -1392,12 +1403,20 @@ body::after{mix-blend-mode:screen!important;opacity:.05!important}
     l.addEventListener('keydown', function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); l.style.setProperty('--x','50%'); l.style.setProperty('--y','50%'); toggle(); } });
   });
 
-  // Forms (preview only)
+  // Forms: the book list goes to Brevo through netlify/functions/subscribe.mjs, messages go to Netlify Forms
+  function send(f, note, ok){
+    var btn=f.querySelector('button[type=submit]'), data=new URLSearchParams(new FormData(f));
+    data.set('lang', lang); btn.disabled=true; note.textContent='';
+    fetch(f.getAttribute('action'), {method:'POST', headers:{accept:'application/json'}, body:data})
+      .then(function(r){ if(!r.ok) throw r.status; f.reset(); note.textContent=MSG[lang][ok]; })
+      .catch(function(){ note.textContent=MSG[lang].err; })
+      .then(function(){ btn.disabled=false; });
+  }
   document.querySelectorAll('[data-signup]').forEach(function(f){
-    f.addEventListener('submit', function(e){ e.preventDefault(); var v=f.querySelector('input'), n=f.nextElementSibling; n.textContent = v.checkValidity() ? MSG[lang].ok : MSG[lang].bad; });
+    f.addEventListener('submit', function(e){ e.preventDefault(); var v=f.elements.email, n=f.nextElementSibling; if(!v.checkValidity()){ n.textContent=MSG[lang].bad; v.focus(); return; } send(f, n, 'ok'); });
   });
   var cf = document.getElementById('contact');
-  cf.addEventListener('submit', function(e){ e.preventDefault(); var n=cf.querySelector('.note'); var ok=['cf-name','cf-email','cf-msg'].every(function(id){ return document.getElementById(id).checkValidity(); }); n.textContent = ok ? MSG[lang].cok : MSG[lang].cbad; });
+  cf.addEventListener('submit', function(e){ e.preventDefault(); var n=cf.querySelector('.note'); var bad=['cf-name','cf-email','cf-msg'].map(function(id){ return document.getElementById(id); }).filter(function(x){ return !x.value.trim() || !x.checkValidity(); })[0]; if(bad){ n.textContent=MSG[lang].cbad; bad.focus(); return; } send(cf, n, 'cok'); });
 
   splitMotto(); labelLenses(); applyMarks();
   route();

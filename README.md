@@ -12,7 +12,7 @@ The Gaby Vari personal brand site, turquoise and yellow version B. One static pa
 | `landing.css`, `landing.js`, `fonts/` | Styles, behaviour and typefaces of those three pages |
 | `csodateremto-munkafuzet.pdf` | The workbook. The campaign emails link to it, so keep the name |
 | `email/` | Pictures of the eight campaign emails. Sent emails load them from here, so never rename or delete them |
-| `netlify/functions/subscribe.mjs` | Takes the sign-up form and adds the person to Brevo |
+| `netlify/functions/subscribe.mjs` | Takes the workbook form and the book list form and adds the person to Brevo. Messages from the contact form go to Netlify Forms |
 | `*.webp` | Photos, colour bands, plates and the book cover |
 | `netlify.toml` | Netlify settings: publish this folder as it is, and keep the thank-you page and the workbook out of search engines |
 | `robots.txt` | Lets search engines in |
