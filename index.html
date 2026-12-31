@@ -1219,7 +1219,7 @@ body::after{mix-blend-mode:screen!important;opacity:.05!important}
     <span class="sig" aria-hidden="true"><svg class="sigmark"><use href="#gv-sig"/></svg></span>
     <div style="display:grid;gap:10px">
       <nav class="label" aria-label="Footer">
-        <a href="#story" data-i18n="nav.story">Her story</a><a href="#book" data-i18n="nav.book">The book</a><a href="#speaking" data-i18n="nav.speaking">Speaking &amp; contact</a>
+        <a href="#story" data-i18n="nav.story">Her story</a><a href="#book" data-i18n="nav.book">The book</a><a href="#speaking" data-i18n="nav.speaking">Speaking &amp; contact</a><a id="pp" href="privacy.html" data-i18n="nav.privacy">Privacy</a>
       </nav>
       <p data-i18n="ft.d">Founder of Beyond the Illusion. Speaker. Gabriella shares lived experience and perspective; nothing here is medical, psychological, financial or legal advice.</p>
     </div>
@@ -1327,6 +1327,7 @@ body::after{mix-blend-mode:screen!important;opacity:.05!important}
     lang = l;
     nodes.forEach(function(n){ var k=n.getAttribute('data-i18n'); var v = (l==='hu' && HU && HU[k]!=null) ? HU[k] : EN[k]; if (v!=null) n.innerHTML = v; });
     document.documentElement.lang = l;
+    document.getElementById('pp').href = l==='hu' ? 'adatkezeles.html' : 'privacy.html';
     document.getElementById('seal-text').textContent = SEAL[l];
     document.querySelectorAll('.lang button').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.lang===l); });
     document.querySelectorAll('.note').forEach(function(n){ n.textContent=''; });

@@ -2,9 +2,6 @@
 {
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 
-  // The series starts for each person at their own sign-up: day 1 at once, then one letter a day
-  $$('[data-start]').forEach(e => { e.textContent = e.closest('.hero') ? 'Az első levél rögtön a feliratkozás után érkezik.' : 'Az első levél már úton van hozzád.'; });
-
   // Eight candles: one more is lit with every day that scrolls past the middle of the screen
   const sec = $('.days');
   if (sec) {
