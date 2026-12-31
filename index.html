@@ -608,10 +608,15 @@ body::after{mix-blend-mode:screen!important;opacity:.05!important}
 .marquee.navy span i{color:#0B7F8C}
 
 /* chosen book cover (Michal 2026-11-28: cover 1 = board G) */
-.cover{background:#0B1A33 url(book-cover.webp) center/cover no-repeat;padding:0}
+/* photo of the printed book, with the chosen cover on it (Michal 2026-12-31); the picture has its own perspective and transparency */
+.cover{width:min(100%,430px);aspect-ratio:1546/2116;background:url(book-printed.webp) center/contain no-repeat;padding:0;border-radius:0;box-shadow:none;transform:rotate(-3deg);filter:drop-shadow(0 4px 5px rgba(7,18,38,.34)) drop-shadow(18px 30px 30px rgba(7,18,38,.38))}
+.cover::before{display:none}
 .cover>*{display:none!important}
-.bk-cover{justify-self:start;perspective:1200px}
-.bk-cover .cover{width:min(220px,46vw)}
+.cover-stage:hover .cover{transform:rotate(-1deg) translateY(-8px)}
+.bk-cover{justify-self:start;margin-block:14px 10px}
+.bk-cover .cover{width:min(250px,58vw)}
+@media (max-width:860px){.cover{width:min(80%,330px)}}
+@media (prefers-reduced-motion:reduce){.cover{transition:none}}
 /* pass 2 from the brand thread */
 
 /* 1. "How I work": a corner of light at the top right. The picture carries its own transparency, so it needs no scrim and shows no edge. Desktop only. */
