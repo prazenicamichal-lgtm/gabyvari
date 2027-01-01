@@ -3,6 +3,23 @@
   publish = "."
   command = ""
 
+# The Hungarian address of the home page: the same file, its script sees /hu and shows the Hungarian texts.
+[[redirects]]
+  from = "/hu"
+  to = "/index.html"
+  status = 200
+
+# Browser security. Only our own pages may show the site in a frame. The full content policy is report-only for now:
+# it blocks nothing, it only writes to the browser console. Rename it to Content-Security-Policy to enforce it.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "SAMEORIGIN"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Content-Security-Policy = "frame-ancestors 'self'"
+    Content-Security-Policy-Report-Only = "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; form-action 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'"
+
 # The thank-you page and the workbook itself stay out of search engines.
 [[headers]]
   for = "/koszonom*"

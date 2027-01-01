@@ -5,7 +5,7 @@ The Gaby Vari personal brand site, turquoise and yellow version B. One static pa
 | File | What it is |
 |---|---|
 | `index.html` | The whole site: layout, styles, English text, and the script that switches pages (`#home`, `#story`, `#book`, `#speaking`) and languages |
-| `hu.json` | Hungarian texts, loaded when a visitor presses HU |
+| `hu.json` | Hungarian texts, loaded at `/hu` or when a visitor presses HU. Each place in `index.html` with its own text needs its own key |
 | `munkafuzet.html` | Hungarian landing page for the workbook campaign, at `/munkafuzet`. The texts are Gabriella's, word for word |
 | `koszonom.html` | Page after the sign-up form: asks people to confirm by email. It has no download: the workbook link is in the day 1 email |
 | `megerositve.html` | Page that opens after the click in the confirmation email. Brevo links to it, so keep the name |
@@ -15,7 +15,7 @@ The Gaby Vari personal brand site, turquoise and yellow version B. One static pa
 | `email/` | Pictures of the eight campaign emails. Sent emails load them from here, so never rename or delete them |
 | `netlify/functions/subscribe.mjs` | Takes the workbook form and the book list form and adds the person to Brevo. Messages from the contact form go to Netlify Forms |
 | `*.webp` | Photos, colour bands, plates and the book cover |
-| `netlify.toml` | Netlify settings: publish this folder as it is, and keep the thank-you page and the workbook out of search engines |
+| `netlify.toml` | Netlify settings: publish this folder as it is, serve the home page at `/hu` too, send the security headers, and keep the thank-you page and the workbook out of search engines |
 | `robots.txt` | Lets search engines in |
 
 ## How to change something
